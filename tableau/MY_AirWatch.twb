@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<workbook original-version='18.1' source-build='2024.1.0' source-platform='win' version='18.1' xml:base='https://localhost'>
+  <document-format-change-manifest>
+    <format-change-manifest-schema revision='10.0'><format-change-manifest-entry value='default' /></format-change-manifest-schema>
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.encoding.shelf.height' value='24' />
+  </preferences>
+  <datasources>
+    <datasource caption='Latest Location Status' inline='true' name='federated.0.latest' version='18.1'>
+      <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='textscan' directory='data/gold' filename='latest_location_status.csv' password='' schema=''>
+        <relation name='latest_location_status.csv' table='[latest_location_status#csv]' type='table' />
+      </connection>
+      <column datatype='string' name='[location_id]' role='dimension' type='nominal' />
+      <column datatype='string' name='[location_name]' role='dimension' type='nominal' />
+      <column datatype='real' name='[pm25]' role='measure' type='quantitative' />
+      <column datatype='real' name='[pm10]' role='measure' type='quantitative' />
+      <column datatype='real' name='[temperature_c]' role='measure' type='quantitative' />
+      <column datatype='real' name='[humidity_pct]' role='measure' type='quantitative' />
+      <column datatype='real' name='[precipitation_mm]' role='measure' type='quantitative' />
+      <column datatype='real' name='[wind_speed_kmh]' role='measure' type='quantitative' />
+      <column datatype='real' name='[coverage_pct]' role='measure' type='quantitative' />
+      <column datatype='string' name='[status]' role='dimension' type='nominal' />
+      <column datatype='datetime' name='[observed_at]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[source]' role='dimension' type='nominal' />
+    </datasource>
+    <datasource caption='Daily Location Summary' inline='true' name='federated.0.daily' version='18.1'>
+      <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='textscan' directory='data/gold' filename='daily_location_summary.csv' password='' schema=''>
+        <relation name='daily_location_summary.csv' table='[daily_location_summary#csv]' type='table' />
+      </connection>
+      <column datatype='date' name='[day]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[location_id]' role='dimension' type='nominal' />
+      <column datatype='string' name='[location_name]' role='dimension' type='nominal' />
+      <column datatype='real' name='[pm25_mean]' role='measure' type='quantitative' />
+      <column datatype='real' name='[pm25_max]' role='measure' type='quantitative' />
+      <column datatype='real' name='[pm10_mean]' role='measure' type='quantitative' />
+      <column datatype='real' name='[precipitation_mm]' role='measure' type='quantitative' />
+      <column datatype='real' name='[coverage_pct]' role='measure' type='quantitative' />
+    </datasource>
+    <datasource caption='Pollution Episodes' inline='true' name='federated.0.episodes' version='18.1'>
+      <connection access_mode='readonly' authentication='auth-none' author-locale='en_US' class='textscan' directory='data/gold' filename='pollution_episodes.csv' password='' schema=''>
+        <relation name='pollution_episodes.csv' table='[pollution_episodes#csv]' type='table' />
+      </connection>
+      <column datatype='string' name='[episode_id]' role='dimension' type='nominal' />
+      <column datatype='string' name='[location_id]' role='dimension' type='nominal' />
+      <column datatype='datetime' name='[started_at]' role='dimension' type='ordinal' />
+      <column datatype='datetime' name='[ended_at]' role='dimension' type='ordinal' />
+      <column datatype='integer' name='[duration_hours]' role='measure' type='quantitative' />
+      <column datatype='real' name='[peak_pm25]' role='measure' type='quantitative' />
+      <column datatype='string' name='[severity]' role='dimension' type='nominal' />
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Latest Status'>
+      <repository-location derived-from='https://localhost/workbooks/MY_AirWatch' id='MY_AirWatch' path='/workbooks' revision='1.0' />
+      <table>
+        <view>
+          <datasources><datasource caption='Latest Location Status' name='federated.0.latest' /></datasources>
+          <datasource-dependencies datasource='federated.0.latest'>
+            <column datatype='string' name='[location_name]' role='dimension' type='nominal' />
+            <column datatype='real' name='[pm25]' role='measure' type='quantitative' />
+            <column datatype='real' name='[pm10]' role='measure' type='quantitative' />
+            <column datatype='string' name='[status]' role='dimension' type='nominal' />
+            <column datatype='real' name='[coverage_pct]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <columns>([federated.0.latest].[location_name] / [federated.0.latest].[pm25])</columns>
+          <rows>([federated.0.latest].[pm10])</rows>
+          <aggregation>Count</aggregation>
+        </view>
+        <style>
+          <style-rule element='mark'><encoding attr='color' field='[federated.0.latest].[status]' palette='tableau20' /></style-rule>
+        </style>
+      </table>
+    </worksheet>
+    <worksheet name='Daily PM25 Trend'>
+      <repository-location derived-from='https://localhost/workbooks/MY_AirWatch' id='MY_AirWatch' path='/workbooks' revision='1.0' />
+      <table>
+        <view>
+          <datasources><datasource caption='Daily Location Summary' name='federated.0.daily' /></datasources>
+          <datasource-dependencies datasource='federated.0.daily'>
+            <column datatype='date' name='[day]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[location_name]' role='dimension' type='nominal' />
+            <column datatype='real' name='[pm25_mean]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <columns>([federated.0.daily].[day])</columns>
+          <rows>([federated.0.daily].[pm25_mean])</rows>
+        </view>
+        <style><style-rule element='mark'><encoding attr='color' field='[federated.0.daily].[location_name]' /></style-rule></style>
+      </table>
+    </worksheet>
+    <worksheet name='Location Coverage'>
+      <repository-location derived-from='https://localhost/workbooks/MY_AirWatch' id='MY_AirWatch' path='/workbooks' revision='1.0' />
+      <table>
+        <view>
+          <datasources><datasource caption='Daily Location Summary' name='federated.0.daily' /></datasources>
+          <datasource-dependencies datasource='federated.0.daily'>
+            <column datatype='string' name='[location_name]' role='dimension' type='nominal' />
+            <column datatype='real' name='[coverage_pct]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <columns>([federated.0.daily].[location_name])</columns>
+          <rows>([federated.0.daily].[coverage_pct])</rows>
+        </view>
+      </table>
+    </worksheet>
+    <worksheet name='Pollution Episodes'>
+      <repository-location derived-from='https://localhost/workbooks/MY_AirWatch' id='MY_AirWatch' path='/workbooks' revision='1.0' />
+      <table>
+        <view>
+          <datasources><datasource caption='Pollution Episodes' name='federated.0.episodes' /></datasources>
+          <datasource-dependencies datasource='federated.0.episodes'>
+            <column datatype='string' name='[location_id]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[duration_hours]' role='measure' type='quantitative' />
+            <column datatype='real' name='[peak_pm25]' role='measure' type='quantitative' />
+            <column datatype='string' name='[severity]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <columns>([federated.0.episodes].[location_id])</columns>
+          <rows>([federated.0.episodes].[peak_pm25])</rows>
+          <style><style-rule element='mark'><encoding attr='color' field='[federated.0.episodes].[severity]' /></style-rule></style>
+        </view>
+      </table>
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='MY AirWatch Overview'>
+      <repository-location derived-from='https://localhost/workbooks/MY_AirWatch' id='MY_AirWatch' path='/workbooks' revision='1.0' />
+      <layout dim-ordering='alphabetic' dim-percentage='0.5' dim-percentage-enabled='false' orientation='0' type='snap-to-grid' />
+      <zones>
+        <zone h='7' name='Latest Status' show-title='true' w='12' x='0' y='0' />
+        <zone h='7' name='Daily PM25 Trend' show-title='true' w='12' x='12' y='0' />
+        <zone h='7' name='Location Coverage' show-title='true' w='12' x='0' y='7' />
+        <zone h='7' name='Pollution Episodes' show-title='true' w='12' x='12' y='7' />
+      </zones>
+      <style><style-rule element='worksheet'><format attr='title' class='0' field='[federated.0.latest].[location_name]' value='MY AirWatch Overview' /></style-rule></style>
+    </dashboard>
+  </dashboards>
+  <stories />
+  <windows>
+    <window class='dashboard' name='MY AirWatch Overview'>
+      <view name='MY AirWatch Overview'>
+        <encoding attr='color' field='[federated.0.latest].[status]' palette='tableau20' />
+      </view>
+      <active id='MY AirWatch Overview' />
+    </window>
+  </windows>
+  <repository-location path='/workbooks' revision='1.0' />
+</workbook>
