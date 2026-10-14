@@ -1,3 +1,4 @@
+# DEPRECATED: legacy Streamlit prototype. The primary dashboard is frontend/.
 import duckdb, pandas as pd, streamlit as st
 from src.settings import database_path
 

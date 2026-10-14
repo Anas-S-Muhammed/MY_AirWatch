@@ -14,3 +14,7 @@ reports/runs/
 reports/models/
 *.log
 .DS_Store
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+*.tsbuildinfo

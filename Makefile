@@ -12,9 +12,13 @@ model:
 
 test:
 	pytest -q
+	cd frontend && npm test -- --run
 
 api:
-	uvicorn app.api:app --reload
+	uvicorn app.api:app --reload --host 0.0.0.0 --port 8000
 
-dash:
-	streamlit run app/dashboard.py
+frontend:
+	cd frontend && npm run dev
+
+build:
+	cd frontend && npm ci && npm run build

@@ -7,7 +7,8 @@ CREATE TABLE IF NOT EXISTS pipeline_runs (
   records_fetched BIGINT DEFAULT 0,
   records_rejected BIGINT DEFAULT 0,
   warning_count BIGINT DEFAULT 0,
-  error_message VARCHAR
+  error_message VARCHAR,
+  duration_seconds DOUBLE
 );
 CREATE TABLE IF NOT EXISTS air_quality_measurements (
   observed_at TIMESTAMPTZ,

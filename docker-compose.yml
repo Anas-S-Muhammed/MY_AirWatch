@@ -1,27 +1,35 @@
 services:
-  pipeline:
-    build: .
-    env_file: .env
-    volumes:
-      - ./data:/app/data
-      - ./reports:/app/reports
-      - ./config:/app/config
-    command: python -m src.pipeline.run_all
   api:
     build: .
     env_file: .env
     volumes:
       - ./data:/app/data
       - ./reports:/app/reports
-      - ./config:/app/config
-    ports: ["8000:8000"]
+      - ./config:/app/config:ro
+    ports:
+      - "8000:8000"
     command: uvicorn app.api:app --host 0.0.0.0 --port 8000
-  dashboard:
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_BASE_URL: http://localhost:8000
+    ports:
+      - "3000:80"
+    depends_on:
+      api:
+        condition: service_healthy
+  pipeline:
     build: .
+    profiles: ["tools"]
     env_file: .env
     volumes:
       - ./data:/app/data
       - ./reports:/app/reports
-      - ./config:/app/config
-    ports: ["8501:8501"]
-    command: streamlit run app/dashboard.py --server.address 0.0.0.0 --server.port 8501
+      - ./config:/app/config:ro
+    command: python -m src.pipeline.run_all
