@@ -1,0 +1,37 @@
+locations:
+  - id: kuala_lumpur
+    name: Kuala Lumpur
+    latitude: 3.1390
+    longitude: 101.6869
+  - id: petaling_jaya
+    name: Petaling Jaya
+    latitude: 3.1073
+    longitude: 101.6067
+  - id: shah_alam
+    name: Shah Alam
+    latitude: 3.0738
+    longitude: 101.5183
+  - id: klang
+    name: Klang
+    latitude: 3.0449
+    longitude: 101.4456
+  - id: putrajaya
+    name: Putrajaya
+    latitude: 2.9264
+    longitude: 101.6964
+  - id: johor_bahru
+    name: Johor Bahru
+    latitude: 1.4927
+    longitude: 103.7414
+  - id: george_town
+    name: George Town
+    latitude: 5.4141
+    longitude: 100.3288
+  - id: kuching
+    name: Kuching
+    latitude: 1.5533
+    longitude: 110.3592
+  - id: kota_kinabalu
+    name: Kota Kinabalu
+    latitude: 5.9804
+    longitude: 116.0735

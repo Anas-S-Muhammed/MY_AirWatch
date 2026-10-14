@@ -1,0 +1,27 @@
+services:
+  pipeline:
+    build: .
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+      - ./config:/app/config
+    command: python -m src.pipeline.run_all
+  api:
+    build: .
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+      - ./config:/app/config
+    ports: ["8000:8000"]
+    command: uvicorn app.api:app --host 0.0.0.0 --port 8000
+  dashboard:
+    build: .
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+      - ./config:/app/config
+    ports: ["8501:8501"]
+    command: streamlit run app/dashboard.py --server.address 0.0.0.0 --server.port 8501

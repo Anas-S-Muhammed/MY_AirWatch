@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+.ruff_cache/
+*.duckdb
+*.duckdb.wal
+data/bronze/
+data/silver/
+data/warehouse/
+data/gold/
+reports/runs/
+reports/models/
+*.log
+.DS_Store

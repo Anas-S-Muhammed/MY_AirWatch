@@ -1,0 +1,14 @@
+pollutants:
+  pm25:
+    advisory: 15.0
+    unhealthy: 35.0
+    severe: 55.0
+  pm10:
+    advisory: 45.0
+    unhealthy: 150.0
+    severe: 250.0
+freshness:
+  stale_hours: 6
+episodes:
+  minimum_hours: 3
+  pollutant: pm25
