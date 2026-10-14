@@ -1,0 +1,4 @@
+episode_id,location_id,started_at,ended_at,duration_hours,peak_pm25,severity
+george_town-2026-10-12T13:00:00+00:00,george_town,2026-10-12 13:00:00+00:00,2026-10-12 17:00:00+00:00,4,37.8,unhealthy
+johor_bahru-2026-10-12T00:00:00+00:00,johor_bahru,2026-10-12 00:00:00+00:00,2026-10-13 19:00:00+00:00,43,93.4,unhealthy
+kuching-2026-10-12T12:00:00+00:00,kuching,2026-10-12 12:00:00+00:00,2026-10-13 21:00:00+00:00,33,99.7,unhealthy
