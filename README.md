@@ -124,7 +124,16 @@ npm test -- --run
 npm run build
 ```
 
-Convenience targets are available in the Makefile: `make install`, `make pipeline`, `make api`, `make frontend`, `make test`, and `make build`.
+Convenience targets are available in the Makefile: `make install`, `make pipeline`, `make quality`, `make model`, `make api`, `make frontend`, `make test`, and `make build`.
+
+## Troubleshooting
+
+See [docs/runbook.md](docs/runbook.md) for detailed troubleshooting steps. Quick reference:
+
+- **Pipeline fails**: inspect `reports/runs/<run_id>.json`, verify network to Open-Meteo, check for 429 rate-limit responses.
+- **Empty API responses**: ensure `data/warehouse/my_airwatch.duckdb` exists; run `python -m src.pipeline.run_all --days 2` first.
+- **No Bronze payloads**: verify `OPEN_METEO_AIR_URL` and `OPEN_METEO_BASE_URL` in `.env`, check `config/locations.yml`.
+- **Docker Compose**: confirm `.env` exists, check port conflicts (8000/3000), inspect `docker compose logs api`.
 
 ## Limitations and next steps
 

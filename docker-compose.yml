@@ -1,6 +1,11 @@
 services:
   api:
-    build: .
+    build:
+      context: .
+      target: runtime
+      cache_from:
+        - type=inline
+    image: my-airwatch-api
     env_file: .env
     volumes:
       - ./data:/app/data
@@ -9,23 +14,52 @@ services:
     ports:
       - "8000:8000"
     command: uvicorn app.api:app --host 0.0.0.0 --port 8000
+    restart: unless-stopped
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
       interval: 30s
       timeout: 5s
       retries: 3
+      start_period: 10s
+    profiles: ["api"]
+    deploy:
+      resources:
+        limits:
+          cpus: "0.75"
+          memory: 512M
+
   frontend:
     build:
       context: ./frontend
       args:
         VITE_API_BASE_URL: http://localhost:8000
+    image: my-airwatch-frontend
     ports:
       - "3000:80"
     depends_on:
       api:
         condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    profiles: ["api"]
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 128M
+
   pipeline:
-    build: .
+    build:
+      context: .
+      target: runtime
+      cache_from:
+        - type=inline
+    image: my-airwatch-pipeline
     profiles: ["tools"]
     env_file: .env
     volumes:
@@ -33,3 +67,4 @@ services:
       - ./reports:/app/reports
       - ./config:/app/config:ro
     command: python -m src.pipeline.run_all
+    restart: "no"

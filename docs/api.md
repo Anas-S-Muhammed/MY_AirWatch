@@ -12,7 +12,7 @@ FastAPI exposes read-only Pydantic response models under `/api/v1`. The legacy `
 - `GET /api/v1/weather/latest?location_id=`
 - `GET /api/v1/episodes?location_id=&limit=200`
 - `GET /api/v1/alerts?limit=100`
-- `GET /api/v1/data-health
+- `GET /api/v1/data-health`
 - GET /api/v1/model-evaluation
 - `GET /api/v1/pipeline/runs?limit=50`
 

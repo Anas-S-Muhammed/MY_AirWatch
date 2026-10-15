@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Activity, MapPin, Search, Wind } from "lucide-react";
+import L from "leaflet";
 import type { LocationStatus } from "../types/api";
 import "leaflet/dist/leaflet.css";
 import "./MalaysiaMap.css";
@@ -22,10 +23,24 @@ function observedAt(value: string | null | undefined) {
   return new Intl.DateTimeFormat("en-MY", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Kuala_Lumpur" }).format(new Date(value)) + " MYT";
 }
 
+function tooltipHtml(item: LocationStatus, pollutant: Pollutant, reading: number | null | undefined, stale: boolean) {
+  const div = document.createElement("div");
+  div.className = "air-map-tooltip";
+  const title = document.createElement("strong");
+  title.textContent = item.location_name;
+  const value = document.createElement("span");
+  value.textContent = `${pollutant === "pm25" ? "PM2.5" : "PM10"} ${display(reading)} µg/m³`;
+  const freshness = document.createElement("span");
+  freshness.textContent = `${stale ? "Stale · " : ""}${observedAt(item.latest_observed_at)}`;
+  div.append(title, value, freshness);
+  return div;
+}
+
 export default function MalaysiaMap({ locations }: { locations: LocationStatus[] }) {
   const mapNode = useRef<HTMLDivElement>(null);
-  const mapInstance = useRef<import("leaflet").Map | null>(null);
-  const markerLayer = useRef<import("leaflet").LayerGroup | null>(null);
+  const mapInstance = useRef<L.Map | null>(null);
+  const markerLayer = useRef<L.LayerGroup | null>(null);
+  const markersRef = useRef<Map<string, L.Marker>>(new Map());
   const [mapReady, setMapReady] = useState(false);
   const [basemapUnavailable, setBasemapUnavailable] = useState(false);
   const [pollutant, setPollutant] = useState<Pollutant>("pm25");
@@ -40,12 +55,9 @@ export default function MalaysiaMap({ locations }: { locations: LocationStatus[]
     if (!mapNode.current || mapInstance.current) return;
     let disposed = false;
     let tileLoaded = false;
-    let tileLoadTimer: number | undefined;
-    void import("leaflet").then(async (L) => {
-      if (disposed || !mapNode.current) return;
-      const map = L.map(mapNode.current, { zoomControl: false, scrollWheelZoom: true, minZoom: 4, maxZoom: 13, preferCanvas: true });
-      map.setView([4.2, 109.1], 5.2);
-      const outline = await fetch(`${import.meta.env.BASE_URL}data/malaysia.geojson`).then((response) => response.ok ? response.json() : null).catch(() => null);
+    const map = L.map(mapNode.current, { zoomControl: false, scrollWheelZoom: true, minZoom: 4, maxZoom: 13, preferCanvas: true });
+    map.setView([4.2, 109.1], 5.2);
+    void fetch(`${import.meta.env.BASE_URL}data/malaysia.geojson`).then((response) => response.ok ? response.json() : null).then((outline) => {
       if (disposed) { map.remove(); return; }
       if (outline) {
         const boundary = L.geoJSON(outline, { style: { color: "#83b5a6", opacity: 0.9, weight: 1.2, fillColor: "#28584f", fillOpacity: 0.34 } }).addTo(map);
@@ -54,60 +66,70 @@ export default function MalaysiaMap({ locations }: { locations: LocationStatus[]
       } else {
         setBasemapUnavailable(true);
       }
-      const tiles = L.tileLayer(import.meta.env.VITE_MAP_TILE_URL ?? "https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-        maxZoom: 19,
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>',
-      });
-      tiles.once("tileload", () => { tileLoaded = true; window.clearTimeout(tileLoadTimer); setBasemapUnavailable(false); });
-      tiles.on("tileerror", () => { if (!tileLoaded) setBasemapUnavailable(true); });
-      tiles.addTo(map);
-      tileLoadTimer = window.setTimeout(() => { if (!tileLoaded) setBasemapUnavailable(true); }, 5000);
-      markerLayer.current = L.layerGroup().addTo(map);
-      const regionLabels = L.layerGroup().addTo(map);
-      for (const region of [{ name: "PENINSULAR MALAYSIA", point: [4.1, 102.1] as [number, number] }, { name: "SABAH + SARAWAK", point: [4.8, 114.4] as [number, number] }]) {
-        L.marker(region.point, { interactive: false, icon: L.divIcon({ className: "region-label-icon", html: `<span>${region.name}</span>`, iconSize: [150, 20], iconAnchor: [75, 10] }) }).addTo(regionLabels);
-      }
-      L.control.zoom({ position: "bottomright" }).addTo(map);
-      mapInstance.current = map;
-      setMapReady(true);
-      window.setTimeout(() => map.invalidateSize(), 120);
+    }).catch(() => { if (!disposed) setBasemapUnavailable(true); });
+    const tiles = L.tileLayer(import.meta.env.VITE_MAP_TILE_URL ?? "https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>',
     });
+    const tileLoadTimer = window.setTimeout(() => { if (!tileLoaded) setBasemapUnavailable(true); }, 5000);
+    tiles.once("tileload", () => { tileLoaded = true; window.clearTimeout(tileLoadTimer); setBasemapUnavailable(false); });
+    tiles.on("tileerror", () => { if (!tileLoaded) setBasemapUnavailable(true); });
+    tiles.addTo(map);
+    markerLayer.current = L.layerGroup().addTo(map);
+    const regionLabels = L.layerGroup().addTo(map);
+    for (const region of [{ name: "PENINSULAR MALAYSIA", point: [4.1, 102.1] as [number, number] }, { name: "SABAH + SARAWAK", point: [4.8, 114.4] as [number, number] }]) {
+      L.marker(region.point, { interactive: false, icon: L.divIcon({ className: "region-label-icon", html: `<span>${region.name}</span>`, iconSize: [150, 20], iconAnchor: [75, 10] }) }).addTo(regionLabels);
+    }
+    L.control.zoom({ position: "bottomright" }).addTo(map);
+    mapInstance.current = map;
+    setMapReady(true);
+    window.setTimeout(() => map.invalidateSize(), 120);
     return () => {
       disposed = true;
       window.clearTimeout(tileLoadTimer);
       mapInstance.current?.remove();
       mapInstance.current = null;
       markerLayer.current = null;
+      markersRef.current.clear();
     };
   }, []);
 
   useEffect(() => {
+    if (!mapReady || !markerLayer.current) return;
     const layer = markerLayer.current;
-    if (!mapReady || !layer) return;
-    void import("leaflet").then((L) => {
-      layer.clearLayers();
-      for (const item of filtered) {
-        if (item.latitude == null || item.longitude == null) continue;
-        const reading = pollutant === "pm25" ? item.pm25 : item.pm10;
-        const category = classifyConcentration(reading, pollutant);
-        const stale = item.status === "stale";
-        const marker = L.marker([item.latitude, item.longitude], {
-          icon: L.divIcon({ className: "air-marker-wrap", html: `<span class="air-marker ${category}${stale ? " is-stale" : ""}${selectedId === item.location_id ? " is-selected" : ""}"><i></i></span>`, iconSize: [30, 30], iconAnchor: [15, 15] }),
-          title: item.location_name,
-        }).addTo(layer);
-        const label = document.createElement("div");
-        label.className = "air-map-tooltip";
-        const title = document.createElement("strong");
-        title.textContent = item.location_name;
-        const value = document.createElement("span");
-        value.textContent = `${pollutant === "pm25" ? "PM2.5" : "PM10"} ${display(reading)} µg/m³`;
-        const freshness = document.createElement("span");
-        freshness.textContent = `${stale ? "Stale · " : ""}${observedAt(item.latest_observed_at)}`;
-        label.append(title, value, freshness);
-        marker.bindTooltip(label, { direction: "top", offset: [0, -10], opacity: 1 });
-        marker.on("click", () => setSelectedId(item.location_id));
+    const markers = markersRef.current;
+    const existing = new Set(markers.keys());
+    const rendered = new Set<string>();
+    for (const item of filtered) {
+      if (item.latitude == null || item.longitude == null) continue;
+      const id = item.location_id;
+      rendered.add(id);
+      const reading = pollutant === "pm25" ? item.pm25 : item.pm10;
+      const category = classifyConcentration(reading, pollutant);
+      const stale = item.status === "stale";
+      const selected = selectedId === id;
+      const icon = L.divIcon({ className: "air-marker-wrap", html: `<span class="air-marker ${category}${stale ? " is-stale" : ""}${selected ? " is-selected" : ""}"><i></i></span>`, iconSize: [30, 30], iconAnchor: [15, 15] });
+      let marker = markers.get(id);
+      if (marker) {
+        marker.setLatLng([item.latitude, item.longitude]);
+        marker.setIcon(icon);
+        marker.unbindTooltip();
+        marker.bindTooltip(() => tooltipHtml(item, pollutant, reading, stale), { direction: "top", offset: [0, -10], opacity: 1 });
+      } else {
+        marker = L.marker([item.latitude, item.longitude], { icon, title: item.location_name }).addTo(layer);
+        marker.bindTooltip(() => tooltipHtml(item, pollutant, reading, stale), { direction: "top", offset: [0, -10], opacity: 1 });
+        marker.on("click", () => setSelectedId(id));
+        markers.set(id, marker);
       }
-    });
+      if (selected) marker?.openTooltip();
+    }
+    for (const id of existing) {
+      if (!rendered.has(id)) {
+        const marker = markers.get(id);
+        marker?.remove();
+        markers.delete(id);
+      }
+    }
   }, [filtered, mapReady, pollutant, selectedId]);
 
   const reportingCount = validLocations.filter((item) => (pollutant === "pm25" ? item.pm25 : item.pm10) != null).length;
