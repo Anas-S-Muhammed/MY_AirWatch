@@ -5,6 +5,8 @@ import logging
 from datetime import datetime, timezone
 from typing import Any, Literal
 
+
+
 import duckdb
 from fastapi import FastAPI, Query
 from fastapi.middleware.cors import CORSMiddleware
