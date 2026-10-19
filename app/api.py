@@ -1,4 +1,4 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 import json
 import logging
@@ -334,8 +334,9 @@ def air_history(
     params.append(limit)
     sql = (
         "SELECT observed_at, location_id, location_name, pollutant, value, unit, "
+        "source FROM (SELECT observed_at, location_id, location_name, pollutant, value, unit, "
         "source FROM air_quality_measurements "
-        f"WHERE {' AND '.join(clauses)} ORDER BY observed_at LIMIT ?"
+        f"WHERE {' AND '.join(clauses)} ORDER BY observed_at DESC LIMIT ?) ORDER BY observed_at"
     )
     return _maybe(sql, params)
 
