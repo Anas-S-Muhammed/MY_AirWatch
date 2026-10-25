@@ -3,25 +3,26 @@ services:
     build:
       context: .
       target: runtime
-      cache_from:
-        - type=inline
     image: my-airwatch-api
-    env_file: .env
+    environment:
+      - APP_ENV=development
+      - DATABASE_PATH=/app/data/warehouse/my_airwatch.duckdb
+      - CORS_ALLOWED_ORIGINS=http://localhost:3000,http://127.0.0.1:3000,http://localhost:5173,http://127.0.0.1:5173
     volumes:
-      - ./data:/app/data
-      - ./reports:/app/reports
+      - airwatch_data:/app/data
+      - airwatch_reports:/app/reports
       - ./config:/app/config:ro
     ports:
-      - "8000:8000"
+      - "127.0.0.1:8000:8000"
     command: uvicorn app.api:app --host 0.0.0.0 --port 8000
     restart: unless-stopped
     healthcheck:
-      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health/live')"]
       interval: 30s
       timeout: 5s
       retries: 3
       start_period: 10s
-    profiles: ["api"]
+    profiles: ["api", "default"]
     deploy:
       resources:
         limits:
@@ -35,18 +36,18 @@ services:
         VITE_API_BASE_URL: http://localhost:8000
     image: my-airwatch-frontend
     ports:
-      - "3000:80"
+      - "127.0.0.1:3000:8080"
     depends_on:
       api:
         condition: service_healthy
     restart: unless-stopped
     healthcheck:
-      test: ["CMD", "wget", "--spider", "-q", "http://localhost/health"]
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:8080/health"]
       interval: 30s
       timeout: 5s
       retries: 3
       start_period: 10s
-    profiles: ["api"]
+    profiles: ["api", "default"]
     deploy:
       resources:
         limits:
@@ -57,14 +58,20 @@ services:
     build:
       context: .
       target: runtime
-      cache_from:
-        - type=inline
     image: my-airwatch-pipeline
     profiles: ["tools"]
-    env_file: .env
+    environment:
+      - APP_ENV=development
+      - DATABASE_PATH=/app/data/warehouse/my_airwatch.duckdb
     volumes:
-      - ./data:/app/data
-      - ./reports:/app/reports
+      - airwatch_data:/app/data
+      - airwatch_reports:/app/reports
       - ./config:/app/config:ro
-    command: python -m src.pipeline.run_all
+    command: python -m src.pipeline.run_all --days 2
     restart: "no"
+
+volumes:
+  airwatch_data:
+    name: airwatch_data
+  airwatch_reports:
+    name: airwatch_reports
