@@ -12,10 +12,7 @@ from fastapi import FastAPI, Query
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from src.settings import database_path, locations, thresholds
-
-
-.0.
-,{"name":"Air quality","description":"Observed air-quality records and trends."},{"name":"Weather","description":"Weather observations."},{"name":"Episodes and alerts","description":"Configured threshold exceedances."},{"name":"Data health","description":"Source, coverage and pipeline quality."}])
+.0,{"name":"Air quality","description":"Observed air-quality records and trends."},{"name":"Weather","description":"Weather observations."},{"name":"Episodes and alerts","description":"Configured threshold exceedances."},{"name":"Data health","description":"Source, coverage and pipeline quality."}])
 app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:3000","http://localhost:5173"], allow_credentials=False, allow_methods=["GET"], allow_headers=["*"])
 
 State = str
