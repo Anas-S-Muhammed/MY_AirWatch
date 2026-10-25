@@ -12,7 +12,13 @@ from fastapi import FastAPI, Query
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from src.settings import database_path, locations, thresholds
-.0,{"name":"Air quality","description":"Observed air-quality records and trends."},{"name":"Weather","description":"Weather observations."},{"name":"Episodes and alerts","description":"Configured threshold exceedances."},{"name":"Data health","description":"Source, coverage and pipeline quality."}
+
+log = logging.getLogger("my_airwatch.api")
+
+app = FastAPI(title="MY AirWatch", version="1.0.0", description="Read-only environmental intelligence API for configured Malaysian locations.", openapi_tags=[
+ {"name":"System","description":"Service availability."},{"name":"Overview","description":"Current monitoring summary."},{"name":"Air quality","description":"Observed air-quality records and trends."},{"name":"Weather","description":"Weather observations."},{"name":"Episodes and alerts","description":"Configured threshold exceedances."},{"name":"Data health","description":"Source, coverage and pipeline quality."}])
+app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:3000","http://localhost:5173"], allow_credentials=False, allow_methods=["GET"], allow_headers=["*"])
+
 State = str
 
 class HealthResponse(BaseModel):
