@@ -1,149 +1,249 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
+from datetime import datetime, timezone
 import json
 import logging
-from datetime import datetime, timezone
+import re
+import time
 from typing import Any, Literal
-
-
+import uuid
 
 import duckdb
-from fastapi import FastAPI, Query
+from fastapi import FastAPI, HTTPException, Query, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
-from pydantic import BaseModel
-from src.settings import database_path, locations, thresholds
+from pydantic import BaseModel, Field
+
+from src.ingestion.http import sanitize_message
+from src.settings import (
+    cors_allowed_origins,
+    database_path,
+    locations,
+    thresholds,
+)
 
 log = logging.getLogger("my_airwatch.api")
 
-app = FastAPI(title="MY AirWatch", version="1.0.0", description="Read-only environmental intelligence API for configured Malaysian locations.", openapi_tags=[
- {"name":"System","description":"Service availability."},{"name":"Overview","description":"Current monitoring summary."},{"name":"Air quality","description":"Observed air-quality records and trends."},{"name":"Weather","description":"Weather observations."},{"name":"Episodes and alerts","description":"Configured threshold exceedances."},{"name":"Data health","description":"Source, coverage and pipeline quality."}])
-app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:3000","http://localhost:5173"], allow_credentials=False, allow_methods=["GET"], allow_headers=["*"])
+app = FastAPI(
+    title="MY AirWatch",
+    version="1.0.0",
+    description="Read-only environmental intelligence API for configured Malaysian locations.",
+    openapi_tags=[
+        {"name": "System", "description": "Service availability and health diagnostics."},
+        {"name": "Overview", "description": "Current monitoring summary."},
+        {"name": "Air quality", "description": "Observed air-quality records and trends."},
+        {"name": "Weather", "description": "Weather observations."},
+        {"name": "Episodes and alerts", "description": "Configured threshold exceedances."},
+        {"name": "Data health", "description": "Source, coverage and pipeline quality."},
+    ],
+)
 
-State = str
+# CORS setup with validated origins
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=cors_allowed_origins(),
+    allow_credentials=False,
+    allow_methods=["GET", "OPTIONS", "HEAD"],
+    allow_headers=["*"],
+)
+
+
+@app.middleware("http")
+async def structured_logging_middleware(request: Request, call_next):
+    request_id = request.headers.get("X-Request-ID") or str(uuid.uuid4())
+    request.state.request_id = request_id
+    started = time.perf_counter()
+
+    try:
+        response: Response = await call_next(request)
+        elapsed_ms = round((time.perf_counter() - started) * 1000, 2)
+        response.headers["X-Request-ID"] = request_id
+        # Structured log entry without sensitive data
+        log.info(
+            "request_completed: id=%s method=%s path=%s status=%d duration_ms=%.2f",
+            request_id,
+            request.method,
+            request.url.path,
+            response.status_code,
+            elapsed_ms,
+        )
+        return response
+    except Exception as exc:
+        elapsed_ms = round((time.perf_counter() - started) * 1000, 2)
+        log.error(
+            "unhandled_exception: id=%s method=%s path=%s error=%s duration_ms=%.2f",
+            request_id,
+            request.method,
+            request.url.path,
+            type(exc).__name__,
+            elapsed_ms,
+            exc_info=True,
+        )
+        # Safe error payload preventing stack/path/secret disclosure
+        return Response(
+            content=json.dumps({
+                "detail": "An internal server error occurred.",
+                "code": "internal_server_error",
+                "request_id": request_id,
+            }),
+            status_code=500,
+            media_type="application/json",
+            headers={"X-Request-ID": request_id},
+        )
+
 
 class HealthResponse(BaseModel):
- status: str
- timestamp: datetime
+    status: str
+    timestamp: datetime
+    detail: str | None = None
+
+
+class ReadinessResponse(BaseModel):
+    status: Literal["ready", "not_ready", "degraded", "failed"]
+    timestamp: datetime
+    detail: str | None = None
+    warehouse_initialized: bool = False
+
 
 class PipelineRun(BaseModel):
- run_id: str
- started_at: datetime | None = None
- finished_at: datetime | None = None
- status: str | None = None
- records_fetched: int = 0
- records_rejected: int = 0
- warning_count: int = 0
- error_message: str | None = None
- duration_seconds: float | None = None
+    run_id: str
+    started_at: datetime | None = None
+    finished_at: datetime | None = None
+    status: str | None = None
+    records_fetched: int = 0
+    records_rejected: int = 0
+    warning_count: int = 0
+    error_message: str | None = None
+    duration_seconds: float | None = None
+
 
 class LocationStatus(BaseModel):
- location_id: str
- location_name: str
- latitude: float | None = None
- longitude: float | None = None
- pm25: float | None = None
- pm10: float | None = None
- temperature_c: float | None = None
- precipitation_mm: float | None = None
- coverage_pct: float | None = None
- latest_observed_at: datetime | None = None
- freshness_hours: float | None = None
- status: str = "unknown"
+    location_id: str
+    location_name: str
+    latitude: float | None = None
+    longitude: float | None = None
+    pm25: float | None = None
+    pm10: float | None = None
+    temperature_c: float | None = None
+    precipitation_mm: float | None = None
+    coverage_pct: float | None = None
+    latest_observed_at: datetime | None = None
+    freshness_hours: float | None = None
+    status: str = "unknown"
+
 
 class OverviewResponse(BaseModel):
- generated_at: datetime
- state: str
- locations_monitored: int
- locations_reporting: int
- highest_pm25: float | None = None
- active_episodes: int
- sources_healthy: int
- sources_total: int
- last_successful_run: PipelineRun | None = None
- locations: list[LocationStatus]
+    generated_at: datetime
+    state: str
+    locations_monitored: int
+    locations_reporting: int
+    highest_pm25: float | None = None
+    active_episodes: int
+    sources_healthy: int
+    sources_total: int
+    last_successful_run: PipelineRun | None = None
+    locations: list[LocationStatus]
+
 
 class SourceHealth(BaseModel):
- source: str
- location_id: str | None = None
- checked_at: datetime | None = None
- status: str
- http_status: int | None = None
- records_received: int = 0
- request_seconds: float | None = None
- error_message: str | None = None
+    source: str
+    location_id: str | None = None
+    checked_at: datetime | None = None
+    status: str
+    http_status: int | None = None
+    records_received: int = 0
+    request_seconds: float | None = None
+    error_message: str | None = None
+
 
 class Coverage(BaseModel):
- location_id: str
- location_name: str
- coverage_pct: float | None = None
- latest_observed_at: datetime | None = None
- state: str
+    location_id: str
+    location_name: str
+    coverage_pct: float | None = None
+    latest_observed_at: datetime | None = None
+    state: str
+
 
 class DataHealthResponse(BaseModel):
- state: str
- evaluated_at: datetime
- pipeline_runs: list[PipelineRun]
- latest_successful_run: PipelineRun | None = None
- latest_run: PipelineRun | None = None
- sources: list[SourceHealth]
- stale_locations: list[str]
- coverage: list[Coverage]
- warnings: list[str]
+    state: str
+    evaluated_at: datetime
+    pipeline_runs: list[PipelineRun]
+    latest_successful_run: PipelineRun | None = None
+    latest_run: PipelineRun | None = None
+    sources: list[SourceHealth]
+    stale_locations: list[str]
+    coverage: list[Coverage]
+    warnings: list[str]
+
 
 class ModelEvaluation(BaseModel):
- model_status: str
- rows: int
- training_rows: int
- evaluation_rows: int
- accuracy: float | None = None
- f1: float | None = None
- split_day: str | None = None
- features: str
- target: str
- evaluation: str
- run_id: str | None = None
+    model_status: str
+    rows: int
+    training_rows: int
+    evaluation_rows: int
+    accuracy: float | None = None
+    f1: float | None = None
+    split_day: str | None = None
+    features: str
+    target: str
+    evaluation: str
+    run_id: str | None = None
+
 
 class AirQualityRecord(BaseModel):
- observed_at: datetime
- location_id: str
- location_name: str
- pollutant: str
- value: float
- unit: str
- source: str
+    observed_at: datetime
+    location_id: str
+    location_name: str
+    pollutant: str
+    value: float
+    unit: str
+    source: str
+
 
 class WeatherRecord(BaseModel):
- observed_at: datetime
- location_id: str
- location_name: str
- temperature_c: float | None = None
- humidity_pct: float | None = None
- precipitation_mm: float | None = None
- wind_speed_kmh: float | None = None
- wind_direction_deg: float | None = None
- pressure_hpa: float | None = None
- source: str
+    observed_at: datetime
+    location_id: str
+    location_name: str
+    temperature_c: float | None = None
+    humidity_pct: float | None = None
+    precipitation_mm: float | None = None
+    wind_speed_kmh: float | None = None
+    wind_direction_deg: float | None = None
+    pressure_hpa: float | None = None
+    source: str
+
 
 class Episode(BaseModel):
- episode_id: str
- location_id: str
- location_name: str | None = None
- started_at: datetime | None = None
- ended_at: datetime | None = None
- duration_hours: int
- peak_pm25: float
- severity: str
- is_active: bool = False
+    episode_id: str
+    location_id: str
+    location_name: str | None = None
+    started_at: datetime | None = None
+    ended_at: datetime | None = None
+    duration_hours: int
+    observation_count: int | None = None
+    elapsed_hours: int | None = None
+    peak_pm25: float
+    severity: str
+    is_active: bool = False
+
 
 class Alert(BaseModel):
- alert_id: str
- alert_type: str
- location_id: str
- severity: str
- triggered_at: datetime
- metric_value: float | None = None
- threshold_value: float | None = None
- message: str
+    alert_id: str
+    alert_type: str
+    location_id: str
+    severity: str
+    triggered_at: datetime
+    metric_value: float | None = None
+    threshold_value: float | None = None
+    message: str
+
+
+def _validate_location_id_input(loc_id: str | None) -> str | None:
+    if loc_id is None:
+        return None
+    loc_id = loc_id.strip()
+    if not re.match(r"^[a-zA-Z0-9_\-]{1,64}$", loc_id):
+        raise HTTPException(status_code=400, detail="Invalid location_id format")
+    return loc_id
 
 
 def _query(sql: str, params: list[Any] | None = None) -> list[dict[str, Any]]:
@@ -160,20 +260,54 @@ def _query(sql: str, params: list[Any] | None = None) -> list[dict[str, Any]]:
         con.close()
 
 
-def _maybe(sql: str, params: list[Any] | None = None) -> list[dict[str, Any]]:
+def _safe_query(sql: str, params: list[Any] | None = None, table_required: bool = True) -> list[dict[str, Any]]:
+    """Execute query with database error distinguishing from clean empty results."""
+    path = database_path()
+    if not path.exists():
+        return []
     try:
         return _query(sql, params)
-    except (duckdb.Error, ValueError, KeyError, TypeError) as exc:
-        log.warning("Query failed: %s", type(exc).__name__)
+    except duckdb.CatalogException as cat_exc:
+        # Table not yet created in freshly initialized empty warehouse
+        log.warning("Table not found in query: %s", type(cat_exc).__name__)
         return []
+    except duckdb.Error as exc:
+        cid = str(uuid.uuid4())
+        log.error("Database query failed [cid=%s]: %s", cid, sanitize_message(str(exc)), exc_info=True)
+        raise HTTPException(
+            status_code=500,
+            detail={
+                "detail": "A database error occurred while querying environmental data.",
+                "code": "query_error",
+                "correlation_id": cid,
+            },
+        ) from exc
+
+
+def _maybe(sql: str, params: list[Any] | None = None) -> list[dict[str, Any]]:
+    return _safe_query(sql, params)
+
+
+def _sanitize_err(msg: Any) -> str | None:
+    if not msg:
+        return None
+    return sanitize_message(str(msg))
 
 
 def _run(row: dict[str, Any] | None) -> dict[str, Any] | None:
     if not row:
         return None
-    return {k: row.get(k) for k in ("run_id", "started_at", "finished_at", "status",
-              "records_fetched", "records_rejected", "warning_count", "error_message",
-              "duration_seconds")}
+    return {
+        "run_id": row.get("run_id"),
+        "started_at": row.get("started_at"),
+        "finished_at": row.get("finished_at"),
+        "status": row.get("status"),
+        "records_fetched": row.get("records_fetched", 0),
+        "records_rejected": row.get("records_rejected", 0),
+        "warning_count": row.get("warning_count", 0),
+        "error_message": _sanitize_err(row.get("error_message")),
+        "duration_seconds": row.get("duration_seconds"),
+    }
 
 
 def _locations() -> list[dict[str, Any]]:
@@ -219,10 +353,14 @@ def _calc_freshness(observed: Any) -> float | None:
     if not observed:
         return None
     try:
-        return max(0.0, (
-            datetime.now(timezone.utc)
-            - datetime.fromisoformat(str(observed).replace("Z", "+00:00"))
-        ).total_seconds() / 3600)
+        return max(
+            0.0,
+            (
+                datetime.now(timezone.utc)
+                - datetime.fromisoformat(str(observed).replace("Z", "+00:00"))
+            ).total_seconds()
+            / 3600,
+        )
     except (ValueError, TypeError):
         return None
 
@@ -236,6 +374,63 @@ def _health_state(path_exists: bool) -> str:
     except Exception as exc:  # noqa: BLE001 - health check must report failed on any error
         log.warning("Health check query failed: %s", type(exc).__name__)
         return "failed"
+
+
+@app.get("/health/live", response_model=HealthResponse, tags=["System"])
+def liveness() -> dict[str, Any]:
+    """Liveness probe: verifies process is running and responding to requests."""
+    return {"status": "alive", "timestamp": datetime.now(timezone.utc)}
+
+
+@app.get("/health/ready", response_model=ReadinessResponse, tags=["System"])
+def readiness(response: Response) -> dict[str, Any]:
+    """Readiness probe: verifies database existence, schema and query readiness."""
+    now = datetime.now(timezone.utc)
+    path = database_path()
+    if not path.exists():
+        response.status_code = 503
+        return {
+            "status": "not_ready",
+            "timestamp": now,
+            "detail": "Warehouse database is not initialized. Run the pipeline to populate data.",
+            "warehouse_initialized": False,
+        }
+
+    try:
+        con = duckdb.connect(str(path), read_only=True)
+        try:
+            con.execute("SELECT 1").fetchall()
+            # Check if migrations table or pipeline runs exists
+            has_runs = con.execute(
+                "SELECT COUNT(*) FROM information_schema.tables WHERE table_name = 'pipeline_runs'"
+            ).fetchone()[0] > 0
+        finally:
+            con.close()
+
+        if not has_runs:
+            response.status_code = 503
+            return {
+                "status": "not_ready",
+                "timestamp": now,
+                "detail": "Warehouse schema exists but pipeline runs table is missing.",
+                "warehouse_initialized": False,
+            }
+
+        return {
+            "status": "ready",
+            "timestamp": now,
+            "detail": "Database connection and schema verified.",
+            "warehouse_initialized": True,
+        }
+    except Exception as exc:
+        log.warning("Readiness probe check failed: %s", type(exc).__name__)
+        response.status_code = 503
+        return {
+            "status": "failed",
+            "timestamp": now,
+            "detail": "Database connection failed.",
+            "warehouse_initialized": False,
+        }
 
 
 @app.get("/health", response_model=HealthResponse, tags=["System"])
@@ -270,12 +465,8 @@ def overview() -> dict[str, Any]:
     )
     healthy = sum(1 for s in source_rows if s.get("status") == "ok")
     bad = any(s.get("status") not in ("ok", "success") for s in source_rows)
-    episodes = _maybe(
-        "SELECT episode_id FROM pollution_episodes WHERE is_active = TRUE"
-    )
-    state = _derive_overview_state(
-        latest=latest, reporting=reporting, locs=locs, bad=bad
-    )
+    episodes = _maybe("SELECT episode_id FROM pollution_episodes WHERE is_active = TRUE")
+    state = _derive_overview_state(latest=latest, reporting=reporting, locs=locs, bad=bad)
     values = [x["pm25"] for x in reporting if x["pm25"] is not None]
     return {
         "generated_at": now,
@@ -308,25 +499,24 @@ def _derive_overview_state(
     return "unknown"
 
 
-@app.get("/api/v1/air-quality/latest",
-         response_model=list[LocationStatus], tags=["Air quality"])
+@app.get("/api/v1/air-quality/latest", response_model=list[LocationStatus], tags=["Air quality"])
 def air_latest() -> list[dict[str, Any]]:
     return _locations()
 
 
-@app.get("/api/v1/air-quality/history",
-         response_model=list[AirQualityRecord], tags=["Air quality"])
+@app.get("/api/v1/air-quality/history", response_model=list[AirQualityRecord], tags=["Air quality"])
 def air_history(
     location_id: str | None = None,
     pollutant: Literal["pm25", "pm10", "no2", "o3", "so2", "co"] | None = None,
     days: int = Query(7, ge=1, le=365),
     limit: int = Query(5000, ge=1, le=20000),
 ) -> list[dict[str, Any]]:
+    loc_id = _validate_location_id_input(location_id)
     clauses = ["observed_at >= CURRENT_TIMESTAMP - (? * INTERVAL '1 day')"]
     params: list[Any] = [days]
-    if location_id:
+    if loc_id:
         clauses.append("location_id = ?")
-        params.append(location_id)
+        params.append(loc_id)
     if pollutant:
         clauses.append("pollutant = ?")
         params.append(pollutant)
@@ -340,11 +530,11 @@ def air_history(
     return _maybe(sql, params)
 
 
-@app.get("/api/v1/weather/latest",
-         response_model=list[WeatherRecord], tags=["Weather"])
+@app.get("/api/v1/weather/latest", response_model=list[WeatherRecord], tags=["Weather"])
 def weather_latest(location_id: str | None = None) -> list[dict[str, Any]]:
-    where = "WHERE location_id = ?" if location_id else ""
-    params: list[Any] = [location_id] if location_id else []
+    loc_id = _validate_location_id_input(location_id)
+    where = "WHERE location_id = ?" if loc_id else ""
+    params: list[Any] = [loc_id] if loc_id else []
     sql = (
         "SELECT * EXCLUDE (rn) FROM ("
         "SELECT *, ROW_NUMBER() OVER (PARTITION BY location_id ORDER BY observed_at DESC) AS rn "
@@ -353,14 +543,14 @@ def weather_latest(location_id: str | None = None) -> list[dict[str, Any]]:
     return _maybe(sql, params)
 
 
-@app.get("/api/v1/episodes",
-         response_model=list[Episode], tags=["Episodes and alerts"])
+@app.get("/api/v1/episodes", response_model=list[Episode], tags=["Episodes and alerts"])
 def get_episodes(
     location_id: str | None = None,
     limit: int = Query(200, ge=1, le=1000),
 ) -> list[dict[str, Any]]:
-    where = "WHERE location_id = ?" if location_id else ""
-    params: list[Any] = ([location_id] if location_id else []) + [limit]
+    loc_id = _validate_location_id_input(location_id)
+    where = "WHERE location_id = ?" if loc_id else ""
+    params: list[Any] = ([loc_id] if loc_id else []) + [limit]
     sql = (
         "SELECT episode_id, location_id, started_at, ended_at, "
         "duration_hours, peak_pm25, severity, is_active "
@@ -371,8 +561,7 @@ def get_episodes(
     return [{**r, "location_name": names.get(r["location_id"])} for r in rows]
 
 
-@app.get("/api/v1/alerts",
-         response_model=list[Alert], tags=["Episodes and alerts"])
+@app.get("/api/v1/alerts", response_model=list[Alert], tags=["Episodes and alerts"])
 def get_alerts(limit: int = Query(100, ge=1, le=1000)) -> list[dict[str, Any]]:
     return _maybe(
         "SELECT alert_id, alert_type, location_id, severity, "
@@ -382,8 +571,7 @@ def get_alerts(limit: int = Query(100, ge=1, le=1000)) -> list[dict[str, Any]]:
     )
 
 
-@app.get("/api/v1/model-evaluation",
-         response_model=list[ModelEvaluation], tags=["Data health"])
+@app.get("/api/v1/model-evaluation", response_model=list[ModelEvaluation], tags=["Data health"])
 def model_evaluation() -> list[dict[str, Any]]:
     return _maybe(
         "SELECT model_status, rows, training_rows, evaluation_rows, "
@@ -392,19 +580,18 @@ def model_evaluation() -> list[dict[str, Any]]:
     )
 
 
-@app.get("/api/v1/pipeline/runs",
-         response_model=list[PipelineRun], tags=["Data health"])
+@app.get("/api/v1/pipeline/runs", response_model=list[PipelineRun], tags=["Data health"])
 def pipeline_runs(limit: int = Query(50, ge=1, le=500)) -> list[dict[str, Any]]:
-    return _maybe(
+    rows = _maybe(
         "SELECT run_id, started_at, finished_at, status, records_fetched, "
         "records_rejected, warning_count, error_message, duration_seconds "
         "FROM pipeline_runs ORDER BY started_at DESC LIMIT ?",
         [limit],
     )
+    return [_run(r) for r in rows if r]
 
 
-@app.get("/api/v1/data-health",
-         response_model=DataHealthResponse, tags=["Data health"])
+@app.get("/api/v1/data-health", response_model=DataHealthResponse, tags=["Data health"])
 def data_health() -> dict[str, Any]:
     now = datetime.now(timezone.utc)
     locs = _locations()
@@ -420,14 +607,22 @@ def data_health() -> dict[str, Any]:
         "FROM source_health QUALIFY ROW_NUMBER() OVER (PARTITION BY source, location_id "
         "ORDER BY checked_at DESC) = 1 ORDER BY source, location_id"
     )
+    # Sanitize source health error messages
+    for s in sources:
+        if s.get("error_message"):
+            s["error_message"] = _sanitize_err(s["error_message"])
+
     coverage = [
         {
             "location_id": x["location_id"],
             "location_name": x["location_name"],
             "coverage_pct": x["coverage_pct"],
             "latest_observed_at": x["latest_observed_at"],
-            "state": x["status"] if x["status"] in ("stale", "unknown")
-            else ("healthy" if (x["coverage_pct"] or 0) >= 75 else "degraded"),
+            "state": (
+                x["status"]
+                if x["status"] in ("stale", "unknown")
+                else ("healthy" if (x["coverage_pct"] or 0) >= 75 else "degraded")
+            ),
         }
         for x in locs
     ]
