@@ -1,17 +1,17 @@
 from __future__ import annotations
 
-from datetime import datetime, timezone
 import json
 import logging
 import re
 import time
-from typing import Any, Literal
 import uuid
+from datetime import datetime, timezone
+from typing import Any, Literal
 
 import duckdb
 from fastapi import FastAPI, HTTPException, Query, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
-from pydantic import BaseModel, Field
+from pydantic import BaseModel
 
 from src.ingestion.http import sanitize_message
 from src.settings import (
@@ -69,14 +69,13 @@ async def structured_logging_middleware(request: Request, call_next):
         return response
     except Exception as exc:
         elapsed_ms = round((time.perf_counter() - started) * 1000, 2)
-        log.error(
+        log.exception(
             "unhandled_exception: id=%s method=%s path=%s error=%s duration_ms=%.2f",
             request_id,
             request.method,
             request.url.path,
             type(exc).__name__,
             elapsed_ms,
-            exc_info=True,
         )
         # Safe error payload preventing stack/path/secret disclosure
         return Response(
@@ -273,7 +272,7 @@ def _safe_query(sql: str, params: list[Any] | None = None, table_required: bool 
         return []
     except duckdb.Error as exc:
         cid = str(uuid.uuid4())
-        log.error("Database query failed [cid=%s]: %s", cid, sanitize_message(str(exc)), exc_info=True)
+        log.exception("Database query failed [cid=%s]", cid)
         raise HTTPException(
             status_code=500,
             detail={
@@ -422,7 +421,7 @@ def readiness(response: Response) -> dict[str, Any]:
             "detail": "Database connection and schema verified.",
             "warehouse_initialized": True,
         }
-    except Exception as exc:
+    except Exception as exc:  # noqa: BLE001
         log.warning("Readiness probe check failed: %s", type(exc).__name__)
         response.status_code = 503
         return {

@@ -6,7 +6,6 @@ import logging
 import re
 import uuid
 from datetime import datetime, timezone
-from pathlib import Path
 from typing import Any
 
 import pandas as pd
@@ -18,7 +17,6 @@ from ..marts import build
 from ..settings import (
     ROOT,
     bronze_retention_days,
-    locations,
     run_report_retention_days,
 )
 from ..storage import connect, write_df
@@ -36,7 +34,6 @@ def _sanitize_location_id(loc_id: str) -> str:
 
 def _save_bronze(snapshots: list[dict[str, Any]], run_id: str, started_at: datetime) -> None:
     day = started_at.strftime("%Y-%m-%d")
-    valid_ids = {loc.id for loc in locations()}
 
     for item in snapshots:
         raw_source = str(item.get("source", "unknown"))
@@ -80,10 +77,9 @@ def _cleanup_old_artifacts() -> None:
                     dir_date_str = date_dir.name.split("ingestion_date=")[-1]
                     dir_date = datetime.strptime(dir_date_str, "%Y-%m-%d").replace(tzinfo=timezone.utc)
                     if (now - dir_date).days > retention_bronze:
-                        # Recursively remove old date dir
                         import shutil
                         shutil.rmtree(date_dir, ignore_errors=True)
-                except Exception:
+                except (ValueError, OSError):
                     pass
 
     # Cleanup old run reports
@@ -95,7 +91,7 @@ def _cleanup_old_artifacts() -> None:
                 mtime = datetime.fromtimestamp(report_file.stat().st_mtime, tz=timezone.utc)
                 if (now - mtime).days > retention_reports:
                     report_file.unlink(missing_ok=True)
-            except Exception:
+            except OSError:
                 pass
 
 
@@ -187,7 +183,7 @@ def main(argv: list[str] | None = None) -> int:
                     elapsed,
                 ],
             )
-        except Exception as write_err:
+        except Exception as write_err:  # noqa: BLE001
             log.error("Failed to record pipeline run metadata: %s", write_err)
         finally:
             con.close()

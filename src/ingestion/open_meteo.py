@@ -86,11 +86,11 @@ def fetch_with_snapshots(
                     if not timestamp:
                         continue
 
-                    def safe_val(field: str) -> float | None:
-                        values = hourly.get(field)
-                        if not isinstance(values, list) or i >= len(values):
+                    def safe_val(field: str, idx: int = i, h_dict: dict = hourly) -> float | None:
+                        values = h_dict.get(field)
+                        if not isinstance(values, list) or idx >= len(values):
                             return None
-                        v = values[i]
+                        v = values[idx]
                         if v is None:
                             return None
                         try:
@@ -100,7 +100,7 @@ def fetch_with_snapshots(
 
                     try:
                         obs_time = pd.to_datetime(timestamp, utc=True)
-                    except Exception:
+                    except (ValueError, TypeError):
                         continue
 
                     rows.append({
@@ -133,7 +133,7 @@ def fetch_with_snapshots(
                     "run_id": run_id,
                 })
 
-            except Exception as exc:
+            except Exception as exc:  # noqa: BLE001
                 err_msg = sanitize_message(str(exc))
                 log.warning("Failed to fetch weather for %s: %s", loc.id, err_msg)
                 health.append({

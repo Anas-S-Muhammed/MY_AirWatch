@@ -22,7 +22,6 @@ services:
       timeout: 5s
       retries: 3
       start_period: 10s
-    profiles: ["api", "default"]
     deploy:
       resources:
         limits:
@@ -47,7 +46,6 @@ services:
       timeout: 5s
       retries: 3
       start_period: 10s
-    profiles: ["api", "default"]
     deploy:
       resources:
         limits:

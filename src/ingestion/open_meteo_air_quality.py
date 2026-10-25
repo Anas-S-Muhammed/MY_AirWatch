@@ -87,7 +87,7 @@ def fetch_with_snapshots(
                         continue
                     try:
                         obs_time = pd.to_datetime(timestamp, utc=True)
-                    except Exception:
+                    except (ValueError, TypeError):
                         continue
 
                     for field, pollutant in FIELDS.items():
@@ -130,7 +130,7 @@ def fetch_with_snapshots(
                     "run_id": run_id,
                 })
 
-            except Exception as exc:
+            except Exception as exc:  # noqa: BLE001
                 err_msg = sanitize_message(str(exc))
                 log.warning("Failed to fetch air quality for %s: %s", loc.id, err_msg)
                 health.append({

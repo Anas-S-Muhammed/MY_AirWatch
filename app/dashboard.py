@@ -1,5 +1,7 @@
 # DEPRECATED: legacy Streamlit prototype. The primary dashboard is frontend/.
-import duckdb, pandas as pd, streamlit as st
+import duckdb
+import streamlit as st
+
 from src.settings import database_path
 
 st.set_page_config(page_title="MY AirWatch", page_icon="🌏", layout="wide")
@@ -15,7 +17,7 @@ try:
     latest=q("SELECT * FROM latest_location_status ORDER BY location_name")
     daily=q("SELECT * FROM daily_location_summary ORDER BY day")
     runs=q("SELECT * FROM pipeline_runs ORDER BY started_at DESC LIMIT 10")
-except Exception as exc:
+except Exception as exc:  # noqa: BLE001
     st.error(f"Run the pipeline first: {exc}"); st.stop()
 
 if latest.empty:

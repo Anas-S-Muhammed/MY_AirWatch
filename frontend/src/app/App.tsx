@@ -4,7 +4,6 @@ import {
   useCallback,
   useEffect,
   useMemo,
-  useRef,
   useState,
 } from "react";
 import {
@@ -254,7 +253,7 @@ export default function App() {
         warnings.push("Data health status is currently unavailable.");
       }
 
-      if (episodesRes.status === "fulfilled") {
+      if (episodesRes.status === "fulfilled" && Array.isArray(episodesRes.value)) {
         setEpisodes(episodesRes.value);
       } else if (!signal.aborted) {
         warnings.push("Episode history could not be refreshed.");
@@ -369,7 +368,7 @@ export default function App() {
   }, [history, weather]);
 
   const state = status(overview?.state ?? health?.state);
-  const visibleEpisodes = episodes.filter(
+  const visibleEpisodes = (Array.isArray(episodes) ? episodes : []).filter(
     (e) =>
       (episodeLocation === "all" || e.location_id === episodeLocation) &&
       (episodeSeverity === "all" ||

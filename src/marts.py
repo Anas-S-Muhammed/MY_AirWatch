@@ -1,7 +1,5 @@
 from __future__ import annotations
 
-import os
-from pathlib import Path
 import pandas as pd
 
 from .models.train_pm25 import evaluate_frame
@@ -33,23 +31,21 @@ def detect_episodes(wide: pd.DataFrame) -> list[dict]:
         points = group[["observed_at", pollutant]].sort_values("observed_at").to_dict("records")
         segment: list[dict] = []
 
-        def close(active: bool = False) -> None:
-            if len(segment) >= minimum:
-                start, end = segment[0]["observed_at"], segment[-1]["observed_at"]
-                obs_count = len(segment)
-                elapsed_hrs = max(1, int(round((end - start).total_seconds() / 3600)))
+        def close(seg: list[dict], loc_id: str, active: bool = False) -> None:
+            if len(seg) >= minimum:
+                start, end = seg[0]["observed_at"], seg[-1]["observed_at"]
+                obs_count = len(seg)
+                elapsed_hrs = max(1, round((end - start).total_seconds() / 3600))
                 episodes.append({
-                    "episode_id": f"{location_id}-{start.isoformat()}",
-                    "location_id": location_id,
+                    "episode_id": f"{loc_id}-{start.isoformat()}",
+                    "location_id": loc_id,
                     "started_at": start,
                     "ended_at": end,
-                    # duration_hours reflects observed hours for backwards compatibility,
-                    # with observation_count and elapsed_hours exposed explicitly
                     "duration_hours": obs_count,
                     "observation_count": obs_count,
                     "elapsed_hours": elapsed_hrs,
-                    "peak_pm25": max(float(p[pollutant]) for p in segment),
-                    "severity": severity(max(float(p[pollutant]) for p in segment), pollutant),
+                    "peak_pm25": max(float(p[pollutant]) for p in seg),
+                    "severity": severity(max(float(p[pollutant]) for p in seg), pollutant),
                     "is_active": active,
                 })
 
@@ -57,7 +53,7 @@ def detect_episodes(wide: pd.DataFrame) -> list[dict]:
             observed = point["observed_at"]
             above = float(point[pollutant]) >= limit
             if segment and (not above or (observed - segment[-1]["observed_at"]).total_seconds() > 5400):
-                close()
+                close(segment, location_id)
                 segment = []
             if above:
                 segment.append(point)
@@ -68,7 +64,7 @@ def detect_episodes(wide: pd.DataFrame) -> list[dict]:
             and segment[-1] == points[-1]
             and (pd.Timestamp.now(tz="UTC") - points[-1]["observed_at"]).total_seconds() <= stale_limit
         )
-        close(active=active)
+        close(segment, location_id, active=active)
 
     return episodes
 

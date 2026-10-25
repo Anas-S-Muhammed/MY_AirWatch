@@ -9,7 +9,8 @@ __pycache__
 .ruff_cache
 .mypy_cache
 .env
-.env.example
+.env.*
+!.env.example
 data/
 reports/
 tableau/

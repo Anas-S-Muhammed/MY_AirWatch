@@ -4,8 +4,8 @@ import logging
 import random
 import re
 import time
-from urllib.parse import urlparse
 from typing import Any
+from urllib.parse import urlparse
 
 import httpx
 
@@ -68,7 +68,7 @@ def sanitize_url(url: str) -> str:
         if parsed.port:
             netloc += f":{parsed.port}"
         return f"{parsed.scheme}://{netloc}{parsed.path}"
-    except Exception:
+    except Exception:  # noqa: BLE001
         return "invalid-url"
 
 
@@ -205,7 +205,7 @@ def get_json(
                 last_error = ProviderTimeoutError(f"Request timed out after {req_timeout}s")
             except ProviderError:
                 raise
-            except Exception as unk_err:
+            except Exception as unk_err:  # noqa: BLE001
                 last_error = ProviderError(
                     sanitize_message(f"Unexpected request error: {type(unk_err).__name__}"),
                     code="unexpected_error",

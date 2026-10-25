@@ -34,13 +34,13 @@ def evaluate_frame(frame):
     train = data.loc[data["target_day"] < split_day]
     test = data.loc[data["target_day"] >= split_day]
     if train.empty or test.empty or train["target"].nunique() < 2 or test["target"].nunique() < 2:
-        return {"model_status": "insufficient_history", **{**base, "training_rows": len(train), "evaluation_rows": len(test), "split_day": split_day.date().isoformat()}}
+        return {"model_status": "insufficient_history", **base, "training_rows": len(train), "evaluation_rows": len(test), "split_day": split_day.date().isoformat()}
     x_train = train[FEATURES].apply(pd.to_numeric, errors="coerce")
     x_test = test[FEATURES].apply(pd.to_numeric, errors="coerce")
     model = HistGradientBoostingClassifier(random_state=42)
     model.fit(x_train, train["target"])
     predicted = model.predict(x_test)
-    return {"model_status": "evaluated", **{**base, "training_rows": len(train), "evaluation_rows": len(test), "accuracy": float(accuracy_score(test["target"], predicted)), "f1": float(f1_score(test["target"], predicted, zero_division=0)), "split_day": split_day.date().isoformat()}}
+    return {"model_status": "evaluated", **base, "training_rows": len(train), "evaluation_rows": len(test), "accuracy": float(accuracy_score(test["target"], predicted)), "f1": float(f1_score(test["target"], predicted, zero_division=0)), "split_day": split_day.date().isoformat()}
 
 
 def save_evaluation(con, report, run_id=None):
