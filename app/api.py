@@ -11,7 +11,7 @@ import duckdb
 from fastapi import FastAPI, Query
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-
+br
 from src.settings import database_path, locations, thresholds
 
 log = logging.getLogger("my_airwatch.api")
