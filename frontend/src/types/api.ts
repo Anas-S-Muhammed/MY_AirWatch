@@ -27,6 +27,12 @@ export interface PipelineRun {
   duration_seconds?: number | null;
 }
 
+export interface PollutantThresholds {
+  advisory: number;
+  unhealthy: number;
+  severe: number;
+}
+
 export interface Overview {
   generated_at: string;
   state: PlatformState;
@@ -38,6 +44,11 @@ export interface Overview {
   sources_total: number;
   last_successful_run: PipelineRun | null;
   locations: LocationStatus[];
+  thresholds?: {
+    pollutants?: Partial<Record<"pm25" | "pm10", PollutantThresholds>>;
+    freshness?: { stale_hours?: number };
+    episodes?: { minimum_hours?: number; pollutant?: string };
+  };
 }
 
 export interface SourceHealth {
@@ -101,6 +112,9 @@ export interface WeatherPoint {
   humidity_pct: number | null;
   precipitation_mm: number | null;
   wind_speed_kmh: number | null;
+  wind_direction_deg?: number | null;
+  pressure_hpa?: number | null;
+  source?: string | null;
 }
 
 export interface ModelEvaluation {

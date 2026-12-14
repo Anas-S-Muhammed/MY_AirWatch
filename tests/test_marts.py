@@ -62,10 +62,19 @@ def test_coverage_calculation_for_current_partial_day(tmp_path, monkeypatch):
         (CURRENT_TIMESTAMP, 'kl', 'Kuala Lumpur', 3.14, 101.68, 'pm25', 12.0, 'ug/m3', 'open_meteo_air_quality', 'grid-kl', CURRENT_TIMESTAMP, 'run-test')
     """)
 
-    res = build(con, "run-test")
+    res = build(con, "run-test", output_dir=tmp_path / "gold")
     assert res["gold_rows"] >= 1
     daily = con.execute("SELECT expected_readings, coverage_pct FROM daily_location_summary WHERE location_id = 'kl'").fetchone()
     # Expected readings for today is <= 24 (based on hours elapsed so far)
     assert daily[0] <= 24
     assert daily[1] > 0
+    # Gold tables are governed by schema.sql columns: run_id present and
+    # model metrics typed DOUBLE even when the evaluation is all-NULL.
+    alert_cols = [r[1] for r in con.execute("PRAGMA table_info('alerts')").fetchall()]
+    assert "run_id" in alert_cols
+    assoc_cols = [r[1] for r in con.execute("PRAGMA table_info('weather_association')").fetchall()]
+    assert "run_id" in assoc_cols
+    model_types = {r[1]: r[2] for r in con.execute("PRAGMA table_info('model_evaluation')").fetchall()}
+    assert model_types["accuracy"] == "DOUBLE"
+    assert model_types["f1"] == "DOUBLE"
     con.close()

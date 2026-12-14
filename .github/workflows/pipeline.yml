@@ -1,0 +1,59 @@
+name: pipeline-snapshots
+
+# Scheduled production data refresh: ingest Open-Meteo, rebuild Gold, export
+# static snapshots, and commit them so Vercel redeploys with fresh data.
+# There is no always-on API server in production (see docs/ENGINEERING_REPORT.md).
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pipeline-snapshots
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Restore warehouse cache
+        uses: actions/cache@v4
+        with:
+          path: data/warehouse/my_airwatch.duckdb
+          key: airwatch-warehouse-${{ github.run_id }}
+          restore-keys: |
+            airwatch-warehouse-
+
+      - name: Install dependencies
+        run: pip install .
+
+      - name: Ingest and rebuild warehouse
+        run: |
+          python -m src.pipeline.run_all --days 30 || \
+            echo "Pipeline finished degraded/failed; exporting snapshots from the warehouse as-is."
+
+      - name: Export static snapshots
+        run: python -m src.pipeline.export_snapshots
+
+      - name: Commit refreshed snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add frontend/public/data/snapshots
+          if git diff --cached --quiet; then
+            echo "Snapshots unchanged; nothing to commit."
+          else
+            git commit -m "data: refresh published snapshots"
+            git push
+          fi

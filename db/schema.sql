@@ -18,24 +18,24 @@ CREATE TABLE IF NOT EXISTS pipeline_runs (
 );
 
 CREATE TABLE IF NOT EXISTS air_quality_measurements (
-  observed_at TIMESTAMPTZ,
-  location_id VARCHAR,
+  observed_at TIMESTAMPTZ NOT NULL,
+  location_id VARCHAR NOT NULL,
   location_name VARCHAR,
   latitude DOUBLE,
   longitude DOUBLE,
-  pollutant VARCHAR,
+  pollutant VARCHAR NOT NULL,
   value DOUBLE,
   unit VARCHAR,
-  source VARCHAR,
-  sensor_id VARCHAR,
+  source VARCHAR NOT NULL,
+  sensor_id VARCHAR NOT NULL,
   ingested_at TIMESTAMPTZ,
   run_id VARCHAR,
   UNIQUE(observed_at, location_id, pollutant, source, sensor_id)
 );
 
 CREATE TABLE IF NOT EXISTS weather_measurements (
-  observed_at TIMESTAMPTZ,
-  location_id VARCHAR,
+  observed_at TIMESTAMPTZ NOT NULL,
+  location_id VARCHAR NOT NULL,
   location_name VARCHAR,
   latitude DOUBLE,
   longitude DOUBLE,
@@ -45,7 +45,7 @@ CREATE TABLE IF NOT EXISTS weather_measurements (
   wind_speed_kmh DOUBLE,
   wind_direction_deg DOUBLE,
   pressure_hpa DOUBLE,
-  source VARCHAR,
+  source VARCHAR NOT NULL,
   ingested_at TIMESTAMPTZ,
   run_id VARCHAR,
   UNIQUE(observed_at, location_id, source)

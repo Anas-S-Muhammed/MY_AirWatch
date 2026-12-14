@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { getApiConfigDiagnostics, resolveApiBaseUrl } from "./api";
+import { api, getApiConfigDiagnostics, resolveApiBaseUrl, resolveDataMode } from "./api";
 
 describe("API Origin Resolution", () => {
   afterEach(() => {
@@ -15,12 +15,20 @@ describe("API Origin Resolution", () => {
     expect(res.error).toBeUndefined();
   });
 
-  it("fails fast with clear error in production build when no URL is configured", () => {
+  it("falls back to published snapshots in production when no API URL is configured", () => {
     vi.stubEnv("PROD", true);
     vi.stubEnv("VITE_API_BASE_URL", "");
     const res = resolveApiBaseUrl();
     expect(res.url).toBe("");
-    expect(res.error).toContain("Production API URL is not configured");
+    expect(res.error).toBeUndefined();
+    const mode = resolveDataMode();
+    expect(mode.kind).toBe("snapshot");
+    if (mode.kind === "snapshot") {
+      expect(mode.baseUrl).toContain("data/snapshots");
+    }
+    const diag = getApiConfigDiagnostics();
+    expect(diag.hasError).toBe(false);
+    expect(diag.mode).toBe("snapshot");
   });
 
   it("rejects localhost fallback in production builds", () => {
@@ -62,6 +70,36 @@ describe("API Origin Resolution", () => {
     const diag = getApiConfigDiagnostics();
     expect(diag.hasError).toBe(false);
     expect(diag.resolvedUrl).toBe("https://api.my-airwatch.example.com");
+  });
+
+  it("snapshot mode serves history windows anchored to the newest published observation", async () => {
+    vi.stubEnv("PROD", true);
+    vi.stubEnv("VITE_API_BASE_URL", "");
+    const rows = [
+      { observed_at: "2026-01-01T00:00:00Z", location_id: "kl", location_name: "Kuala Lumpur", pollutant: "pm25", value: 10, unit: "ug/m3", source: "test" },
+      { observed_at: "2026-01-09T00:00:00Z", location_id: "kl", location_name: "Kuala Lumpur", pollutant: "pm25", value: 20, unit: "ug/m3", source: "test" },
+    ];
+    const fetchMock = vi.fn(async (input: RequestInfo | URL) => {
+      void input;
+      return new Response(JSON.stringify(rows), { status: 200 });
+    });
+    vi.stubGlobal("fetch", fetchMock);
+    const result = await api.history("kl", 7);
+    expect(String(fetchMock.mock.calls[0][0])).toContain("data/snapshots/history-kl.json");
+    expect(result.map((r) => r.value)).toEqual([20]);
+  });
+
+  it("snapshot mode filters weather-latest to the requested location", async () => {
+    vi.stubEnv("PROD", true);
+    vi.stubEnv("VITE_API_BASE_URL", "");
+    const rows = [
+      { location_id: "kl", location_name: "Kuala Lumpur", observed_at: "2026-01-09T00:00:00Z", temperature_c: 30, humidity_pct: 70, precipitation_mm: 0, wind_speed_kmh: 10 },
+      { location_id: "jb", location_name: "Johor Bahru", observed_at: "2026-01-09T00:00:00Z", temperature_c: 29, humidity_pct: 75, precipitation_mm: 1, wind_speed_kmh: 8 },
+    ];
+    vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify(rows), { status: 200 })));
+    const result = await api.weather("jb");
+    expect(result).toHaveLength(1);
+    expect(result[0].location_id).toBe("jb");
   });
 });
 

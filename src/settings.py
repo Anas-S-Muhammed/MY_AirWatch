@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import os
 from dataclasses import dataclass
+from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -21,19 +22,31 @@ class Location:
     longitude: float
 
 
-def locations() -> list[Location]:
+@lru_cache(maxsize=1)
+def locations_load() -> tuple[Location, ...]:
     raw = yaml.safe_load((ROOT / "config/locations.yml").read_text(encoding="utf-8"))
-    return [Location(**x) for x in raw["locations"]]
+    return tuple(Location(**x) for x in raw["locations"])
+
+
+def locations() -> list[Location]:
+    return list(locations_load())
+
+
+@lru_cache(maxsize=1)
+def thresholds_load() -> dict:
+    return yaml.safe_load((ROOT / "config/thresholds.yml").read_text(encoding="utf-8"))
 
 
 def thresholds() -> dict:
-    return yaml.safe_load((ROOT / "config/thresholds.yml").read_text(encoding="utf-8"))
+    return thresholds_load()
 
 
 def app_env() -> str:
     env = os.getenv("APP_ENV", "development").strip().lower()
     if env not in ("development", "test", "production", "staging"):
-        return "development"
+        raise ValueError(
+            f"Unknown APP_ENV '{env}'. Expected one of: development, test, production, staging."
+        )
     return env
 
 
@@ -92,6 +105,8 @@ def validate_provider_url(url: str, param_name: str) -> str:
     parsed = urlparse(url)
     if not parsed.scheme or not parsed.netloc:
         raise ValueError(f"{param_name} must be a valid URL with scheme and host: {url}")
+    if parsed.username or parsed.password:
+        raise ValueError(f"{param_name} must not contain embedded credentials")
 
     if app_env() in ("production", "staging"):
         if parsed.scheme != "https":
@@ -163,13 +178,13 @@ def request_delay_seconds() -> float:
 
 def bronze_retention_days() -> int:
     try:
-        return max(1, int(os.getenv("BRONZE_RETENTION_DAYS", "30")))
+        return max(1, min(365, int(os.getenv("BRONZE_RETENTION_DAYS", "30"))))
     except ValueError:
         return 30
 
 
 def run_report_retention_days() -> int:
     try:
-        return max(1, int(os.getenv("RUN_REPORT_RETENTION_DAYS", "30")))
+        return max(1, min(365, int(os.getenv("RUN_REPORT_RETENTION_DAYS", "30"))))
     except ValueError:
         return 30

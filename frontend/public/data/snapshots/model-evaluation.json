@@ -1,0 +1,15 @@
+[
+  {
+    "model_status": "insufficient_history",
+    "rows": 9,
+    "training_rows": 0,
+    "evaluation_rows": 0,
+    "accuracy": null,
+    "f1": null,
+    "split_day": null,
+    "features": "pm25_mean,pm25_max,pm10_mean,precipitation_mm,coverage_pct",
+    "target": "next_day_unhealthy_pm25",
+    "evaluation": "time-ordered next-day holdout",
+    "run_id": "2ff42734-7948-4b67-a6b1-6755190ef861"
+  }
+]

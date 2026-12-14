@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-12-14 12:42:46.121288+00:00",
+  "state": "stale",
+  "locations_monitored": 9,
+  "locations_reporting": 0,
+  "highest_pm25": null,
+  "active_episodes": 0,
+  "sources_healthy": 0,
+  "sources_total": 18,
+  "last_successful_run": {
+    "run_id": "ad294f72-32e1-4987-93d0-b3947f76cbd2",
+    "started_at": "2026-10-14T12:39:26.809Z",
+    "finished_at": "2026-10-14T12:40:30.909Z",
+    "status": "success",
+    "records_fetched": 1512,
+    "records_rejected": 0,
+    "warning_count": 0,
+    "error_message": null,
+    "duration_seconds": 64.099879
+  },
+  "locations": [
+    {
+      "location_id": "kuala_lumpur",
+      "location_name": "Kuala Lumpur",
+      "latitude": 3.139,
+      "longitude": 101.6869,
+      "pm25": 54.5,
+      "pm10": 54.9,
+      "temperature_c": 24.3,
+      "precipitation_mm": 0.0,
+      "coverage_pct": null,
+      "latest_observed_at": "2026-10-13T23:00:00.000Z",
+      "freshness_hours": 1477.7128114688887,
+      "status": "stale"
+    },
+    {
+      "location_id": "petaling_jaya",
+      "location_name": "Petaling Jaya",
+      "latitude": 3.1073,
+      "longitude": 101.6067,
+      "pm25": 54.5,
+      "pm10": 54.9,
+      "temperature_c": 24.8,
+      "precipitation_mm": 0.0,
+      "coverage_pct": null,
+      "latest_observed_at": "2026-10-13T23:00:00.000Z",
+      "freshness_hours": 1477.7128114688887,
+      "status": "stale"
+    },
+    {
+      "location_id": "shah_alam",
+      "location_name": "Shah Alam",
+      "latitude": 3.0738,
+      "longitude": 101.5183,
+      "pm25": 54.5,
+      "pm10": 54.9,
+      "temperature_c": 25.7,
+      "precipitation_mm": 0.0,
+      "coverage_pct": null,
+      "latest_observed_at": "2026-10-13T23:00:00.000Z",
+      "freshness_hours": 1477.7128114688887,
+      "status": "stale"
+    },
+    {
+      "location_id": "klang",
+      "location_name": "Klang",
+      "latitude": 3.0449,
+      "longitude": 101.4456,
+      "pm25": 54.5,
+      "pm10": 54.9,
+      "temperature_c": 25.4,
+      "precipitation_mm": 0.0,
+      "coverage_pct": null,
+      "latest_observed_at": "2026-10-13T23:00:00.000Z",
+      "freshness_hours": 1477.7128114688887,
+      "status": "stale"
+    },
+    {
+      "location_id": "putrajaya",
+      "location_name": "Putrajaya",
+      "latitude": 2.9264,
+      "longitude": 101.6964,
+      "pm25": 49.1,
+      "pm10": 49.6,
+      "temperature_c": 24.7,
+      "precipitation_mm": 0.0,
+      "coverage_pct": null,
+      "latest_observed_at": "2026-10-13T23:00:00.000Z",
+      "freshness_hours": 1477.7128114688887,
+      "status": "stale"
+    },
+    {
+      "location_id": "johor_bahru",
+      "location_name": "Johor Bahru",
+      "latitude": 1.4927,
+      "longitude": 103.7414,
+      "pm25": 38.2,
+      "pm10": 38.6,
+      "temperature_c": 23.7,
+      "precipitation_mm": 0.0,
+      "coverage_pct": null,
+      "latest_observed_at": "2026-10-13T23:00:00.000Z",
+      "freshness_hours": 1477.7128114688887,
+      "status": "stale"
+    },
+    {
+      "location_id": "george_town",
+      "location_name": "George Town",
+      "latitude": 5.4141,
+      "longitude": 100.3288,
+      "pm25": 22.0,
+      "pm10": 22.0,
+      "temperature_c": 26.1,
+      "precipitation_mm": 0.0,
+      "coverage_pct": null,
+      "latest_observed_at": "2026-10-13T23:00:00.000Z",
+      "freshness_hours": 1477.7128114688887,
+      "status": "stale"
+    },
+    {
+      "location_id": "kuching",
+      "location_name": "Kuching",
+      "latitude": 1.5533,
+      "longitude": 110.3592,
+      "pm25": 27.5,
+      "pm10": 28.1,
+      "temperature_c": 23.3,
+      "precipitation_mm": 0.0,
+      "coverage_pct": null,
+      "latest_observed_at": "2026-10-13T23:00:00.000Z",
+      "freshness_hours": 1477.7128114688887,
+      "status": "stale"
+    },
+    {
+      "location_id": "kota_kinabalu",
+      "location_name": "Kota Kinabalu",
+      "latitude": 5.9804,
+      "longitude": 116.0735,
+      "pm25": 16.8,
+      "pm10": 17.0,
+      "temperature_c": 25.8,
+      "precipitation_mm": 0.0,
+      "coverage_pct": null,
+      "latest_observed_at": "2026-10-13T23:00:00.000Z",
+      "freshness_hours": 1477.7128114688887,
+      "status": "stale"
+    }
+  ],
+  "thresholds": {
+    "pollutants": {
+      "pm25": {
+        "advisory": 15.0,
+        "unhealthy": 35.0,
+        "severe": 55.0
+      },
+      "pm10": {
+        "advisory": 45.0,
+        "unhealthy": 150.0,
+        "severe": 250.0
+      }
+    },
+    "freshness": {
+      "stale_hours": 6
+    },
+    "episodes": {
+      "minimum_hours": 3,
+      "pollutant": "pm25"
+    }
+  }
+}

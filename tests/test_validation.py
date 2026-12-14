@@ -102,3 +102,28 @@ def test_weather_rejects_invalid_coordinates():
     clean, warnings = validate_weather(df)
     assert clean.empty
     assert any("coordinates" in w for w in warnings)
+
+
+def test_air_rows_with_missing_natural_key_fields_are_rejected():
+    df = pd.DataFrame([
+        {
+            "observed_at": "2026-01-01T00:00:00Z",
+            "location_id": "kl",
+            "pollutant": "pm25",
+            "value": 12.0,
+            "source": None,
+            "sensor_id": "grid-kl",
+        },
+        {
+            "observed_at": "2026-01-01T01:00:00Z",
+            "location_id": "kl",
+            "pollutant": "pm25",
+            "value": 13.0,
+            "source": "open_meteo_air_quality",
+            "sensor_id": "grid-kl",
+        },
+    ])
+    clean, warnings = validate_air(df)
+    assert len(clean) == 1
+    assert clean.iloc[0]["value"] == 13.0
+    assert any("missing key fields" in w for w in warnings)

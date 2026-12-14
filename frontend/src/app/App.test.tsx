@@ -245,18 +245,20 @@ describe("AirWatch dashboard", () => {
       },
     ];
 
-    mockApi();
-    const createObjectURLMock = vi.fn(() => "blob:fake-url");
-    const revokeObjectURLMock = vi.fn();
-    vi.stubGlobal("URL", {
-      createObjectURL: createObjectURLMock,
-      revokeObjectURL: revokeObjectURLMock,
+    let capturedBlob: Blob | null = null;
+    const createObjectURLMock = vi.fn((blob: Blob) => {
+      capturedBlob = blob;
+      return "blob:fake-url";
     });
+    const urlStatics = URL as unknown as {
+      createObjectURL?: unknown;
+      revokeObjectURL?: unknown;
+    };
+    const prevCreate = urlStatics.createObjectURL;
+    const prevRevoke = urlStatics.revokeObjectURL;
+    urlStatics.createObjectURL = createObjectURLMock;
+    urlStatics.revokeObjectURL = vi.fn();
 
-    render(<App />);
-    fireEvent.click(screen.getByRole("button", { name: "Trends" }));
-
-    // Mock history fetch returning formula injection candidate
     vi.stubGlobal(
       "fetch",
       vi.fn(async (input: RequestInfo | URL) => {
@@ -264,15 +266,35 @@ describe("AirWatch dashboard", () => {
         if (url.includes("/history")) {
           return new Response(JSON.stringify(historySample), { status: 200 });
         }
+        if (url.includes("/overview")) {
+          return new Response(JSON.stringify(overview), { status: 200 });
+        }
+        if (url.includes("/data-health")) {
+          return new Response(JSON.stringify(health), { status: 200 });
+        }
         return new Response(JSON.stringify([]), { status: 200 });
       })
     );
 
-    // Trigger download
-    fireEvent.change(screen.getByLabelText("LOCATION"), { target: { value: "kl" } });
+    render(<App />);
+    fireEvent.click(screen.getByRole("button", { name: "Trends" }));
+
     const downloadBtn = await screen.findByRole("button", { name: "Download CSV" });
+    await waitFor(() => expect(downloadBtn).not.toBeDisabled());
     fireEvent.click(downloadBtn);
 
     expect(createObjectURLMock).toHaveBeenCalled();
+    expect(capturedBlob).not.toBeNull();
+    const text = await new Promise<string>((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(String(reader.result));
+      reader.onerror = () => reject(reader.error);
+      reader.readAsText(capturedBlob as unknown as Blob);
+    });
+    expect(text).toContain(`"'=cmd`);
+    expect(text).toContain(`"'@MaliciousLocation`);
+    expect(text).toContain(`"12.5"`);
+    urlStatics.createObjectURL = prevCreate;
+    urlStatics.revokeObjectURL = prevRevoke;
   });
 });

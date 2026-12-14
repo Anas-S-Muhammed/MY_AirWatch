@@ -40,6 +40,7 @@ def validate_air(df: pd.DataFrame) -> tuple[pd.DataFrame, list[str]]:
             clean = clean.loc[coords].copy()
 
     keys = [c for c in ["observed_at", "location_id", "pollutant", "source", "sensor_id"] if c in clean.columns]
+    clean = _reject_null_keys(clean, keys, warnings, "air-quality")
     if keys and clean.duplicated(keys).any():
         warnings.append("Duplicate air-quality keys detected")
         clean = clean.drop_duplicates(keys, keep="last")
@@ -93,8 +94,30 @@ def validate_weather(df: pd.DataFrame) -> tuple[pd.DataFrame, list[str]]:
         clean[column] = coerced
 
     keys = [c for c in ["observed_at", "location_id", "source"] if c in clean.columns]
+    clean = _reject_null_keys(clean, keys, warnings, "weather")
     if keys and clean.duplicated(keys).any():
         warnings.append("Duplicate weather keys detected")
         clean = clean.drop_duplicates(keys, keep="last")
 
     return clean, warnings
+
+
+def _reject_null_keys(
+    frame: pd.DataFrame, keys: list[str], warnings: list[str], label: str
+) -> pd.DataFrame:
+    """Reject rows whose natural-key fields (when present) are null or empty.
+
+    Nullable UNIQUE keys silently defeat warehouse idempotency, so key
+    completeness is enforced here before storage. Columns absent from the
+    frame are not invented; ingestion always supplies the full key set.
+    """
+    if not keys or frame.empty:
+        return frame
+    invalid = pd.Series(False, index=frame.index)
+    for column in keys:
+        values = frame[column]
+        invalid |= values.isna() | (values.astype(str).str.strip() == "")
+    if invalid.any():
+        warnings.append(f"Rejected {int(invalid.sum())} {label} row(s) with missing key fields")
+        return frame.loc[~invalid].copy()
+    return frame

@@ -110,18 +110,21 @@ def main(argv: list[str] | None = None) -> int:
     started = pd.Timestamp.now(tz="UTC")
     warnings: list[str] = []
     records, rejected, gold = 0, 0, {}
+    records_fetched = 0
     status, error = "failed", None
 
     con = None
     try:
-        con = connect(read_only=False)
-
+        # Fetch and validate before opening the DuckDB writer connection, so
+        # the single-writer warehouse is not locked during network/provider
+        # latency. The run is still recorded on failure (see except below).
         air, air_health, air_raw = fetch_air(run_id, args.days)
         weather, weather_health, weather_raw = fetch_weather(run_id, args.days, 0)
 
         _save_bronze(air_raw + weather_raw, run_id, started)
 
         raw_count = len(air) + len(weather)
+        records_fetched = raw_count
         air, air_warnings = validate_air(air)
         weather, weather_warnings = validate_weather(weather)
         rejected = raw_count - len(air) - len(weather)
@@ -131,6 +134,7 @@ def main(argv: list[str] | None = None) -> int:
         failures = int(health["status"].eq("error").sum()) if not health.empty else 0
         empty_sources = int(health["status"].eq("empty").sum()) if not health.empty else 0
 
+        con = connect(read_only=False)
         for frame, table in (
             (air, "air_quality_measurements"),
             (weather, "weather_measurements"),
@@ -140,7 +144,10 @@ def main(argv: list[str] | None = None) -> int:
                 write_df(con, table, frame, mode="append" if table == "source_health" else "upsert")
 
         records = len(air) + len(weather)
-        gold = build(con, run_id)
+        if records:
+            gold = build(con, run_id, output_dir=ROOT / "data" / "gold")
+        else:
+            warnings.append("Gold rebuild skipped: no valid observations in this run.")
 
         if failures and not records:
             status = "failed"
@@ -159,6 +166,11 @@ def main(argv: list[str] | None = None) -> int:
         warnings.append("Pipeline run stopped before all stages completed.")
         status = "failed"
         log.exception("Pipeline failed with exception")
+        if con is None:
+            try:
+                con = connect(read_only=False)
+            except Exception:  # noqa: BLE001 - run recording is best-effort here
+                con = None
 
     finished = pd.Timestamp.now(tz="UTC")
     elapsed = max(0.001, (finished - started).total_seconds())
@@ -176,7 +188,7 @@ def main(argv: list[str] | None = None) -> int:
                     finished,
                     status,
                     "incremental",
-                    records,
+                    records_fetched,
                     rejected,
                     len(warnings),
                     error,
@@ -194,7 +206,8 @@ def main(argv: list[str] | None = None) -> int:
         "finished_at": str(finished),
         "duration_seconds": round(elapsed, 3),
         "status": status,
-        "records_fetched": records,
+        "records_fetched": records_fetched,
+        "records_valid": records,
         "records_rejected": rejected,
         "warnings": warnings,
         "gold": gold,

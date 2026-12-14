@@ -11,7 +11,7 @@ from .settings import ROOT, database_path
 
 log = logging.getLogger("my_airwatch.storage")
 
-CURRENT_SCHEMA_VERSION = 2
+CURRENT_SCHEMA_VERSION = 3
 
 ALLOWED_TABLES = frozenset({
     "air_quality_measurements",
@@ -29,6 +29,12 @@ ALLOWED_TABLES = frozenset({
 })
 
 ALLOWED_MODES = frozenset({"append", "upsert", "replace"})
+
+UPSERT_KEYS: dict[str, tuple[str, ...]] = {
+    "air_quality_measurements": ("observed_at", "location_id", "pollutant", "source", "sensor_id"),
+    "weather_measurements": ("observed_at", "location_id", "source"),
+    "pipeline_runs": ("run_id",),
+}
 
 
 def _get_schema_sql() -> str:
@@ -68,6 +74,47 @@ def run_migrations(con: duckdb.DuckDBPyConnection) -> None:
             [2, datetime.now(timezone.utc), "Added duration, observation count and elapsed hours"],
         )
         current_ver = 2
+
+    if current_ver < 3:
+        log.info("Applying schema version 3: gold reconciliation and silver key NOT NULL")
+        if _table_exists(con, "alerts"):
+            con.execute("ALTER TABLE alerts ADD COLUMN IF NOT EXISTS run_id VARCHAR")
+        if _table_exists(con, "weather_association"):
+            con.execute("ALTER TABLE weather_association ADD COLUMN IF NOT EXISTS run_id VARCHAR")
+        if _table_exists(con, "pollution_episodes"):
+            con.execute("ALTER TABLE pollution_episodes ADD COLUMN IF NOT EXISTS observation_count BIGINT")
+            con.execute("ALTER TABLE pollution_episodes ADD COLUMN IF NOT EXISTS elapsed_hours BIGINT")
+        for table, columns in (
+            ("air_quality_measurements", ["observed_at", "location_id", "pollutant", "source", "sensor_id"]),
+            ("weather_measurements", ["observed_at", "location_id", "source"]),
+        ):
+            if _table_exists(con, table):
+                for column in columns:
+                    _try_set_not_null(con, table, column)
+        con.execute(
+            "INSERT OR REPLACE INTO schema_migrations (version, applied_at, description) VALUES (?, ?, ?)",
+            [3, datetime.now(timezone.utc), "Gold run_id/column reconciliation; silver key NOT NULL where clean"],
+        )
+        current_ver = 3
+
+
+def _table_exists(con: duckdb.DuckDBPyConnection, table: str) -> bool:
+    row = con.execute(
+        "SELECT COUNT(*) FROM information_schema.tables WHERE table_name = ?", [table]
+    ).fetchone()
+    return bool(row and row[0] > 0)
+
+
+def _try_set_not_null(con: duckdb.DuckDBPyConnection, table: str, column: str) -> None:
+    """Set NOT NULL only when the column currently has no NULLs; never fail migration."""
+    try:
+        nulls = con.execute(f"SELECT COUNT(*) FROM {table} WHERE {column} IS NULL").fetchone()[0]
+        if nulls:
+            log.warning("Skipping NOT NULL on %s.%s: %s NULL row(s) present", table, column, nulls)
+            return
+        con.execute(f"ALTER TABLE {table} ALTER COLUMN {column} SET NOT NULL")
+    except duckdb.Error as exc:
+        log.warning("Could not set NOT NULL on %s.%s: %s", table, column, type(exc).__name__)
 
 
 def connect(read_only: bool = False, max_retries: int = 3, retry_delay: float = 0.2) -> duckdb.DuckDBPyConnection:
@@ -111,9 +158,32 @@ def write_df(
     try:
         if mode == "replace":
             con.execute(f"CREATE OR REPLACE TABLE {table} AS SELECT * FROM incoming_frame")
-        elif mode == "upsert":
-            con.execute(f"INSERT OR REPLACE INTO {table} SELECT * FROM incoming_frame")
+            return
+
+        table_columns = [
+            row[0]
+            for row in con.execute(
+                "SELECT column_name FROM information_schema.columns "
+                "WHERE table_name = ? ORDER BY ordinal_position",
+                [table],
+            ).fetchall()
+        ]
+        insert_columns = [c for c in table_columns if c in frame.columns]
+        if not insert_columns:
+            raise ValueError(f"Frame has no columns in common with table '{table}'")
+        unknown = [c for c in frame.columns if c not in table_columns]
+        if unknown:
+            raise ValueError(f"Frame columns not present in table '{table}': {unknown}")
+        column_list = ", ".join(insert_columns)
+        select_list = ", ".join(f"incoming_frame.{c}" for c in insert_columns)
+
+        if mode == "upsert":
+            keys = UPSERT_KEYS.get(table)
+            if keys and all(k in insert_columns for k in keys):
+                condition = " AND ".join(f"{table}.{k} = incoming_frame.{k}" for k in keys)
+                con.execute(f"DELETE FROM {table} USING incoming_frame WHERE {condition}")
+            con.execute(f"INSERT INTO {table} ({column_list}) SELECT {select_list} FROM incoming_frame")
         else:
-            con.execute(f"INSERT INTO {table} SELECT * FROM incoming_frame")
+            con.execute(f"INSERT INTO {table} ({column_list}) SELECT {select_list} FROM incoming_frame")
     finally:
         con.unregister("incoming_frame")

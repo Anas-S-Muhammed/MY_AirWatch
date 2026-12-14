@@ -15,6 +15,7 @@ from pydantic import BaseModel
 
 from src.ingestion.http import sanitize_message
 from src.settings import (
+    app_env,
     cors_allowed_origins,
     database_path,
     locations,
@@ -23,10 +24,15 @@ from src.settings import (
 
 log = logging.getLogger("my_airwatch.api")
 
+_IN_PROD = app_env() in ("production", "staging")
+
 app = FastAPI(
     title="MY AirWatch",
     version="1.0.0",
     description="Read-only environmental intelligence API for configured Malaysian locations.",
+    docs_url=None if _IN_PROD else "/docs",
+    redoc_url=None if _IN_PROD else "/redoc",
+    openapi_url=None if _IN_PROD else "/openapi.json",
     openapi_tags=[
         {"name": "System", "description": "Service availability and health diagnostics."},
         {"name": "Overview", "description": "Current monitoring summary."},
@@ -43,20 +49,30 @@ app.add_middleware(
     allow_origins=cors_allowed_origins(),
     allow_credentials=False,
     allow_methods=["GET", "OPTIONS", "HEAD"],
-    allow_headers=["*"],
+    allow_headers=["Accept", "Content-Type", "X-Request-ID"],
 )
 
 
 @app.middleware("http")
 async def structured_logging_middleware(request: Request, call_next):
-    request_id = request.headers.get("X-Request-ID") or str(uuid.uuid4())
+    client_request_id = request.headers.get("X-Request-ID") or ""
+    request_id = client_request_id if re.match(r"^[A-Za-z0-9\-_]{1,64}$", client_request_id) else str(uuid.uuid4())
     request.state.request_id = request_id
     started = time.perf_counter()
+
+    def _headers(response: Response) -> Response:
+        response.headers["X-Request-ID"] = request_id
+        response.headers["X-Content-Type-Options"] = "nosniff"
+        response.headers["X-Frame-Options"] = "DENY"
+        response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
+        response.headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=()"
+        response.headers["Content-Security-Policy"] = "default-src 'none'; frame-ancestors 'none'"
+        return response
 
     try:
         response: Response = await call_next(request)
         elapsed_ms = round((time.perf_counter() - started) * 1000, 2)
-        response.headers["X-Request-ID"] = request_id
+        _headers(response)
         # Structured log entry without sensitive data
         log.info(
             "request_completed: id=%s method=%s path=%s status=%d duration_ms=%.2f",
@@ -78,7 +94,7 @@ async def structured_logging_middleware(request: Request, call_next):
             elapsed_ms,
         )
         # Safe error payload preventing stack/path/secret disclosure
-        return Response(
+        return _headers(Response(
             content=json.dumps({
                 "detail": "An internal server error occurred.",
                 "code": "internal_server_error",
@@ -86,8 +102,7 @@ async def structured_logging_middleware(request: Request, call_next):
             }),
             status_code=500,
             media_type="application/json",
-            headers={"X-Request-ID": request_id},
-        )
+        ))
 
 
 class HealthResponse(BaseModel):
@@ -141,6 +156,7 @@ class OverviewResponse(BaseModel):
     sources_total: int
     last_successful_run: PipelineRun | None = None
     locations: list[LocationStatus]
+    thresholds: dict[str, Any] = {}
 
 
 class SourceHealth(BaseModel):
@@ -189,17 +205,17 @@ class ModelEvaluation(BaseModel):
 
 
 class AirQualityRecord(BaseModel):
-    observed_at: datetime
+    observed_at: datetime | None = None
     location_id: str
     location_name: str
     pollutant: str
-    value: float
+    value: float | None = None
     unit: str
-    source: str
+    source: str | None = None
 
 
 class WeatherRecord(BaseModel):
-    observed_at: datetime
+    observed_at: datetime | None = None
     location_id: str
     location_name: str
     temperature_c: float | None = None
@@ -208,7 +224,7 @@ class WeatherRecord(BaseModel):
     wind_speed_kmh: float | None = None
     wind_direction_deg: float | None = None
     pressure_hpa: float | None = None
-    source: str
+    source: str | None = None
 
 
 class Episode(BaseModel):
@@ -321,15 +337,14 @@ def _locations() -> list[dict[str, Any]]:
     coverage_by_id = {
         r["location_id"]: min(100.0, (r["hours"] or 0) / 24 * 100) for r in coverage_rows
     }
+    stale_hours = float(thresholds().get("freshness", {}).get("stale_hours", 6))
     result: list[dict[str, Any]] = []
     for loc in configured:
         r = rows.get(loc.id, {})
         observed = r.get("latest_observed_at") or r.get("observed_at")
         freshness = _calc_freshness(observed)
         state = r.get("status") or "unknown"
-        if freshness is not None and freshness > float(
-            thresholds().get("freshness", {}).get("stale_hours", 6)
-        ):
+        if freshness is not None and freshness > stale_hours:
             state = "stale"
         result.append({
             "location_id": loc.id,
@@ -434,9 +449,11 @@ def readiness(response: Response) -> dict[str, Any]:
 
 @app.get("/health", response_model=HealthResponse, tags=["System"])
 @app.get("/api/v1/health", response_model=HealthResponse, tags=["System"])
-def health() -> dict[str, Any]:
+def health(response: Response) -> dict[str, Any]:
     path = database_path()
     state = _health_state(path.exists())
+    if state != "healthy":
+        response.status_code = 503
     return {"status": state, "timestamp": datetime.now(timezone.utc)}
 
 
@@ -478,6 +495,7 @@ def overview() -> dict[str, Any]:
         "sources_total": len(source_rows),
         "last_successful_run": _run(good_runs[0]) if good_runs else None,
         "locations": locs,
+        "thresholds": thresholds(),
     }
 
 
@@ -511,7 +529,7 @@ def air_history(
     limit: int = Query(5000, ge=1, le=20000),
 ) -> list[dict[str, Any]]:
     loc_id = _validate_location_id_input(location_id)
-    clauses = ["observed_at >= CURRENT_TIMESTAMP - (? * INTERVAL '1 day')"]
+    clauses = ["observed_at >= CURRENT_TIMESTAMP - (? * INTERVAL '1 day')", "value IS NOT NULL"]
     params: list[Any] = [days]
     if loc_id:
         clauses.append("location_id = ?")
@@ -530,14 +548,17 @@ def air_history(
 
 
 @app.get("/api/v1/weather/latest", response_model=list[WeatherRecord], tags=["Weather"])
-def weather_latest(location_id: str | None = None) -> list[dict[str, Any]]:
+def weather_latest(
+    location_id: str | None = None,
+    limit: int = Query(100, ge=1, le=1000),
+) -> list[dict[str, Any]]:
     loc_id = _validate_location_id_input(location_id)
     where = "WHERE location_id = ?" if loc_id else ""
-    params: list[Any] = [loc_id] if loc_id else []
+    params: list[Any] = ([loc_id] if loc_id else []) + [limit]
     sql = (
         "SELECT * EXCLUDE (rn) FROM ("
         "SELECT *, ROW_NUMBER() OVER (PARTITION BY location_id ORDER BY observed_at DESC) AS rn "
-        f"FROM weather_measurements {where}) WHERE rn = 1 ORDER BY location_name"
+        f"FROM weather_measurements {where}) WHERE rn = 1 ORDER BY location_name LIMIT ?"
     )
     return _maybe(sql, params)
 
@@ -552,7 +573,7 @@ def get_episodes(
     params: list[Any] = ([loc_id] if loc_id else []) + [limit]
     sql = (
         "SELECT episode_id, location_id, started_at, ended_at, "
-        "duration_hours, peak_pm25, severity, is_active "
+        "duration_hours, observation_count, elapsed_hours, peak_pm25, severity, is_active "
         f"FROM pollution_episodes {where} ORDER BY started_at DESC LIMIT ?"
     )
     rows = _maybe(sql, params)
@@ -575,7 +596,7 @@ def model_evaluation() -> list[dict[str, Any]]:
     return _maybe(
         "SELECT model_status, rows, training_rows, evaluation_rows, "
         "accuracy, f1, split_day, features, target, evaluation, run_id "
-        "FROM model_evaluation"
+        "FROM model_evaluation LIMIT 100"
     )
 
 

@@ -78,13 +78,13 @@ def test_schema_migration_preserves_old_records_and_is_idempotent(tmp_path, monk
         assert "observation_count" in ep_cols
         assert "elapsed_hours" in ep_cols
 
-        # 3. Assert schema_migrations shows version 2
+        # 3. Assert schema_migrations shows version 3
         max_ver = upgraded_con.execute("SELECT MAX(version) FROM schema_migrations").fetchone()[0]
-        assert max_ver == 2
+        assert max_ver == 3
 
-        # 4. Assert re-running migrations is idempotent
+        # 4. Assert schema_migrations table is present and re-running is idempotent
         storage.run_migrations(upgraded_con)
         max_ver_again = upgraded_con.execute("SELECT MAX(version) FROM schema_migrations").fetchone()[0]
-        assert max_ver_again == 2
+        assert max_ver_again == 3
     finally:
         upgraded_con.close()

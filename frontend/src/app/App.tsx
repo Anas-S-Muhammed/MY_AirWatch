@@ -27,6 +27,7 @@ import {
 import { api, ApiConfigError } from "../lib/api";
 import Landing from "../components/Landing";
 import MalaysiaMap from "../components/MalaysiaMap";
+import ErrorBoundary from "../components/ErrorBoundary";
 const TrendChart = lazy(() => import("../components/TrendChart"));
 import type {
   DataHealth,
@@ -412,6 +413,8 @@ export default function App() {
             <button
               key={n.id}
               className={page === n.id ? "nav-item active" : "nav-item"}
+              aria-label={n.label}
+              aria-current={page === n.id ? "page" : undefined}
               onClick={() => navigate(n.id)}
             >
               <n.icon size={17} />
@@ -470,7 +473,14 @@ export default function App() {
             />
           )}
 
-          {page === "map" && <MalaysiaMap locations={overview?.locations ?? []} />}
+          {page === "map" && (
+            <ErrorBoundary fallbackTitle="The national map could not be displayed.">
+              <MalaysiaMap
+                locations={overview?.locations ?? []}
+                thresholds={overview?.thresholds?.pollutants}
+              />
+            </ErrorBoundary>
+          )}
 
           {page === "overview" && (
             <>
@@ -778,9 +788,11 @@ export default function App() {
                 {historyLoading ? (
                   <Skeleton />
                 ) : chart.length ? (
-                  <Suspense fallback={<Skeleton />}>
-                    <TrendChart data={chart} weather={weather} />
-                  </Suspense>
+                  <ErrorBoundary fallbackTitle="The trend chart could not be displayed.">
+                    <Suspense fallback={<Skeleton />}>
+                      <TrendChart data={chart} weather={weather} />
+                    </Suspense>
+                  </ErrorBoundary>
                 ) : (
                   <Empty
                     title="No readings in this window"

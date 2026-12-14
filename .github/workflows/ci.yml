@@ -54,8 +54,6 @@ jobs:
       - name: Test
         run: npm test -- --run
         working-directory: frontend
-      - name: Production Build
+      - name: Production Build (snapshot mode, no live API configured)
         run: npm run build
-        env:
-          VITE_API_BASE_URL: https://api.my-airwatch.example.com
         working-directory: frontend

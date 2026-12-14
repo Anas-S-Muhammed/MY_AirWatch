@@ -16,4 +16,12 @@ describe("Malaysia map concentration bands", () => {
     expect(classifyConcentration(250, "pm10")).toBe("severe");
     expect(classifyConcentration(null, "pm10")).toBe("no-reading");
   });
+
+  it("honours API-provided threshold bands over the built-in fallback", () => {
+    const bands = { pm25: { advisory: 10, unhealthy: 25, severe: 50 } };
+    expect(classifyConcentration(11, "pm25", bands)).toBe("elevated");
+    expect(classifyConcentration(14, "pm25")).toBe("lower");
+    expect(classifyConcentration(26, "pm25", bands)).toBe("high");
+    expect(classifyConcentration(51, "pm25", bands)).toBe("severe");
+  });
 });

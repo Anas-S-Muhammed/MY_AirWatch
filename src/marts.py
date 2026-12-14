@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+from pathlib import Path
+
 import pandas as pd
 
 from .models.train_pm25 import evaluate_frame
@@ -69,15 +71,30 @@ def detect_episodes(wide: pd.DataFrame) -> list[dict]:
     return episodes
 
 
-def build(con, run_id: str) -> dict:
-    output = ROOT / "data/gold"
+def _model_frame(row: dict) -> pd.DataFrame:
+    """Build the model_evaluation frame with pinned column types.
+
+    Without explicit casts an all-NULL evaluation infers INTEGER columns for
+    accuracy/f1/split_day, silently drifting from db/schema.sql.
+    """
+    frame = pd.DataFrame([row])
+    for column in ("rows", "training_rows", "evaluation_rows"):
+        frame[column] = pd.to_numeric(frame[column], errors="coerce").fillna(0).astype("int64")
+    for column in ("accuracy", "f1"):
+        frame[column] = pd.to_numeric(frame[column], errors="coerce").astype("float64")
+    frame["split_day"] = frame["split_day"].astype("object")
+    return frame
+
+
+def build(con, run_id: str, output_dir: Path | None = None) -> dict:
+    output = Path(output_dir) if output_dir is not None else ROOT / "data/gold"
     output.mkdir(parents=True, exist_ok=True)
     air = con.execute("SELECT * FROM air_quality_measurements").df()
     weather = con.execute("SELECT * FROM weather_measurements").df()
 
     if air.empty:
         model_row = {**evaluate_frame(pd.DataFrame()), "run_id": run_id}
-        con.register("model_eval_frame", pd.DataFrame([model_row]))
+        con.register("model_eval_frame", _model_frame(model_row))
         con.execute("CREATE OR REPLACE TABLE model_evaluation AS SELECT * FROM model_eval_frame")
         con.unregister("model_eval_frame")
         return {
@@ -188,6 +205,7 @@ def build(con, run_id: str) -> dict:
                     "metric_value": row["pm25"],
                     "threshold_value": limit,
                     "message": "Latest available PM2.5 observation is at or above the configured threshold.",
+                    "run_id": run_id,
                 })
     alerts_frame = pd.DataFrame(
         alerts,
@@ -200,6 +218,7 @@ def build(con, run_id: str) -> dict:
             "metric_value",
             "threshold_value",
             "message",
+            "run_id",
         ],
     )
 
@@ -212,6 +231,7 @@ def build(con, run_id: str) -> dict:
                     "correlation": None,
                     "sample_size": 0,
                     "status": "unavailable",
+                    "run_id": run_id,
                 })
                 continue
             pairs = wide[["pm25", field]].dropna()
@@ -221,13 +241,14 @@ def build(con, run_id: str) -> dict:
                 "correlation": float(pairs.corr(method="spearman").iloc[0, 1]) if enough else None,
                 "sample_size": len(pairs),
                 "status": "descriptive_association" if enough else "insufficient_history",
+                "run_id": run_id,
             })
     association_frame = pd.DataFrame(
         associations,
-        columns=["metric", "correlation", "sample_size", "status"],
+        columns=["metric", "correlation", "sample_size", "status", "run_id"],
     )
 
-    model_evaluation = pd.DataFrame([{**evaluate_frame(daily), "run_id": run_id}])
+    model_evaluation = _model_frame({**evaluate_frame(daily), "run_id": run_id})
 
     products = {
         "model_evaluation": model_evaluation,

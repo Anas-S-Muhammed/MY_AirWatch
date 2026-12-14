@@ -1,16 +1,26 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Activity, MapPin, Search, Wind } from "lucide-react";
 import L from "leaflet";
-import type { LocationStatus } from "../types/api";
+import type { LocationStatus, PollutantThresholds } from "../types/api";
 import "leaflet/dist/leaflet.css";
 import "./MalaysiaMap.css";
 import "./MalaysiaMap.extra.css";
 
 type Pollutant = "pm25" | "pm10";
+type ThresholdBands = Partial<Record<Pollutant, PollutantThresholds>>;
 
-export function classifyConcentration(value: number | null | undefined, pollutant: Pollutant) {
+const FALLBACK_BANDS: Record<Pollutant, PollutantThresholds> = {
+  pm25: { advisory: 15, unhealthy: 35, severe: 55 },
+  pm10: { advisory: 45, unhealthy: 150, severe: 250 },
+};
+
+export function classifyConcentration(
+  value: number | null | undefined,
+  pollutant: Pollutant,
+  bands?: ThresholdBands
+) {
   if (value == null) return "no-reading";
-  const [advisory, unhealthy, severe] = pollutant === "pm25" ? [15, 35, 55] : [45, 150, 250];
+  const { advisory, unhealthy, severe } = bands?.[pollutant] ?? FALLBACK_BANDS[pollutant];
   return value >= severe ? "severe" : value >= unhealthy ? "high" : value >= advisory ? "elevated" : "lower";
 }
 
@@ -36,7 +46,7 @@ function tooltipHtml(item: LocationStatus, pollutant: Pollutant, reading: number
   return div;
 }
 
-export default function MalaysiaMap({ locations }: { locations: LocationStatus[] }) {
+export default function MalaysiaMap({ locations, thresholds }: { locations: LocationStatus[]; thresholds?: ThresholdBands }) {
   const mapNode = useRef<HTMLDivElement>(null);
   const mapInstance = useRef<L.Map | null>(null);
   const markerLayer = useRef<L.LayerGroup | null>(null);
@@ -105,7 +115,7 @@ export default function MalaysiaMap({ locations }: { locations: LocationStatus[]
       const id = item.location_id;
       rendered.add(id);
       const reading = pollutant === "pm25" ? item.pm25 : item.pm10;
-      const category = classifyConcentration(reading, pollutant);
+      const category = classifyConcentration(reading, pollutant, thresholds);
       const stale = item.status === "stale";
       const selected = selectedId === id;
       const icon = L.divIcon({ className: "air-marker-wrap", html: `<span class="air-marker ${category}${stale ? " is-stale" : ""}${selected ? " is-selected" : ""}"><i></i></span>`, iconSize: [30, 30], iconAnchor: [15, 15] });
@@ -130,7 +140,7 @@ export default function MalaysiaMap({ locations }: { locations: LocationStatus[]
         markers.delete(id);
       }
     }
-  }, [filtered, mapReady, pollutant, selectedId]);
+  }, [filtered, mapReady, pollutant, selectedId, thresholds]);
 
   const reportingCount = validLocations.filter((item) => (pollutant === "pm25" ? item.pm25 : item.pm10) != null).length;
 
@@ -153,7 +163,7 @@ export default function MalaysiaMap({ locations }: { locations: LocationStatus[]
       </div>
       <aside className="map-locations-panel">
         <div className="locations-panel-head"><div><span className="eyebrow">MONITORING NETWORK</span><h2>Locations <span>{filtered.length}</span></h2></div><Wind size={17}/></div>
-        <div className="location-list">{filtered.map((item) => {const reading = pollutant === "pm25" ? item.pm25 : item.pm10;const category = classifyConcentration(reading, pollutant);return <button key={item.location_id} className={`location-item${selectedId === item.location_id ? " active" : ""}`} onClick={() => {setSelectedId(item.location_id);if(item.latitude != null && item.longitude != null)mapInstance.current?.flyTo([item.latitude, item.longitude], 8, { duration: 0.7 });}}><i className={`location-status ${category}${item.status === "stale" ? " stale" : ""}`}/><span className="location-copy"><b>{item.location_name}</b><small>{item.status} · {item.freshness_hours == null ? "time unavailable" : `${display(item.freshness_hours)}h old`}</small></span><span className="location-reading">{display(reading)}<small>µg/m³</small></span></button>})}{filtered.length === 0 && <p className="map-empty"><MapPin size={17}/> No configured locations match “{query}”.</p>}</div>
+        <div className="location-list">{filtered.map((item) => {const reading = pollutant === "pm25" ? item.pm25 : item.pm10;const category = classifyConcentration(reading, pollutant, thresholds);return <button key={item.location_id} className={`location-item${selectedId === item.location_id ? " active" : ""}`} aria-pressed={selectedId === item.location_id} aria-label={`${item.location_name}: ${category}, status ${item.status}`} onClick={() => {setSelectedId(item.location_id);if(item.latitude != null && item.longitude != null)mapInstance.current?.flyTo([item.latitude, item.longitude], 8, { duration: 0.7 });}}><i className={`location-status ${category}${item.status === "stale" ? " stale" : ""}`}/><span className="location-copy"><b>{item.location_name}</b><small>{item.status} · {item.freshness_hours == null ? "time unavailable" : `${display(item.freshness_hours)}h old`}</small></span><span className="location-reading">{display(reading)}<small>µg/m³</small></span></button>})}{filtered.length === 0 && <p className="map-empty"><MapPin size={17}/> No configured locations match “{query}”.</p>}</div>
         {selected && <div className="map-selection"><span className="eyebrow">SELECTED LOCATION</span><h3>{selected.location_name}</h3><div className="selection-value"><b>{display(pollutant === "pm25" ? selected.pm25 : selected.pm10)}</b><span>{pollutant === "pm25" ? "PM2.5" : "PM10"}<small>µg/m³</small></span></div><p>Last source observation<br/><strong>{observedAt(selected.latest_observed_at)}</strong></p><button onClick={() => window.dispatchEvent(new CustomEvent("airwatch:open-trends", { detail: selected.location_id }))}>Explore its history <span>↗</span></button></div>}
       </aside>
     </div>
