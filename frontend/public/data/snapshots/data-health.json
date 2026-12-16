@@ -1,356 +1,288 @@
 {
-  "state": "failed",
-  "evaluated_at": "2026-12-14 12:42:46.364028+00:00",
+  "state": "healthy",
+  "evaluated_at": "2026-12-16 01:49:09.807470+00:00",
   "latest_successful_run": {
-    "run_id": "ad294f72-32e1-4987-93d0-b3947f76cbd2",
-    "started_at": "2026-10-14T12:39:26.809Z",
-    "finished_at": "2026-10-14T12:40:30.909Z",
+    "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832",
+    "started_at": "2026-12-16T01:49:01.128Z",
+    "finished_at": "2026-12-16T01:49:08.750Z",
     "status": "success",
-    "records_fetched": 1512,
+    "records_fetched": 45360,
     "records_rejected": 0,
     "warning_count": 0,
     "error_message": null,
-    "duration_seconds": 64.099879
+    "duration_seconds": 7.621467
   },
   "latest_run": {
-    "run_id": "48976953-ffb2-4c40-bf8d-a5c55cad6b4e",
-    "started_at": "2026-10-20T16:05:29.634Z",
-    "finished_at": "2026-10-20T16:07:07.801Z",
-    "status": "failed",
-    "records_fetched": 0,
+    "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832",
+    "started_at": "2026-12-16T01:49:01.128Z",
+    "finished_at": "2026-12-16T01:49:08.750Z",
+    "status": "success",
+    "records_fetched": 45360,
     "records_rejected": 0,
-    "warning_count": 3,
+    "warning_count": 0,
     "error_message": null,
-    "duration_seconds": 98.167332
+    "duration_seconds": 7.621467
   },
   "sources": [
     {
       "source": "open_meteo",
       "location_id": "george_town",
-      "checked_at": "2026-10-20T16:06:43.347Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:06.979Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 720,
+      "request_seconds": 0.018,
+      "error_message": null
     },
     {
       "source": "open_meteo",
       "location_id": "johor_bahru",
-      "checked_at": "2026-10-20T16:06:38.700Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:06.687Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 720,
+      "request_seconds": 0.018,
+      "error_message": null
     },
     {
       "source": "open_meteo",
       "location_id": "klang",
-      "checked_at": "2026-10-20T16:06:28.928Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:06.113Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 720,
+      "request_seconds": 0.019,
+      "error_message": null
     },
     {
       "source": "open_meteo",
       "location_id": "kota_kinabalu",
-      "checked_at": "2026-10-20T16:06:52.701Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:07.717Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 720,
+      "request_seconds": 0.018,
+      "error_message": null
     },
     {
       "source": "open_meteo",
       "location_id": "kuala_lumpur",
-      "checked_at": "2026-10-20T16:06:14.571Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:04.918Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 720,
+      "request_seconds": 0.192,
+      "error_message": null
     },
     {
       "source": "open_meteo",
       "location_id": "kuching",
-      "checked_at": "2026-10-20T16:06:47.991Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:07.271Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 720,
+      "request_seconds": 0.181,
+      "error_message": null
     },
     {
       "source": "open_meteo",
       "location_id": "petaling_jaya",
-      "checked_at": "2026-10-20T16:06:19.422Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:05.378Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 720,
+      "request_seconds": 0.018,
+      "error_message": null
     },
     {
       "source": "open_meteo",
       "location_id": "putrajaya",
-      "checked_at": "2026-10-20T16:06:33.757Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:06.402Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 720,
+      "request_seconds": 0.018,
+      "error_message": null
     },
     {
       "source": "open_meteo",
       "location_id": "shah_alam",
-      "checked_at": "2026-10-20T16:06:24.118Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:05.663Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 720,
+      "request_seconds": 0.18,
+      "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "george_town",
-      "checked_at": "2026-10-20T16:06:00.226Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:03.773Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 4320,
+      "request_seconds": 0.101,
+      "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "johor_bahru",
-      "checked_at": "2026-10-20T16:05:55.516Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:03.399Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 4320,
+      "request_seconds": 0.1,
+      "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "klang",
-      "checked_at": "2026-10-20T16:05:46.072Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:02.604Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 4320,
+      "request_seconds": 0.1,
+      "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "kota_kinabalu",
-      "checked_at": "2026-10-20T16:06:09.916Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:04.523Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 4320,
+      "request_seconds": 0.1,
+      "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "kuala_lumpur",
-      "checked_at": "2026-10-20T16:05:30.075Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:01.156Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 4320,
+      "request_seconds": 0.43,
+      "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "kuching",
-      "checked_at": "2026-10-20T16:06:05.022Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:04.149Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 4320,
+      "request_seconds": 0.101,
+      "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "petaling_jaya",
-      "checked_at": "2026-10-20T16:05:35.919Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:01.859Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 4320,
+      "request_seconds": 0.1,
+      "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "putrajaya",
-      "checked_at": "2026-10-20T16:05:50.720Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:02.978Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 4320,
+      "request_seconds": 0.101,
+      "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "shah_alam",
-      "checked_at": "2026-10-20T16:05:41.247Z",
-      "status": "error",
-      "http_status": null,
-      "records_received": 0,
-      "request_seconds": null,
-      "error_message": "JSON request failed after 3 attempts: ConnectError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions"
+      "checked_at": "2026-12-16T01:49:02.231Z",
+      "status": "ok",
+      "http_status": 200,
+      "records_received": 4320,
+      "request_seconds": 0.101,
+      "error_message": null
     }
   ],
-  "stale_locations": [
-    "kuala_lumpur",
-    "petaling_jaya",
-    "shah_alam",
-    "klang",
-    "putrajaya",
-    "johor_bahru",
-    "george_town",
-    "kuching",
-    "kota_kinabalu"
-  ],
+  "stale_locations": [],
   "coverage": [
     {
       "location_id": "kuala_lumpur",
       "location_name": "Kuala Lumpur",
-      "coverage_pct": null,
-      "latest_observed_at": "2026-10-13T23:00:00.000Z",
-      "state": "stale"
+      "coverage_pct": 91.66666666666666,
+      "latest_observed_at": "2026-12-15T23:00:00.000Z",
+      "state": "healthy"
     },
     {
       "location_id": "petaling_jaya",
       "location_name": "Petaling Jaya",
-      "coverage_pct": null,
-      "latest_observed_at": "2026-10-13T23:00:00.000Z",
-      "state": "stale"
+      "coverage_pct": 91.66666666666666,
+      "latest_observed_at": "2026-12-15T23:00:00.000Z",
+      "state": "healthy"
     },
     {
       "location_id": "shah_alam",
       "location_name": "Shah Alam",
-      "coverage_pct": null,
-      "latest_observed_at": "2026-10-13T23:00:00.000Z",
-      "state": "stale"
+      "coverage_pct": 91.66666666666666,
+      "latest_observed_at": "2026-12-15T23:00:00.000Z",
+      "state": "healthy"
     },
     {
       "location_id": "klang",
       "location_name": "Klang",
-      "coverage_pct": null,
-      "latest_observed_at": "2026-10-13T23:00:00.000Z",
-      "state": "stale"
+      "coverage_pct": 91.66666666666666,
+      "latest_observed_at": "2026-12-15T23:00:00.000Z",
+      "state": "healthy"
     },
     {
       "location_id": "putrajaya",
       "location_name": "Putrajaya",
-      "coverage_pct": null,
-      "latest_observed_at": "2026-10-13T23:00:00.000Z",
-      "state": "stale"
+      "coverage_pct": 91.66666666666666,
+      "latest_observed_at": "2026-12-15T23:00:00.000Z",
+      "state": "healthy"
     },
     {
       "location_id": "johor_bahru",
       "location_name": "Johor Bahru",
-      "coverage_pct": null,
-      "latest_observed_at": "2026-10-13T23:00:00.000Z",
-      "state": "stale"
+      "coverage_pct": 91.66666666666666,
+      "latest_observed_at": "2026-12-15T23:00:00.000Z",
+      "state": "healthy"
     },
     {
       "location_id": "george_town",
       "location_name": "George Town",
-      "coverage_pct": null,
-      "latest_observed_at": "2026-10-13T23:00:00.000Z",
-      "state": "stale"
+      "coverage_pct": 91.66666666666666,
+      "latest_observed_at": "2026-12-15T23:00:00.000Z",
+      "state": "healthy"
     },
     {
       "location_id": "kuching",
       "location_name": "Kuching",
-      "coverage_pct": null,
-      "latest_observed_at": "2026-10-13T23:00:00.000Z",
-      "state": "stale"
+      "coverage_pct": 91.66666666666666,
+      "latest_observed_at": "2026-12-15T23:00:00.000Z",
+      "state": "healthy"
     },
     {
       "location_id": "kota_kinabalu",
       "location_name": "Kota Kinabalu",
-      "coverage_pct": null,
-      "latest_observed_at": "2026-10-13T23:00:00.000Z",
-      "state": "stale"
+      "coverage_pct": 91.66666666666666,
+      "latest_observed_at": "2026-12-15T23:00:00.000Z",
+      "state": "healthy"
     }
   ],
-  "warnings": [
-    "One or more source checks failed; inspect the source status list.",
-    "9 configured location(s) have observations older than the freshness threshold."
-  ],
+  "warnings": [],
   "pipeline_runs": [
     {
-      "run_id": "48976953-ffb2-4c40-bf8d-a5c55cad6b4e",
-      "started_at": "2026-10-20T16:05:29.634Z",
-      "finished_at": "2026-10-20T16:07:07.801Z",
-      "status": "failed",
-      "records_fetched": 0,
-      "records_rejected": 0,
-      "warning_count": 3,
-      "error_message": null,
-      "duration_seconds": 98.167332
-    },
-    {
-      "run_id": "ad294f72-32e1-4987-93d0-b3947f76cbd2",
-      "started_at": "2026-10-14T12:39:26.809Z",
-      "finished_at": "2026-10-14T12:40:30.909Z",
+      "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832",
+      "started_at": "2026-12-16T01:49:01.128Z",
+      "finished_at": "2026-12-16T01:49:08.750Z",
       "status": "success",
-      "records_fetched": 1512,
+      "records_fetched": 45360,
       "records_rejected": 0,
       "warning_count": 0,
       "error_message": null,
-      "duration_seconds": 64.099879
-    },
-    {
-      "run_id": "0e62cb34-f101-4d95-a705-4fad6431496d",
-      "started_at": "2026-10-14T12:29:01.900Z",
-      "finished_at": "2026-10-14T12:29:54.028Z",
-      "status": "success",
-      "records_fetched": 1512,
-      "records_rejected": 0,
-      "warning_count": 0,
-      "error_message": null,
-      "duration_seconds": 52.127413
-    },
-    {
-      "run_id": "529093a6-2225-437c-88a6-c8387794d5ef",
-      "started_at": "2026-10-14T12:26:32.611Z",
-      "finished_at": "2026-10-14T12:28:09.674Z",
-      "status": "failed",
-      "records_fetched": 0,
-      "records_rejected": 0,
-      "warning_count": 1,
-      "error_message": "BinderException: Binder Error: There are no UNIQUE[PATH] KEY=[REDACTED] that refer to this table, specify ON CONFLICT columns manually",
-      "duration_seconds": 97.062254
-    },
-    {
-      "run_id": "70b5258a-3d17-4e1d-a076-45d07b3cd0ae",
-      "started_at": "2026-10-14T11:15:13.266Z",
-      "finished_at": "2026-10-14T11:16:10.894Z",
-      "status": "success",
-      "records_fetched": 1728,
-      "records_rejected": 0,
-      "warning_count": 0,
-      "error_message": null,
-      "duration_seconds": null
-    },
-    {
-      "run_id": "3b4b91d0-9ede-4242-970f-166aa210eb14",
-      "started_at": "2026-10-14T11:12:32.676Z",
-      "finished_at": "2026-10-14T11:13:29.463Z",
-      "status": "success",
-      "records_fetched": 3240,
-      "records_rejected": 0,
-      "warning_count": 0,
-      "error_message": null,
-      "duration_seconds": null
+      "duration_seconds": 7.621467
     }
   ]
 }
