@@ -1,278 +1,301 @@
 {
-  "state": "healthy",
-  "evaluated_at": "2026-12-16 01:49:09.807470+00:00",
+  "state": "degraded",
+  "evaluated_at": "2026-12-16 16:35:25.707032+00:00",
   "latest_successful_run": {
-    "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832",
-    "started_at": "2026-12-16T01:49:01.128Z",
-    "finished_at": "2026-12-16T01:49:08.750Z",
+    "run_id": "2a7dd73c-f6f5-46b1-8db8-dc8b2f1b91a9",
+    "started_at": "2026-12-16T16:35:18.554Z",
+    "finished_at": "2026-12-16T16:35:24.748Z",
     "status": "success",
     "records_fetched": 45360,
     "records_rejected": 0,
     "warning_count": 0,
     "error_message": null,
-    "duration_seconds": 7.621467
+    "duration_seconds": 6.193945
   },
   "latest_run": {
-    "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832",
-    "started_at": "2026-12-16T01:49:01.128Z",
-    "finished_at": "2026-12-16T01:49:08.750Z",
+    "run_id": "2a7dd73c-f6f5-46b1-8db8-dc8b2f1b91a9",
+    "started_at": "2026-12-16T16:35:18.554Z",
+    "finished_at": "2026-12-16T16:35:24.748Z",
     "status": "success",
     "records_fetched": 45360,
     "records_rejected": 0,
     "warning_count": 0,
     "error_message": null,
-    "duration_seconds": 7.621467
+    "duration_seconds": 6.193945
   },
   "sources": [
     {
       "source": "open_meteo",
       "location_id": "george_town",
-      "checked_at": "2026-12-16T01:49:06.979Z",
+      "checked_at": "2026-12-16T16:35:23.039Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 720,
-      "request_seconds": 0.018,
+      "request_seconds": 0.022,
       "error_message": null
     },
     {
       "source": "open_meteo",
       "location_id": "johor_bahru",
-      "checked_at": "2026-12-16T01:49:06.687Z",
+      "checked_at": "2026-12-16T16:35:22.830Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 720,
-      "request_seconds": 0.018,
+      "request_seconds": 0.022,
       "error_message": null
     },
     {
       "source": "open_meteo",
       "location_id": "klang",
-      "checked_at": "2026-12-16T01:49:06.113Z",
+      "checked_at": "2026-12-16T16:35:22.410Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 720,
-      "request_seconds": 0.019,
+      "request_seconds": 0.022,
       "error_message": null
     },
     {
       "source": "open_meteo",
       "location_id": "kota_kinabalu",
-      "checked_at": "2026-12-16T01:49:07.717Z",
+      "checked_at": "2026-12-16T16:35:23.467Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 720,
-      "request_seconds": 0.018,
+      "request_seconds": 0.022,
       "error_message": null
     },
     {
       "source": "open_meteo",
       "location_id": "kuala_lumpur",
-      "checked_at": "2026-12-16T01:49:04.918Z",
+      "checked_at": "2026-12-16T16:35:21.686Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 720,
-      "request_seconds": 0.192,
+      "request_seconds": 0.112,
       "error_message": null
     },
     {
       "source": "open_meteo",
       "location_id": "kuching",
-      "checked_at": "2026-12-16T01:49:07.271Z",
+      "checked_at": "2026-12-16T16:35:23.258Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 720,
-      "request_seconds": 0.181,
+      "request_seconds": 0.022,
       "error_message": null
     },
     {
       "source": "open_meteo",
       "location_id": "petaling_jaya",
-      "checked_at": "2026-12-16T01:49:05.378Z",
+      "checked_at": "2026-12-16T16:35:21.992Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 720,
-      "request_seconds": 0.018,
+      "request_seconds": 0.022,
       "error_message": null
     },
     {
       "source": "open_meteo",
       "location_id": "putrajaya",
-      "checked_at": "2026-12-16T01:49:06.402Z",
+      "checked_at": "2026-12-16T16:35:22.621Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 720,
-      "request_seconds": 0.018,
+      "request_seconds": 0.022,
       "error_message": null
     },
     {
       "source": "open_meteo",
       "location_id": "shah_alam",
-      "checked_at": "2026-12-16T01:49:05.663Z",
+      "checked_at": "2026-12-16T16:35:22.202Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 720,
-      "request_seconds": 0.18,
+      "request_seconds": 0.022,
       "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "george_town",
-      "checked_at": "2026-12-16T01:49:03.773Z",
+      "checked_at": "2026-12-16T16:35:20.785Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 4320,
-      "request_seconds": 0.101,
+      "request_seconds": 0.103,
       "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "johor_bahru",
-      "checked_at": "2026-12-16T01:49:03.399Z",
+      "checked_at": "2026-12-16T16:35:20.487Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 4320,
-      "request_seconds": 0.1,
+      "request_seconds": 0.103,
       "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "klang",
-      "checked_at": "2026-12-16T01:49:02.604Z",
+      "checked_at": "2026-12-16T16:35:19.843Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 4320,
-      "request_seconds": 0.1,
+      "request_seconds": 0.104,
       "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "kota_kinabalu",
-      "checked_at": "2026-12-16T01:49:04.523Z",
+      "checked_at": "2026-12-16T16:35:21.380Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 4320,
-      "request_seconds": 0.1,
+      "request_seconds": 0.103,
       "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "kuala_lumpur",
-      "checked_at": "2026-12-16T01:49:01.156Z",
+      "checked_at": "2026-12-16T16:35:18.576Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 4320,
-      "request_seconds": 0.43,
+      "request_seconds": 0.418,
       "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "kuching",
-      "checked_at": "2026-12-16T01:49:04.149Z",
+      "checked_at": "2026-12-16T16:35:21.081Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 4320,
-      "request_seconds": 0.101,
+      "request_seconds": 0.103,
       "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "petaling_jaya",
-      "checked_at": "2026-12-16T01:49:01.859Z",
+      "checked_at": "2026-12-16T16:35:19.197Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 4320,
-      "request_seconds": 0.1,
+      "request_seconds": 0.103,
       "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "putrajaya",
-      "checked_at": "2026-12-16T01:49:02.978Z",
+      "checked_at": "2026-12-16T16:35:20.139Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 4320,
-      "request_seconds": 0.101,
+      "request_seconds": 0.103,
       "error_message": null
     },
     {
       "source": "open_meteo_air_quality",
       "location_id": "shah_alam",
-      "checked_at": "2026-12-16T01:49:02.231Z",
+      "checked_at": "2026-12-16T16:35:19.512Z",
       "status": "ok",
       "http_status": 200,
       "records_received": 4320,
-      "request_seconds": 0.101,
+      "request_seconds": 0.104,
       "error_message": null
     }
   ],
-  "stale_locations": [],
+  "stale_locations": [
+    "kuala_lumpur",
+    "petaling_jaya",
+    "shah_alam",
+    "klang",
+    "putrajaya",
+    "johor_bahru",
+    "george_town",
+    "kuching",
+    "kota_kinabalu"
+  ],
   "coverage": [
     {
       "location_id": "kuala_lumpur",
       "location_name": "Kuala Lumpur",
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "state": "healthy"
+      "state": "stale"
     },
     {
       "location_id": "petaling_jaya",
       "location_name": "Petaling Jaya",
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "state": "healthy"
+      "state": "stale"
     },
     {
       "location_id": "shah_alam",
       "location_name": "Shah Alam",
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "state": "healthy"
+      "state": "stale"
     },
     {
       "location_id": "klang",
       "location_name": "Klang",
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "state": "healthy"
+      "state": "stale"
     },
     {
       "location_id": "putrajaya",
       "location_name": "Putrajaya",
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "state": "healthy"
+      "state": "stale"
     },
     {
       "location_id": "johor_bahru",
       "location_name": "Johor Bahru",
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "state": "healthy"
+      "state": "stale"
     },
     {
       "location_id": "george_town",
       "location_name": "George Town",
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "state": "healthy"
+      "state": "stale"
     },
     {
       "location_id": "kuching",
       "location_name": "Kuching",
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "state": "healthy"
+      "state": "stale"
     },
     {
       "location_id": "kota_kinabalu",
       "location_name": "Kota Kinabalu",
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "state": "healthy"
+      "state": "stale"
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "9 configured location(s) have observations older than the freshness threshold."
+  ],
   "pipeline_runs": [
+    {
+      "run_id": "2a7dd73c-f6f5-46b1-8db8-dc8b2f1b91a9",
+      "started_at": "2026-12-16T16:35:18.554Z",
+      "finished_at": "2026-12-16T16:35:24.748Z",
+      "status": "success",
+      "records_fetched": 45360,
+      "records_rejected": 0,
+      "warning_count": 0,
+      "error_message": null,
+      "duration_seconds": 6.193945
+    },
     {
       "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832",
       "started_at": "2026-12-16T01:49:01.128Z",

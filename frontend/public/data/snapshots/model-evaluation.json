@@ -10,6 +10,6 @@
     "features": "pm25_mean,pm25_max,pm10_mean,precipitation_mm,coverage_pct",
     "target": "next_day_unhealthy_pm25",
     "evaluation": "time-ordered next-day holdout",
-    "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832"
+    "run_id": "2a7dd73c-f6f5-46b1-8db8-dc8b2f1b91a9"
   }
 ]

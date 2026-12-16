@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-16 01:49:09.765284+00:00",
-  "state": "healthy",
+  "generated_at": "2026-12-16 16:35:25.668919+00:00",
+  "state": "stale",
   "locations_monitored": 9,
-  "locations_reporting": 9,
-  "highest_pm25": 26.5,
+  "locations_reporting": 0,
+  "highest_pm25": null,
   "active_episodes": 0,
   "sources_healthy": 18,
   "sources_total": 18,
   "last_successful_run": {
-    "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832",
-    "started_at": "2026-12-16T01:49:01.128Z",
-    "finished_at": "2026-12-16T01:49:08.750Z",
+    "run_id": "2a7dd73c-f6f5-46b1-8db8-dc8b2f1b91a9",
+    "started_at": "2026-12-16T16:35:18.554Z",
+    "finished_at": "2026-12-16T16:35:24.748Z",
     "status": "success",
     "records_fetched": 45360,
     "records_rejected": 0,
     "warning_count": 0,
     "error_message": null,
-    "duration_seconds": 7.621467
+    "duration_seconds": 6.193945
   },
   "locations": [
     {
@@ -26,12 +26,12 @@
       "longitude": 101.6869,
       "pm25": 18.7,
       "pm10": 19.0,
-      "temperature_c": 25.7,
+      "temperature_c": 25.5,
       "precipitation_mm": 0.0,
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "freshness_hours": 2.8193792272222225,
-      "status": "advisory"
+      "freshness_hours": 17.590463570555556,
+      "status": "stale"
     },
     {
       "location_id": "petaling_jaya",
@@ -42,10 +42,10 @@
       "pm10": 19.0,
       "temperature_c": 25.5,
       "precipitation_mm": 0.0,
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "freshness_hours": 2.819379233055556,
-      "status": "advisory"
+      "freshness_hours": 17.590463576666668,
+      "status": "stale"
     },
     {
       "location_id": "shah_alam",
@@ -56,10 +56,10 @@
       "pm10": 19.0,
       "temperature_c": 25.5,
       "precipitation_mm": 0.0,
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "freshness_hours": 2.8193792344444444,
-      "status": "advisory"
+      "freshness_hours": 17.590463578055555,
+      "status": "stale"
     },
     {
       "location_id": "klang",
@@ -68,12 +68,12 @@
       "longitude": 101.4456,
       "pm25": 18.7,
       "pm10": 19.0,
-      "temperature_c": 25.4,
+      "temperature_c": 25.3,
       "precipitation_mm": 0.0,
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "freshness_hours": 2.8193792358333334,
-      "status": "advisory"
+      "freshness_hours": 17.590463579166666,
+      "status": "stale"
     },
     {
       "location_id": "putrajaya",
@@ -82,12 +82,12 @@
       "longitude": 101.6964,
       "pm25": 26.5,
       "pm10": 27.1,
-      "temperature_c": 25.8,
+      "temperature_c": 25.9,
       "precipitation_mm": 0.0,
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "freshness_hours": 2.8193792366666663,
-      "status": "advisory"
+      "freshness_hours": 17.590463580277778,
+      "status": "stale"
     },
     {
       "location_id": "johor_bahru",
@@ -96,12 +96,12 @@
       "longitude": 103.7414,
       "pm25": 3.0,
       "pm10": 3.6,
-      "temperature_c": 25.0,
+      "temperature_c": 24.8,
       "precipitation_mm": 0.0,
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "freshness_hours": 2.819379238611111,
-      "status": "good"
+      "freshness_hours": 17.590463581944444,
+      "status": "stale"
     },
     {
       "location_id": "george_town",
@@ -112,10 +112,10 @@
       "pm10": 10.5,
       "temperature_c": 26.1,
       "precipitation_mm": 0.0,
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "freshness_hours": 2.819379239722222,
-      "status": "good"
+      "freshness_hours": 17.590463583055556,
+      "status": "stale"
     },
     {
       "location_id": "kuching",
@@ -124,12 +124,12 @@
       "longitude": 110.3592,
       "pm25": 8.4,
       "pm10": 9.8,
-      "temperature_c": 25.2,
+      "temperature_c": 25.4,
       "precipitation_mm": 0.2,
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "freshness_hours": 2.8193792416666668,
-      "status": "good"
+      "freshness_hours": 17.590463585,
+      "status": "stale"
     },
     {
       "location_id": "kota_kinabalu",
@@ -140,10 +140,10 @@
       "pm10": 8.4,
       "temperature_c": 25.9,
       "precipitation_mm": 0.0,
-      "coverage_pct": 91.66666666666666,
+      "coverage_pct": 29.166666666666668,
       "latest_observed_at": "2026-12-15T23:00:00.000Z",
-      "freshness_hours": 2.8193792430555553,
-      "status": "good"
+      "freshness_hours": 17.59046358611111,
+      "status": "stale"
     }
   ],
   "thresholds": {

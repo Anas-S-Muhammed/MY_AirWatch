@@ -12,8 +12,8 @@
     "wind_direction_deg": 67.0,
     "pressure_hpa": 1008.4,
     "source": "open_meteo",
-    "ingested_at": "2026-12-16T01:49:06.979Z",
-    "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832"
+    "ingested_at": "2026-12-16T16:35:23.039Z",
+    "run_id": "2a7dd73c-f6f5-46b1-8db8-dc8b2f1b91a9"
   },
   {
     "observed_at": "2026-12-15T23:00:00.000Z",
@@ -21,15 +21,15 @@
     "location_name": "Johor Bahru",
     "latitude": 1.4927,
     "longitude": 103.7414,
-    "temperature_c": 25.0,
+    "temperature_c": 24.8,
     "humidity_pct": 98.0,
     "precipitation_mm": 0.0,
     "wind_speed_kmh": 6.9,
     "wind_direction_deg": 33.0,
     "pressure_hpa": 1004.0,
     "source": "open_meteo",
-    "ingested_at": "2026-12-16T01:49:06.687Z",
-    "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832"
+    "ingested_at": "2026-12-16T16:35:22.830Z",
+    "run_id": "2a7dd73c-f6f5-46b1-8db8-dc8b2f1b91a9"
   },
   {
     "observed_at": "2026-12-15T23:00:00.000Z",
@@ -37,15 +37,15 @@
     "location_name": "Klang",
     "latitude": 3.0449,
     "longitude": 101.4456,
-    "temperature_c": 25.4,
+    "temperature_c": 25.3,
     "humidity_pct": 98.0,
     "precipitation_mm": 0.0,
     "wind_speed_kmh": 2.1,
     "wind_direction_deg": 31.0,
     "pressure_hpa": 1006.7,
     "source": "open_meteo",
-    "ingested_at": "2026-12-16T01:49:06.113Z",
-    "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832"
+    "ingested_at": "2026-12-16T16:35:22.410Z",
+    "run_id": "2a7dd73c-f6f5-46b1-8db8-dc8b2f1b91a9"
   },
   {
     "observed_at": "2026-12-15T23:00:00.000Z",
@@ -60,8 +60,8 @@
     "wind_direction_deg": 95.0,
     "pressure_hpa": 1008.5,
     "source": "open_meteo",
-    "ingested_at": "2026-12-16T01:49:07.717Z",
-    "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832"
+    "ingested_at": "2026-12-16T16:35:23.467Z",
+    "run_id": "2a7dd73c-f6f5-46b1-8db8-dc8b2f1b91a9"
   },
   {
     "observed_at": "2026-12-15T23:00:00.000Z",
@@ -69,15 +69,15 @@
     "location_name": "Kuala Lumpur",
     "latitude": 3.139,
     "longitude": 101.6869,
-    "temperature_c": 25.7,
+    "temperature_c": 25.5,
     "humidity_pct": 96.0,
     "precipitation_mm": 0.0,
     "wind_speed_kmh": 0.8,
     "wind_direction_deg": 117.0,
     "pressure_hpa": 1002.6,
     "source": "open_meteo",
-    "ingested_at": "2026-12-16T01:49:04.918Z",
-    "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832"
+    "ingested_at": "2026-12-16T16:35:21.686Z",
+    "run_id": "2a7dd73c-f6f5-46b1-8db8-dc8b2f1b91a9"
   },
   {
     "observed_at": "2026-12-15T23:00:00.000Z",
@@ -85,15 +85,15 @@
     "location_name": "Kuching",
     "latitude": 1.5533,
     "longitude": 110.3592,
-    "temperature_c": 25.2,
+    "temperature_c": 25.4,
     "humidity_pct": 99.0,
     "precipitation_mm": 0.2,
     "wind_speed_kmh": 4.7,
     "wind_direction_deg": 184.0,
     "pressure_hpa": 1008.8,
     "source": "open_meteo",
-    "ingested_at": "2026-12-16T01:49:07.271Z",
-    "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832"
+    "ingested_at": "2026-12-16T16:35:23.258Z",
+    "run_id": "2a7dd73c-f6f5-46b1-8db8-dc8b2f1b91a9"
   },
   {
     "observed_at": "2026-12-15T23:00:00.000Z",
@@ -108,8 +108,8 @@
     "wind_direction_deg": 90.0,
     "pressure_hpa": 1003.3,
     "source": "open_meteo",
-    "ingested_at": "2026-12-16T01:49:05.378Z",
-    "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832"
+    "ingested_at": "2026-12-16T16:35:21.992Z",
+    "run_id": "2a7dd73c-f6f5-46b1-8db8-dc8b2f1b91a9"
   },
   {
     "observed_at": "2026-12-15T23:00:00.000Z",
@@ -117,15 +117,15 @@
     "location_name": "Putrajaya",
     "latitude": 2.9264,
     "longitude": 101.6964,
-    "temperature_c": 25.8,
+    "temperature_c": 25.9,
     "humidity_pct": 97.0,
     "precipitation_mm": 0.0,
     "wind_speed_kmh": 1.8,
     "wind_direction_deg": 114.0,
     "pressure_hpa": 1003.9,
     "source": "open_meteo",
-    "ingested_at": "2026-12-16T01:49:06.402Z",
-    "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832"
+    "ingested_at": "2026-12-16T16:35:22.621Z",
+    "run_id": "2a7dd73c-f6f5-46b1-8db8-dc8b2f1b91a9"
   },
   {
     "observed_at": "2026-12-15T23:00:00.000Z",
@@ -140,7 +140,7 @@
     "wind_direction_deg": 49.0,
     "pressure_hpa": 1006.6,
     "source": "open_meteo",
-    "ingested_at": "2026-12-16T01:49:05.663Z",
-    "run_id": "80b4ff75-50ac-4366-a071-7f94dd701832"
+    "ingested_at": "2026-12-16T16:35:22.202Z",
+    "run_id": "2a7dd73c-f6f5-46b1-8db8-dc8b2f1b91a9"
   }
 ]
