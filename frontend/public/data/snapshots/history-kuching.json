@@ -40117,7 +40117,7 @@
     "location_id": "kuching",
     "location_name": "Kuching",
     "pollutant": "co",
-    "value": 198.0,
+    "value": 197.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -40171,7 +40171,1303 @@
     "location_id": "kuching",
     "location_name": "Kuching",
     "pollutant": "co",
-    "value": 289.0,
+    "value": 287.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T00:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 5.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T00:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 5.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T00:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 9.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T00:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 33.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T00:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 6.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T00:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 345.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T01:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 5.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T01:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 5.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T01:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 7.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T01:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 43.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T01:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 6.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T01:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 332.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T02:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 4.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T02:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 4.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T02:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 5.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T02:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 57.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T02:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 6.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T02:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 286.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T03:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 4.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T03:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 4.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T03:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 3.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T03:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 69.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T03:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 6.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T03:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 242.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T04:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 4.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T04:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 4.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T04:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 2.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T04:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 77.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T04:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 6.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T04:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 208.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T05:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 5.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T05:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 5.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T05:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 2.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T05:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 82.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T05:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 6.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T05:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 177.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T06:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 5.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T06:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 5.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T06:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 3.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T06:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 85.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T06:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 6.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T06:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 163.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T07:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 5.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T07:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 5.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T07:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 2.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T07:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 84.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T07:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 6.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T07:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 167.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T08:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 5.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T08:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 5.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T08:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 2.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T08:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 81.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T08:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 6.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T08:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 188.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T09:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 5.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T09:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 5.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T09:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 4.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T09:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 73.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T09:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 6.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T09:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 245.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T10:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 5.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T10:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 5.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T10:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 11.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T10:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 59.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T10:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 8.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T10:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 360.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T11:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 10.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T11:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 11.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T11:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 20.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T11:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 41.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T11:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 12.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T11:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 510.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T12:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 9.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T12:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 10.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T12:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 18.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T12:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 27.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T12:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 8.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T12:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 646.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T13:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 7.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T13:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 8.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T13:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 19.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T13:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 23.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T13:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 9.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T13:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 772.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T14:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 9.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T14:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 9.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T14:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 20.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T14:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 17.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T14:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 10.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T14:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 885.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T15:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 10.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T15:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 11.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T15:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 20.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T15:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 12.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T15:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 10.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T15:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 921.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T16:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 9.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T16:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 10.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T16:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 19.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T16:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 10.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T16:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 9.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T16:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 829.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T17:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 10.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T17:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 10.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T17:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 18.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T17:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 9.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T17:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 8.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T17:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 660.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T18:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 11.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T18:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 11.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T18:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 16.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T18:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 9.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T18:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 7.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T18:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 510.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T19:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 10.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T19:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 10.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T19:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 14.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T19:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 7.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T19:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 6.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T19:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 406.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T20:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 9.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T20:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 10.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T20:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 13.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T20:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 6.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T20:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 5.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T20:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 320.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T21:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 9.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T21:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 9.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T21:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 11.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T21:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 8.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T21:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 5.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T21:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 264.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T22:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 8.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T22:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 8.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T22:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 11.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T22:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 15.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T22:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 6.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T22:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 256.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T23:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm25",
+    "value": 10.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T23:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "pm10",
+    "value": 10.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T23:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "no2",
+    "value": 12.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T23:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "o3",
+    "value": 25.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T23:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "so2",
+    "value": 7.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-17T23:00:00.000Z",
+    "location_id": "kuching",
+    "location_name": "Kuching",
+    "pollutant": "co",
+    "value": 279.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   }
