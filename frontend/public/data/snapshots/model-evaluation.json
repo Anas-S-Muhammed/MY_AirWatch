@@ -1,15 +1,15 @@
 [
   {
     "model_status": "evaluated",
-    "rows": 288,
-    "training_rows": 225,
+    "rows": 297,
+    "training_rows": 234,
     "evaluation_rows": 63,
     "accuracy": 0.8571428571,
     "f1": 0.0,
-    "split_day": "2026-12-12",
+    "split_day": "2026-12-13",
     "features": "pm25_mean,pm25_max,pm10_mean,precipitation_mm,coverage_pct",
     "target": "next_day_unhealthy_pm25",
     "evaluation": "time-ordered next-day holdout",
-    "run_id": "cca8f9c7-77d9-498b-96cc-11450d998d44"
+    "run_id": "0e26d7a2-9be1-467f-bd94-5b1adef52cb9"
   }
 ]

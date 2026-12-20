@@ -42709,7 +42709,7 @@
     "location_id": "putrajaya",
     "location_name": "Putrajaya",
     "pollutant": "co",
-    "value": 1205.0,
+    "value": 1202.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -42763,7 +42763,1303 @@
     "location_id": "putrajaya",
     "location_name": "Putrajaya",
     "pollutant": "co",
-    "value": 1157.0,
+    "value": 1151.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T00:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 32.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T00:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 33.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T00:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 50.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T00:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 8.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T00:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 42.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T00:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 1085.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T01:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 30.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T01:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 32.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T01:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 46.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T01:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 30.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T01:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 40.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T01:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 995.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T02:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 29.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T02:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 31.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T02:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 40.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T02:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 61.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T02:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 38.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T02:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 890.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T03:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 23.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T03:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 26.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T03:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 35.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T03:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 91.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T03:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 35.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T03:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 788.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T04:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 22.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T04:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 25.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T04:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 29.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T04:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 118.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T04:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 32.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T04:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 670.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T05:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 21.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T05:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 24.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T05:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 24.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T05:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 144.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T05:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 28.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T05:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 555.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T06:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 22.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T06:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 24.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T06:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 20.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T06:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 158.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T06:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 26.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T06:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 516.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T07:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 25.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T07:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 26.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T07:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 19.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T07:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 156.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T07:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 24.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T07:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 600.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T08:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 22.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T08:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 23.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T08:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 21.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T08:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 142.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T08:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 23.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T08:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 759.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T09:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 19.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T09:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 20.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T09:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 27.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T09:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 122.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T09:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 24.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T09:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 927.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T10:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 23.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T10:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 23.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T10:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 41.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T10:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 93.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T10:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 29.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T10:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 1106.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T11:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 32.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T11:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 32.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T11:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 61.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T11:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 57.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T11:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 36.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T11:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 1293.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T12:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 42.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T12:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 43.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T12:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 74.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T12:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 40.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T12:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 43.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T12:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 1409.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T13:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 33.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T13:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 34.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T13:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 71.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T13:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 32.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T13:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 40.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T13:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 1401.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T14:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 33.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T14:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 34.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T14:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 66.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T14:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 21.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T14:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 35.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T14:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 1321.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T15:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 29.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T15:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 30.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T15:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 60.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T15:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 13.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T15:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 31.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T15:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 1251.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T16:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 24.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T16:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 25.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T16:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 56.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T16:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 12.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T16:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 28.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T16:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 1228.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T17:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 22.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T17:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 22.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T17:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 52.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T17:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 13.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T17:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 25.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T17:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 1215.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T18:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 18.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T18:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 18.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T18:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 15.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T18:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 23.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T18:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 1176.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T18:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 48.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T19:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 16.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T19:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 17.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T19:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 46.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T19:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 16.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T19:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 21.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T19:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 1069.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T20:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 16.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T20:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 44.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T20:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 16.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T20:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 21.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T20:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 938.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T20:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 16.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T21:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 15.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T21:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 43.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T21:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 17.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T21:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 21.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T21:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 874.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T21:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 15.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T22:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 15.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T22:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 15.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T22:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 42.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T22:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 17.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T22:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 24.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T22:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 963.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T23:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "o3",
+    "value": 16.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T23:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm25",
+    "value": 16.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T23:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "pm10",
+    "value": 16.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T23:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "no2",
+    "value": 40.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T23:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "so2",
+    "value": 29.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T23:00:00.000Z",
+    "location_id": "putrajaya",
+    "location_name": "Putrajaya",
+    "pollutant": "co",
+    "value": 1121.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   }
