@@ -177,3 +177,103 @@ See [docs/runbook.md](docs/runbook.md) for detailed troubleshooting steps. Quick
 ## Security and reproducibility
 
 No API keys are required for the default source. Keep local credentials in the ignored `.env`; never commit secrets. DuckDB, Bronze data and run reports are local generated artifacts and ignored by Git. Each pipeline run has an ID and a report to help reproduce its metrics from retained raw payloads.
+
+## Diagrams
+
+### System architecture
+
+```mermaid
+flowchart LR
+    OM["Open-Meteo<br/>air quality + weather APIs"] --> ING
+    subgraph Pipeline["Python pipeline (GitHub Actions)"]
+        ING["src/ingestion<br/>bounded requests, retries"]
+        MART["src/marts.py<br/>episodes, alerts, coverage"]
+        ML["src/models/train_pm25.py"]
+    end
+    subgraph Lake["Medallion storage"]
+        BR[("Bronze JSON<br/>raw responses")]
+        SI[("Silver DuckDB<br/>normalized UTC")]
+        GO[("Gold DuckDB<br/>status, daily, episodes")]
+    end
+    subgraph Serve["Serving"]
+        API["FastAPI /api/v1<br/>typed read-only contracts"]
+        SNAP["Static snapshots<br/>for production"]
+    end
+    subgraph Web["React + TypeScript on Vercel"]
+        UI["Overview, map, trends,<br/>episodes, data health"]
+    end
+    ING --> BR --> SI --> MART --> GO
+    SI --> ML --> GO
+    GO --> API --> UI
+    GO --> SNAP --> UI
+```
+
+### Data pipeline flow
+
+```mermaid
+flowchart TD
+    A["Scheduled run with run ID"] --> B["Fetch air quality and weather<br/>per configured location"]
+    B --> C{"Response valid?"}
+    C -- no --> D["Record source health and rejected rows"]
+    C -- yes --> E["Write Bronze snapshot<br/>source / date / run"]
+    E --> F["Normalize to Silver tables"]
+    F --> G["Build Gold marts"]
+    G --> H["Detect sustained threshold episodes"]
+    G --> I["Compute coverage and freshness"]
+    H --> J["Publish API or static snapshots"]
+    I --> J
+    D --> I
+    J --> K["Dashboard shows loading, empty,<br/>degraded or error states"]
+```
+
+### Class diagram
+
+```mermaid
+classDiagram
+    class ProviderError {
+        +str code
+        +str message
+    }
+    class ProviderNetworkError
+    class ProviderTimeoutError
+    class ProviderRateLimitError {
+        +float retry_after
+    }
+    class OverviewResponse {
+        +str state
+        +int locations_monitored
+        +int locations_reporting
+        +float highest_pm25
+        +int active_episodes
+        +int sources_healthy
+        +int sources_total
+        +PipelineRun last_successful_run
+        +LocationStatus[] locations
+    }
+    class LocationStatus
+    class PipelineRun
+    class SourceHealth {
+        +str source
+        +str status
+        +int http_status
+        +int records_received
+        +float request_seconds
+    }
+    class Coverage
+    class DataHealthResponse
+    class AirQualityRecord
+    class WeatherRecord
+    class Episode
+    class Alert
+    ProviderError <|-- ProviderNetworkError
+    ProviderError <|-- ProviderTimeoutError
+    ProviderError <|-- ProviderRateLimitError
+    OverviewResponse "1" o-- "1..*" LocationStatus
+    OverviewResponse --> PipelineRun
+    DataHealthResponse "1" o-- "0..*" SourceHealth
+    DataHealthResponse "1" o-- "0..*" Coverage
+    LocationStatus "1" --> "0..*" AirQualityRecord
+    LocationStatus "1" --> "0..*" WeatherRecord
+    LocationStatus "1" --> "0..*" Episode
+    Episode "1" --> "0..*" Alert
+```
