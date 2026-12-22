@@ -42672,15 +42672,6 @@
     "observed_at": "2026-12-18T22:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
-    "pollutant": "co",
-    "value": 424.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-12-18T22:00:00.000Z",
-    "location_id": "shah_alam",
-    "location_name": "Shah Alam",
     "pollutant": "pm10",
     "value": 18.0,
     "unit": "µg/m³",
@@ -42714,11 +42705,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-12-18T23:00:00.000Z",
+    "observed_at": "2026-12-18T22:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
-    "pollutant": "pm25",
-    "value": 16.3,
+    "pollutant": "co",
+    "value": 424.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -42726,8 +42717,8 @@
     "observed_at": "2026-12-18T23:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
-    "pollutant": "co",
-    "value": 501.0,
+    "pollutant": "pm25",
+    "value": 16.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -42764,6 +42755,15 @@
     "location_name": "Shah Alam",
     "pollutant": "so2",
     "value": 24.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-18T23:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 501.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -42834,15 +42834,6 @@
     "observed_at": "2026-12-19T01:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
-    "pollutant": "co",
-    "value": 470.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-12-19T01:00:00.000Z",
-    "location_id": "shah_alam",
-    "location_name": "Shah Alam",
     "pollutant": "pm10",
     "value": 27.2,
     "unit": "µg/m³",
@@ -42876,11 +42867,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-12-19T02:00:00.000Z",
+    "observed_at": "2026-12-19T01:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
     "pollutant": "co",
-    "value": 363.0,
+    "value": 470.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -42930,11 +42921,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-12-19T03:00:00.000Z",
+    "observed_at": "2026-12-19T02:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
-    "pollutant": "pm25",
-    "value": 17.3,
+    "pollutant": "co",
+    "value": 363.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -42942,8 +42933,8 @@
     "observed_at": "2026-12-19T03:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
-    "pollutant": "co",
-    "value": 279.0,
+    "pollutant": "pm25",
+    "value": 17.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -42984,11 +42975,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-12-19T04:00:00.000Z",
+    "observed_at": "2026-12-19T03:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
-    "pollutant": "pm25",
-    "value": 14.6,
+    "pollutant": "co",
+    "value": 279.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -42996,8 +42987,8 @@
     "observed_at": "2026-12-19T04:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
-    "pollutant": "co",
-    "value": 240.0,
+    "pollutant": "pm25",
+    "value": 14.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -43038,11 +43029,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-12-19T05:00:00.000Z",
+    "observed_at": "2026-12-19T04:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
-    "pollutant": "pm25",
-    "value": 14.6,
+    "pollutant": "co",
+    "value": 240.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -43050,8 +43041,8 @@
     "observed_at": "2026-12-19T05:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
-    "pollutant": "co",
-    "value": 224.0,
+    "pollutant": "pm25",
+    "value": 14.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -43088,6 +43079,15 @@
     "location_name": "Shah Alam",
     "pollutant": "so2",
     "value": 12.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T05:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 224.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -43158,15 +43158,6 @@
     "observed_at": "2026-12-19T07:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
-    "pollutant": "co",
-    "value": 250.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-12-19T07:00:00.000Z",
-    "location_id": "shah_alam",
-    "location_name": "Shah Alam",
     "pollutant": "pm10",
     "value": 16.4,
     "unit": "µg/m³",
@@ -43200,11 +43191,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-12-19T08:00:00.000Z",
+    "observed_at": "2026-12-19T07:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
     "pollutant": "co",
-    "value": 293.0,
+    "value": 250.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -43254,11 +43245,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-12-19T09:00:00.000Z",
+    "observed_at": "2026-12-19T08:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
     "pollutant": "co",
-    "value": 365.0,
+    "value": 293.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -43308,11 +43299,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-12-19T10:00:00.000Z",
+    "observed_at": "2026-12-19T09:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
     "pollutant": "co",
-    "value": 498.0,
+    "value": 365.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -43362,11 +43353,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-12-19T11:00:00.000Z",
+    "observed_at": "2026-12-19T10:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
     "pollutant": "co",
-    "value": 660.0,
+    "value": 498.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -43416,11 +43407,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-12-19T12:00:00.000Z",
+    "observed_at": "2026-12-19T11:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
     "pollutant": "co",
-    "value": 773.0,
+    "value": 660.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -43466,6 +43457,15 @@
     "location_name": "Shah Alam",
     "pollutant": "so2",
     "value": 35.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T12:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 773.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -43527,15 +43527,6 @@
     "observed_at": "2026-12-19T14:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
-    "pollutant": "co",
-    "value": 754.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-12-19T14:00:00.000Z",
-    "location_id": "shah_alam",
-    "location_name": "Shah Alam",
     "pollutant": "pm25",
     "value": 27.9,
     "unit": "µg/m³",
@@ -43578,11 +43569,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-12-19T15:00:00.000Z",
+    "observed_at": "2026-12-19T14:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
     "pollutant": "co",
-    "value": 730.0,
+    "value": 754.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -43632,11 +43623,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-12-19T16:00:00.000Z",
+    "observed_at": "2026-12-19T15:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
     "pollutant": "co",
-    "value": 744.0,
+    "value": 730.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -43686,11 +43677,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-12-19T17:00:00.000Z",
+    "observed_at": "2026-12-19T16:00:00.000Z",
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
     "pollutant": "co",
-    "value": 769.0,
+    "value": 744.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -43736,6 +43727,15 @@
     "location_name": "Shah Alam",
     "pollutant": "so2",
     "value": 21.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-19T17:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 769.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -45301,7 +45301,7 @@
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
     "pollutant": "co",
-    "value": 228.0,
+    "value": 225.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -45355,7 +45355,1303 @@
     "location_id": "shah_alam",
     "location_name": "Shah Alam",
     "pollutant": "co",
-    "value": 328.0,
+    "value": 323.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T00:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 23.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T00:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 23.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T00:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 37.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T00:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 8.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T00:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 25.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T00:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 390.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T01:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 24.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T01:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 25.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T01:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 32.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T01:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 36.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T01:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 24.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T01:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 398.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T02:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 17.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T02:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 18.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T02:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 24.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T02:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 74.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T02:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 23.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T02:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 376.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T03:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 14.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T03:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 16.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T03:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 18.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T03:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 107.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T03:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 21.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T03:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 345.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T04:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 13.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T04:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 15.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T04:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 13.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T04:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 128.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T04:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 18.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T04:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 302.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T05:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 14.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T05:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 15.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T05:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 9.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T05:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 142.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T05:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 15.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T05:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 249.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T06:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 14.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T06:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 16.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T06:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 7.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T06:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 150.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T06:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 12.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T06:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 214.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T07:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 15.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T07:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 16.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T07:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 7.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T07:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 153.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T07:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 12.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T07:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 201.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T08:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 16.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T08:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 17.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T08:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 10.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T08:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 149.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T08:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 13.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T08:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 206.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T09:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 18.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T09:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 20.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T09:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 20.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T09:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 134.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T09:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 17.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T09:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 237.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T10:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 21.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T10:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 22.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T10:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 45.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T10:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 98.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T10:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 24.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T10:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 319.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T11:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 30.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T11:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 31.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T11:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 78.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T11:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 50.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T11:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 35.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T11:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 428.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T12:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 50.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T12:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 52.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T12:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 99.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T12:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 0.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T12:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 43.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T12:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 504.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T13:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 36.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T13:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 37.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T13:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 99.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T13:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 0.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T13:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 43.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T13:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 505.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T14:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 33.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T14:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 34.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T14:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 99.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T14:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 1.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T14:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 44.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T14:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 473.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T15:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 35.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T15:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 35.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T15:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 97.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T15:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 1.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T15:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 44.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T15:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 469.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T16:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 41.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T16:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 41.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T16:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 93.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T16:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 1.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T16:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 44.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T16:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 539.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T17:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 43.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T17:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 44.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T17:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 87.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T17:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 0.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T17:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 43.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T17:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 638.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T18:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 42.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T18:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 43.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T18:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 82.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T18:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 0.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T18:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 42.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T18:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 683.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T19:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 42.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T19:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 43.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T19:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 77.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T19:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 0.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T19:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 40.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T19:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 604.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T20:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 41.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T20:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 42.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T20:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 73.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T20:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 0.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T20:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 37.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T20:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 473.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T21:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 39.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T21:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 41.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T21:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 69.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T21:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 0.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T21:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 36.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T21:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 423.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T22:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 36.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T22:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 38.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T22:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 65.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T22:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 0.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T22:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 37.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T22:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 561.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T23:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm25",
+    "value": 35.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T23:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "pm10",
+    "value": 36.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T23:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "no2",
+    "value": 61.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T23:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "o3",
+    "value": 0.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T23:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "so2",
+    "value": 38.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-21T23:00:00.000Z",
+    "location_id": "shah_alam",
+    "location_name": "Shah Alam",
+    "pollutant": "co",
+    "value": 781.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   }
