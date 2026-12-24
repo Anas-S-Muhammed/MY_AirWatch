@@ -10371,26 +10371,26 @@
     "observed_at": "2026-11-24T00:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
-    "pollutant": "pm25",
-    "value": 9.3,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T00:00:00.000Z",
-    "location_id": "johor_bahru",
-    "location_name": "Johor Bahru",
-    "pollutant": "pm10",
-    "value": 10.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T00:00:00.000Z",
-    "location_id": "johor_bahru",
-    "location_name": "Johor Bahru",
     "pollutant": "no2",
     "value": 12.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T00:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 660.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T00:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 10.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10407,8 +10407,8 @@
     "observed_at": "2026-11-24T00:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
-    "pollutant": "so2",
-    "value": 10.0,
+    "pollutant": "pm10",
+    "value": 10.8,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10416,17 +10416,8 @@
     "observed_at": "2026-11-24T00:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
-    "pollutant": "co",
-    "value": 660.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T01:00:00.000Z",
-    "location_id": "johor_bahru",
-    "location_name": "Johor Bahru",
     "pollutant": "pm25",
-    "value": 11.5,
+    "value": 9.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10434,26 +10425,8 @@
     "observed_at": "2026-11-24T01:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
-    "pollutant": "pm10",
-    "value": 13.6,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T01:00:00.000Z",
-    "location_id": "johor_bahru",
-    "location_name": "Johor Bahru",
-    "pollutant": "no2",
-    "value": 9.9,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T01:00:00.000Z",
-    "location_id": "johor_bahru",
-    "location_name": "Johor Bahru",
-    "pollutant": "o3",
-    "value": 51.0,
+    "pollutant": "co",
+    "value": 588.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10470,35 +10443,35 @@
     "observed_at": "2026-11-24T01:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
-    "pollutant": "co",
-    "value": 588.0,
+    "pollutant": "o3",
+    "value": 51.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T02:00:00.000Z",
-    "location_id": "johor_bahru",
-    "location_name": "Johor Bahru",
-    "pollutant": "pm25",
-    "value": 10.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T02:00:00.000Z",
-    "location_id": "johor_bahru",
-    "location_name": "Johor Bahru",
-    "pollutant": "pm10",
-    "value": 12.1,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T02:00:00.000Z",
+    "observed_at": "2026-11-24T01:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
     "pollutant": "no2",
-    "value": 5.8,
+    "value": 9.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T01:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 13.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T01:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 11.5,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10506,8 +10479,8 @@
     "observed_at": "2026-11-24T02:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
-    "pollutant": "o3",
-    "value": 76.0,
+    "pollutant": "co",
+    "value": 427.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10524,8 +10497,35 @@
     "observed_at": "2026-11-24T02:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
-    "pollutant": "co",
-    "value": 427.0,
+    "pollutant": "o3",
+    "value": 76.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T02:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 5.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T02:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 12.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T02:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 10.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10533,8 +10533,8 @@
     "observed_at": "2026-11-24T03:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
-    "pollutant": "pm25",
-    "value": 8.3,
+    "pollutant": "o3",
+    "value": 92.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10560,15 +10560,6 @@
     "observed_at": "2026-11-24T03:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
-    "pollutant": "o3",
-    "value": 92.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T03:00:00.000Z",
-    "location_id": "johor_bahru",
-    "location_name": "Johor Bahru",
     "pollutant": "so2",
     "value": 4.4,
     "unit": "µg/m³",
@@ -10584,11 +10575,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T04:00:00.000Z",
+    "observed_at": "2026-11-24T03:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
     "pollutant": "pm25",
-    "value": 7.1,
+    "value": 8.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10596,26 +10587,8 @@
     "observed_at": "2026-11-24T04:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
-    "pollutant": "pm10",
-    "value": 8.9,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T04:00:00.000Z",
-    "location_id": "johor_bahru",
-    "location_name": "Johor Bahru",
-    "pollutant": "no2",
-    "value": 1.3,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T04:00:00.000Z",
-    "location_id": "johor_bahru",
-    "location_name": "Johor Bahru",
-    "pollutant": "o3",
-    "value": 92.0,
+    "pollutant": "co",
+    "value": 318.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10632,35 +10605,35 @@
     "observed_at": "2026-11-24T04:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
-    "pollutant": "co",
-    "value": 318.0,
+    "pollutant": "o3",
+    "value": 92.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T05:00:00.000Z",
-    "location_id": "johor_bahru",
-    "location_name": "Johor Bahru",
-    "pollutant": "pm25",
-    "value": 6.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T05:00:00.000Z",
-    "location_id": "johor_bahru",
-    "location_name": "Johor Bahru",
-    "pollutant": "pm10",
-    "value": 8.6,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T05:00:00.000Z",
+    "observed_at": "2026-11-24T04:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
     "pollutant": "no2",
-    "value": 0.8,
+    "value": 1.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T04:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 8.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T04:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 7.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10668,8 +10641,8 @@
     "observed_at": "2026-11-24T05:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
-    "pollutant": "o3",
-    "value": 83.0,
+    "pollutant": "co",
+    "value": 371.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10686,35 +10659,35 @@
     "observed_at": "2026-11-24T05:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
-    "pollutant": "co",
-    "value": 371.0,
+    "pollutant": "o3",
+    "value": 83.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T06:00:00.000Z",
-    "location_id": "johor_bahru",
-    "location_name": "Johor Bahru",
-    "pollutant": "pm25",
-    "value": 7.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T06:00:00.000Z",
-    "location_id": "johor_bahru",
-    "location_name": "Johor Bahru",
-    "pollutant": "pm10",
-    "value": 8.7,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T06:00:00.000Z",
+    "observed_at": "2026-11-24T05:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
     "pollutant": "no2",
-    "value": 2.3,
+    "value": 0.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T05:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 8.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T05:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 6.8,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10722,8 +10695,8 @@
     "observed_at": "2026-11-24T06:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
-    "pollutant": "o3",
-    "value": 72.0,
+    "pollutant": "co",
+    "value": 410.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10740,8 +10713,35 @@
     "observed_at": "2026-11-24T06:00:00.000Z",
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
-    "pollutant": "co",
-    "value": 410.0,
+    "pollutant": "o3",
+    "value": 72.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T06:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 2.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T06:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 8.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T06:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 7.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -47893,7 +47893,7 @@
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
     "pollutant": "co",
-    "value": 208.0,
+    "value": 207.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -47947,7 +47947,1303 @@
     "location_id": "johor_bahru",
     "location_name": "Johor Bahru",
     "pollutant": "co",
-    "value": 286.0,
+    "value": 285.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T00:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 6.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T00:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 7.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T00:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 15.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T00:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 30.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T00:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 9.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T00:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 335.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T01:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 9.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T01:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 10.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T01:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 12.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T01:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 44.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T01:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 8.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T01:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 327.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T02:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 9.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T02:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 10.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T02:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 8.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T02:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 64.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T02:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 7.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T02:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 293.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T03:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 8.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T03:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 10.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T03:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 5.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T03:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 78.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T03:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 6.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T03:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 267.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T04:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 6.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T04:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 8.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T04:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 3.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T04:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 82.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T04:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 4.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T04:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 262.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T05:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 5.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T05:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 6.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T05:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 2.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T05:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 81.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T05:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 3.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T05:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 265.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T06:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 4.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T06:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 6.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T06:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 2.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T06:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 77.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T06:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 2.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T06:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 281.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T07:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 4.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T07:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 5.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T07:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 3.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T07:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 72.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T07:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 2.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T07:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 295.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T08:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 4.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T08:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 5.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T08:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 5.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T08:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 65.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T08:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 3.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T08:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 322.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T09:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 5.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T09:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 6.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T09:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 8.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T09:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 57.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T09:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 5.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T09:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 405.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T10:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 7.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T10:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 8.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T10:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 13.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T10:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 48.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T10:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 7.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T10:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 615.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T11:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 8.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T11:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 9.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T11:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 20.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T11:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 38.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T11:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 9.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T11:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 881.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T12:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 15.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T12:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 17.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T12:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 42.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T12:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 15.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T12:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 18.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T12:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 1037.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T13:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 13.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T13:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 14.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T13:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 37.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T13:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 17.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T13:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 17.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T13:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 992.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T14:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 10.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T14:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 12.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T14:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 30.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T14:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 20.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T14:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 15.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T14:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 836.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T15:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 10.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T15:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 11.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T15:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 24.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T15:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 23.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T15:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 13.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T15:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 676.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T16:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 10.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T16:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 11.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T16:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 19.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T16:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 26.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T16:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 11.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T16:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 535.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T17:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 8.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T17:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 10.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T17:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 14.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T17:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 30.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T17:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 8.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T17:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 391.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T18:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 7.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T18:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 8.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T18:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 11.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T18:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 33.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T18:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 6.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T18:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 278.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T19:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 5.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T19:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 7.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T19:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 8.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T19:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 35.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T19:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 4.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T19:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 204.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T20:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 4.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T20:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 6.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T20:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 6.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T20:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 36.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T20:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 4.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T20:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 162.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T21:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 4.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T21:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 5.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T21:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 5.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T21:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 36.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T21:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 4.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T21:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 166.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T22:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 4.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T22:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 5.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T22:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 7.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T22:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 34.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T22:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 5.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T22:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 252.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T23:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm25",
+    "value": 4.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T23:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "pm10",
+    "value": 5.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T23:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "no2",
+    "value": 9.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T23:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "o3",
+    "value": 31.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T23:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "so2",
+    "value": 7.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T23:00:00.000Z",
+    "location_id": "johor_bahru",
+    "location_name": "Johor Bahru",
+    "pollutant": "co",
+    "value": 384.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   }

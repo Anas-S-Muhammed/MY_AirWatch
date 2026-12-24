@@ -10371,26 +10371,26 @@
     "observed_at": "2026-11-24T00:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "pm25",
-    "value": 6.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T00:00:00.000Z",
-    "location_id": "george_town",
-    "location_name": "George Town",
-    "pollutant": "pm10",
-    "value": 6.2,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T00:00:00.000Z",
-    "location_id": "george_town",
-    "location_name": "George Town",
     "pollutant": "no2",
     "value": 12.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T00:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 504.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T00:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 5.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10407,8 +10407,8 @@
     "observed_at": "2026-11-24T00:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "so2",
-    "value": 5.7,
+    "pollutant": "pm10",
+    "value": 6.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10416,17 +10416,8 @@
     "observed_at": "2026-11-24T00:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "co",
-    "value": 504.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T01:00:00.000Z",
-    "location_id": "george_town",
-    "location_name": "George Town",
     "pollutant": "pm25",
-    "value": 8.6,
+    "value": 6.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10434,8 +10425,8 @@
     "observed_at": "2026-11-24T01:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "pm10",
-    "value": 9.2,
+    "pollutant": "co",
+    "value": 463.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10443,8 +10434,8 @@
     "observed_at": "2026-11-24T01:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "no2",
-    "value": 10.4,
+    "pollutant": "so2",
+    "value": 5.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10461,8 +10452,8 @@
     "observed_at": "2026-11-24T01:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "so2",
-    "value": 5.7,
+    "pollutant": "no2",
+    "value": 10.4,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10470,17 +10461,17 @@
     "observed_at": "2026-11-24T01:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "co",
-    "value": 463.0,
+    "pollutant": "pm10",
+    "value": 9.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T02:00:00.000Z",
+    "observed_at": "2026-11-24T01:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
     "pollutant": "pm25",
-    "value": 9.4,
+    "value": 8.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10488,26 +10479,8 @@
     "observed_at": "2026-11-24T02:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "pm10",
-    "value": 10.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T02:00:00.000Z",
-    "location_id": "george_town",
-    "location_name": "George Town",
-    "pollutant": "no2",
-    "value": 7.2,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T02:00:00.000Z",
-    "location_id": "george_town",
-    "location_name": "George Town",
-    "pollutant": "o3",
-    "value": 71.0,
+    "pollutant": "co",
+    "value": 402.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10524,8 +10497,35 @@
     "observed_at": "2026-11-24T02:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "co",
-    "value": 402.0,
+    "pollutant": "o3",
+    "value": 71.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T02:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 7.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T02:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 10.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T02:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 9.4,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10533,8 +10533,8 @@
     "observed_at": "2026-11-24T03:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "pm25",
-    "value": 8.5,
+    "pollutant": "o3",
+    "value": 90.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10560,15 +10560,6 @@
     "observed_at": "2026-11-24T03:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "o3",
-    "value": 90.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T03:00:00.000Z",
-    "location_id": "george_town",
-    "location_name": "George Town",
     "pollutant": "so2",
     "value": 5.4,
     "unit": "µg/m³",
@@ -10584,11 +10575,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T04:00:00.000Z",
+    "observed_at": "2026-11-24T03:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
     "pollutant": "pm25",
-    "value": 8.7,
+    "value": 8.5,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10596,26 +10587,8 @@
     "observed_at": "2026-11-24T04:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "pm10",
-    "value": 10.9,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T04:00:00.000Z",
-    "location_id": "george_town",
-    "location_name": "George Town",
-    "pollutant": "no2",
-    "value": 3.1,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T04:00:00.000Z",
-    "location_id": "george_town",
-    "location_name": "George Town",
-    "pollutant": "o3",
-    "value": 100.0,
+    "pollutant": "co",
+    "value": 301.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10632,22 +10605,22 @@
     "observed_at": "2026-11-24T04:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "co",
-    "value": 301.0,
+    "pollutant": "o3",
+    "value": 100.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T05:00:00.000Z",
+    "observed_at": "2026-11-24T04:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "pm25",
-    "value": 8.6,
+    "pollutant": "no2",
+    "value": 3.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T05:00:00.000Z",
+    "observed_at": "2026-11-24T04:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
     "pollutant": "pm10",
@@ -10656,11 +10629,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T05:00:00.000Z",
+    "observed_at": "2026-11-24T04:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "no2",
-    "value": 2.3,
+    "pollutant": "pm25",
+    "value": 8.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10668,8 +10641,8 @@
     "observed_at": "2026-11-24T05:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "o3",
-    "value": 104.0,
+    "pollutant": "co",
+    "value": 260.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10686,35 +10659,35 @@
     "observed_at": "2026-11-24T05:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "co",
-    "value": 260.0,
+    "pollutant": "o3",
+    "value": 104.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T06:00:00.000Z",
-    "location_id": "george_town",
-    "location_name": "George Town",
-    "pollutant": "pm25",
-    "value": 8.5,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T06:00:00.000Z",
-    "location_id": "george_town",
-    "location_name": "George Town",
-    "pollutant": "pm10",
-    "value": 10.7,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T06:00:00.000Z",
+    "observed_at": "2026-11-24T05:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
     "pollutant": "no2",
-    "value": 2.2,
+    "value": 2.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T05:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 10.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T05:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 8.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10722,8 +10695,8 @@
     "observed_at": "2026-11-24T06:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "o3",
-    "value": 102.0,
+    "pollutant": "co",
+    "value": 254.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10740,8 +10713,35 @@
     "observed_at": "2026-11-24T06:00:00.000Z",
     "location_id": "george_town",
     "location_name": "George Town",
-    "pollutant": "co",
-    "value": 254.0,
+    "pollutant": "o3",
+    "value": 102.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T06:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 2.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T06:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 10.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T06:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 8.5,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -47893,7 +47893,7 @@
     "location_id": "george_town",
     "location_name": "George Town",
     "pollutant": "co",
-    "value": 447.0,
+    "value": 449.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -47947,7 +47947,1303 @@
     "location_id": "george_town",
     "location_name": "George Town",
     "pollutant": "co",
-    "value": 494.0,
+    "value": 498.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T00:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 6.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T00:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 7.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T00:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 9.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T00:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 66.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T00:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 5.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T00:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 525.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T01:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 8.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T01:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 9.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T01:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 9.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T01:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 69.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T01:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 5.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T01:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 499.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T02:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 9.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T02:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 10.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T02:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 8.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T02:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 74.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T02:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 6.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T02:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 450.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T03:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 9.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T03:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 12.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T03:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 8.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T03:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 79.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T03:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 6.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T03:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 402.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T04:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 10.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T04:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 13.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T04:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 7.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T04:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 85.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T04:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 6.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T04:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 352.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T05:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 10.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T05:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 13.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T05:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 6.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T05:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 91.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T05:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 6.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T05:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 304.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T06:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 12.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T06:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 15.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T06:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 5.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T06:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 97.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T06:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 6.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T06:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 287.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T07:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 13.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T07:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 17.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T07:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 4.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T07:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 104.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T07:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 6.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T07:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 313.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T08:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 13.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T08:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 17.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T08:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 3.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T08:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 110.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T08:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 6.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T08:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 371.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T09:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 14.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T09:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 17.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T09:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 4.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T09:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 110.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T09:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 6.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T09:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 461.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T10:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 14.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T10:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 17.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T10:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 9.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T10:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 97.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T10:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 7.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T10:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 591.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T11:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 14.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T11:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 16.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T11:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 15.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T11:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 77.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T11:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 8.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T11:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 753.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T12:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 19.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T12:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 22.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T12:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 25.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T12:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 58.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T12:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 11.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T12:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 925.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T13:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 19.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T13:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 21.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T13:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 24.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T13:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 56.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T13:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 12.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T13:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 1154.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T14:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 19.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T14:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 21.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T14:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 24.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T14:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 53.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T14:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 12.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T14:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 1393.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T15:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 20.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T15:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 22.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T15:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 23.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T15:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 51.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T15:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 12.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T15:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 1475.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T16:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 20.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T16:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 22.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T16:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 20.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T16:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 52.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T16:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 11.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T16:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 1271.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T17:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 19.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T17:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 21.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T17:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 17.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T17:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 55.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T17:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 9.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T17:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 911.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T18:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 19.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T18:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 21.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T18:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 15.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T18:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 57.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T18:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 8.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T18:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 620.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T19:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 18.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T19:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 20.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T19:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 13.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T19:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 59.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T19:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 7.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T19:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 485.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T20:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 16.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T20:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 19.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T20:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 12.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T20:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 60.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T20:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 6.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T20:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 419.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T21:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 15.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T21:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 17.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T21:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 11.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T21:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 61.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T21:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 6.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T21:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 390.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T22:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 13.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T22:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 15.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T22:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 12.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T22:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 59.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T22:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 6.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T22:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 407.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T23:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm25",
+    "value": 12.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T23:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "pm10",
+    "value": 14.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T23:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "no2",
+    "value": 12.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T23:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "o3",
+    "value": 57.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T23:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "so2",
+    "value": 6.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-23T23:00:00.000Z",
+    "location_id": "george_town",
+    "location_name": "George Town",
+    "pollutant": "co",
+    "value": 460.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   }

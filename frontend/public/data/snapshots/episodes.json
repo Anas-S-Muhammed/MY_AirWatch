@@ -1,5 +1,70 @@
 [
   {
+    "episode_id": "putrajaya-2026-12-23T11:00:00+00:00",
+    "location_id": "putrajaya",
+    "started_at": "2026-12-23T11:00:00.000Z",
+    "ended_at": "2026-12-23T17:00:00.000Z",
+    "duration_hours": 7,
+    "observation_count": 7,
+    "elapsed_hours": 6,
+    "peak_pm25": 57.4,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Putrajaya"
+  },
+  {
+    "episode_id": "shah_alam-2026-12-23T11:00:00+00:00",
+    "location_id": "shah_alam",
+    "started_at": "2026-12-23T11:00:00.000Z",
+    "ended_at": "2026-12-23T17:00:00.000Z",
+    "duration_hours": 7,
+    "observation_count": 7,
+    "elapsed_hours": 6,
+    "peak_pm25": 61.2,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Shah Alam"
+  },
+  {
+    "episode_id": "klang-2026-12-23T11:00:00+00:00",
+    "location_id": "klang",
+    "started_at": "2026-12-23T11:00:00.000Z",
+    "ended_at": "2026-12-23T17:00:00.000Z",
+    "duration_hours": 7,
+    "observation_count": 7,
+    "elapsed_hours": 6,
+    "peak_pm25": 61.2,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Klang"
+  },
+  {
+    "episode_id": "kuala_lumpur-2026-12-23T11:00:00+00:00",
+    "location_id": "kuala_lumpur",
+    "started_at": "2026-12-23T11:00:00.000Z",
+    "ended_at": "2026-12-23T17:00:00.000Z",
+    "duration_hours": 7,
+    "observation_count": 7,
+    "elapsed_hours": 6,
+    "peak_pm25": 61.2,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Kuala Lumpur"
+  },
+  {
+    "episode_id": "petaling_jaya-2026-12-23T11:00:00+00:00",
+    "location_id": "petaling_jaya",
+    "started_at": "2026-12-23T11:00:00.000Z",
+    "ended_at": "2026-12-23T17:00:00.000Z",
+    "duration_hours": 7,
+    "observation_count": 7,
+    "elapsed_hours": 6,
+    "peak_pm25": 61.2,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Petaling Jaya"
+  },
+  {
     "episode_id": "putrajaya-2026-12-22T12:00:00+00:00",
     "location_id": "putrajaya",
     "started_at": "2026-12-22T12:00:00.000Z",
@@ -11,32 +76,6 @@
     "severity": "unhealthy",
     "is_active": false,
     "location_name": "Putrajaya"
-  },
-  {
-    "episode_id": "klang-2026-12-22T11:00:00+00:00",
-    "location_id": "klang",
-    "started_at": "2026-12-22T11:00:00.000Z",
-    "ended_at": "2026-12-22T15:00:00.000Z",
-    "duration_hours": 5,
-    "observation_count": 5,
-    "elapsed_hours": 4,
-    "peak_pm25": 49.9,
-    "severity": "unhealthy",
-    "is_active": false,
-    "location_name": "Klang"
-  },
-  {
-    "episode_id": "petaling_jaya-2026-12-22T11:00:00+00:00",
-    "location_id": "petaling_jaya",
-    "started_at": "2026-12-22T11:00:00.000Z",
-    "ended_at": "2026-12-22T15:00:00.000Z",
-    "duration_hours": 5,
-    "observation_count": 5,
-    "elapsed_hours": 4,
-    "peak_pm25": 49.9,
-    "severity": "unhealthy",
-    "is_active": false,
-    "location_name": "Petaling Jaya"
   },
   {
     "episode_id": "kuala_lumpur-2026-12-22T11:00:00+00:00",
@@ -65,6 +104,32 @@
     "location_name": "Shah Alam"
   },
   {
+    "episode_id": "klang-2026-12-22T11:00:00+00:00",
+    "location_id": "klang",
+    "started_at": "2026-12-22T11:00:00.000Z",
+    "ended_at": "2026-12-22T15:00:00.000Z",
+    "duration_hours": 5,
+    "observation_count": 5,
+    "elapsed_hours": 4,
+    "peak_pm25": 49.9,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Klang"
+  },
+  {
+    "episode_id": "petaling_jaya-2026-12-22T11:00:00+00:00",
+    "location_id": "petaling_jaya",
+    "started_at": "2026-12-22T11:00:00.000Z",
+    "ended_at": "2026-12-22T15:00:00.000Z",
+    "duration_hours": 5,
+    "observation_count": 5,
+    "elapsed_hours": 4,
+    "peak_pm25": 49.9,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Petaling Jaya"
+  },
+  {
     "episode_id": "shah_alam-2026-12-21T15:00:00+00:00",
     "location_id": "shah_alam",
     "started_at": "2026-12-21T15:00:00.000Z",
@@ -76,6 +141,19 @@
     "severity": "unhealthy",
     "is_active": false,
     "location_name": "Shah Alam"
+  },
+  {
+    "episode_id": "kuala_lumpur-2026-12-21T15:00:00+00:00",
+    "location_id": "kuala_lumpur",
+    "started_at": "2026-12-21T15:00:00.000Z",
+    "ended_at": "2026-12-22T02:00:00.000Z",
+    "duration_hours": 12,
+    "observation_count": 12,
+    "elapsed_hours": 11,
+    "peak_pm25": 49.1,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Kuala Lumpur"
   },
   {
     "episode_id": "klang-2026-12-21T15:00:00+00:00",
@@ -104,17 +182,17 @@
     "location_name": "Petaling Jaya"
   },
   {
-    "episode_id": "kuala_lumpur-2026-12-21T15:00:00+00:00",
-    "location_id": "kuala_lumpur",
-    "started_at": "2026-12-21T15:00:00.000Z",
-    "ended_at": "2026-12-22T02:00:00.000Z",
-    "duration_hours": 12,
-    "observation_count": 12,
-    "elapsed_hours": 11,
-    "peak_pm25": 49.1,
-    "severity": "unhealthy",
+    "episode_id": "putrajaya-2026-12-20T12:00:00+00:00",
+    "location_id": "putrajaya",
+    "started_at": "2026-12-20T12:00:00.000Z",
+    "ended_at": "2026-12-20T19:00:00.000Z",
+    "duration_hours": 8,
+    "observation_count": 8,
+    "elapsed_hours": 7,
+    "peak_pm25": 69.4,
+    "severity": "severe",
     "is_active": false,
-    "location_name": "Kuala Lumpur"
+    "location_name": "Putrajaya"
   },
   {
     "episode_id": "petaling_jaya-2026-12-20T12:00:00+00:00",
@@ -130,19 +208,6 @@
     "location_name": "Petaling Jaya"
   },
   {
-    "episode_id": "klang-2026-12-20T12:00:00+00:00",
-    "location_id": "klang",
-    "started_at": "2026-12-20T12:00:00.000Z",
-    "ended_at": "2026-12-20T18:00:00.000Z",
-    "duration_hours": 7,
-    "observation_count": 7,
-    "elapsed_hours": 6,
-    "peak_pm25": 61.7,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Klang"
-  },
-  {
     "episode_id": "kuala_lumpur-2026-12-20T12:00:00+00:00",
     "location_id": "kuala_lumpur",
     "started_at": "2026-12-20T12:00:00.000Z",
@@ -156,6 +221,19 @@
     "location_name": "Kuala Lumpur"
   },
   {
+    "episode_id": "klang-2026-12-20T12:00:00+00:00",
+    "location_id": "klang",
+    "started_at": "2026-12-20T12:00:00.000Z",
+    "ended_at": "2026-12-20T18:00:00.000Z",
+    "duration_hours": 7,
+    "observation_count": 7,
+    "elapsed_hours": 6,
+    "peak_pm25": 61.7,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Klang"
+  },
+  {
     "episode_id": "shah_alam-2026-12-20T12:00:00+00:00",
     "location_id": "shah_alam",
     "started_at": "2026-12-20T12:00:00.000Z",
@@ -167,19 +245,6 @@
     "severity": "severe",
     "is_active": false,
     "location_name": "Shah Alam"
-  },
-  {
-    "episode_id": "putrajaya-2026-12-20T12:00:00+00:00",
-    "location_id": "putrajaya",
-    "started_at": "2026-12-20T12:00:00.000Z",
-    "ended_at": "2026-12-20T19:00:00.000Z",
-    "duration_hours": 8,
-    "observation_count": 8,
-    "elapsed_hours": 7,
-    "peak_pm25": 69.4,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Putrajaya"
   },
   {
     "episode_id": "putrajaya-2026-12-18T14:00:00+00:00",
@@ -247,8 +312,8 @@
     "location_name": "Kuala Lumpur"
   },
   {
-    "episode_id": "petaling_jaya-2026-12-16T12:00:00+00:00",
-    "location_id": "petaling_jaya",
+    "episode_id": "shah_alam-2026-12-16T12:00:00+00:00",
+    "location_id": "shah_alam",
     "started_at": "2026-12-16T12:00:00.000Z",
     "ended_at": "2026-12-16T18:00:00.000Z",
     "duration_hours": 7,
@@ -257,20 +322,7 @@
     "peak_pm25": 61.5,
     "severity": "severe",
     "is_active": false,
-    "location_name": "Petaling Jaya"
-  },
-  {
-    "episode_id": "putrajaya-2026-12-16T12:00:00+00:00",
-    "location_id": "putrajaya",
-    "started_at": "2026-12-16T12:00:00.000Z",
-    "ended_at": "2026-12-16T19:00:00.000Z",
-    "duration_hours": 8,
-    "observation_count": 8,
-    "elapsed_hours": 7,
-    "peak_pm25": 56.5,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Putrajaya"
+    "location_name": "Shah Alam"
   },
   {
     "episode_id": "klang-2026-12-16T12:00:00+00:00",
@@ -286,6 +338,19 @@
     "location_name": "Klang"
   },
   {
+    "episode_id": "putrajaya-2026-12-16T12:00:00+00:00",
+    "location_id": "putrajaya",
+    "started_at": "2026-12-16T12:00:00.000Z",
+    "ended_at": "2026-12-16T19:00:00.000Z",
+    "duration_hours": 8,
+    "observation_count": 8,
+    "elapsed_hours": 7,
+    "peak_pm25": 56.5,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Putrajaya"
+  },
+  {
     "episode_id": "kuala_lumpur-2026-12-16T12:00:00+00:00",
     "location_id": "kuala_lumpur",
     "started_at": "2026-12-16T12:00:00.000Z",
@@ -299,8 +364,8 @@
     "location_name": "Kuala Lumpur"
   },
   {
-    "episode_id": "shah_alam-2026-12-16T12:00:00+00:00",
-    "location_id": "shah_alam",
+    "episode_id": "petaling_jaya-2026-12-16T12:00:00+00:00",
+    "location_id": "petaling_jaya",
     "started_at": "2026-12-16T12:00:00.000Z",
     "ended_at": "2026-12-16T18:00:00.000Z",
     "duration_hours": 7,
@@ -309,33 +374,7 @@
     "peak_pm25": 61.5,
     "severity": "severe",
     "is_active": false,
-    "location_name": "Shah Alam"
-  },
-  {
-    "episode_id": "putrajaya-2026-12-15T11:00:00+00:00",
-    "location_id": "putrajaya",
-    "started_at": "2026-12-15T11:00:00.000Z",
-    "ended_at": "2026-12-15T18:00:00.000Z",
-    "duration_hours": 8,
-    "observation_count": 8,
-    "elapsed_hours": 7,
-    "peak_pm25": 53.9,
-    "severity": "unhealthy",
-    "is_active": false,
-    "location_name": "Putrajaya"
-  },
-  {
-    "episode_id": "shah_alam-2026-12-15T11:00:00+00:00",
-    "location_id": "shah_alam",
-    "started_at": "2026-12-15T11:00:00.000Z",
-    "ended_at": "2026-12-15T16:00:00.000Z",
-    "duration_hours": 6,
-    "observation_count": 6,
-    "elapsed_hours": 5,
-    "peak_pm25": 55.5,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Shah Alam"
+    "location_name": "Petaling Jaya"
   },
   {
     "episode_id": "klang-2026-12-15T11:00:00+00:00",
@@ -364,6 +403,19 @@
     "location_name": "Petaling Jaya"
   },
   {
+    "episode_id": "putrajaya-2026-12-15T11:00:00+00:00",
+    "location_id": "putrajaya",
+    "started_at": "2026-12-15T11:00:00.000Z",
+    "ended_at": "2026-12-15T18:00:00.000Z",
+    "duration_hours": 8,
+    "observation_count": 8,
+    "elapsed_hours": 7,
+    "peak_pm25": 53.9,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Putrajaya"
+  },
+  {
     "episode_id": "kuala_lumpur-2026-12-15T11:00:00+00:00",
     "location_id": "kuala_lumpur",
     "started_at": "2026-12-15T11:00:00.000Z",
@@ -377,17 +429,43 @@
     "location_name": "Kuala Lumpur"
   },
   {
-    "episode_id": "putrajaya-2026-12-14T12:00:00+00:00",
-    "location_id": "putrajaya",
+    "episode_id": "shah_alam-2026-12-15T11:00:00+00:00",
+    "location_id": "shah_alam",
+    "started_at": "2026-12-15T11:00:00.000Z",
+    "ended_at": "2026-12-15T16:00:00.000Z",
+    "duration_hours": 6,
+    "observation_count": 6,
+    "elapsed_hours": 5,
+    "peak_pm25": 55.5,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Shah Alam"
+  },
+  {
+    "episode_id": "shah_alam-2026-12-14T12:00:00+00:00",
+    "location_id": "shah_alam",
     "started_at": "2026-12-14T12:00:00.000Z",
     "ended_at": "2026-12-14T19:00:00.000Z",
     "duration_hours": 8,
     "observation_count": 8,
     "elapsed_hours": 7,
-    "peak_pm25": 78.5,
+    "peak_pm25": 98.3,
     "severity": "severe",
     "is_active": false,
-    "location_name": "Putrajaya"
+    "location_name": "Shah Alam"
+  },
+  {
+    "episode_id": "klang-2026-12-14T12:00:00+00:00",
+    "location_id": "klang",
+    "started_at": "2026-12-14T12:00:00.000Z",
+    "ended_at": "2026-12-14T19:00:00.000Z",
+    "duration_hours": 8,
+    "observation_count": 8,
+    "elapsed_hours": 7,
+    "peak_pm25": 98.3,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Klang"
   },
   {
     "episode_id": "petaling_jaya-2026-12-14T12:00:00+00:00",
@@ -416,67 +494,15 @@
     "location_name": "Kuala Lumpur"
   },
   {
-    "episode_id": "klang-2026-12-14T12:00:00+00:00",
-    "location_id": "klang",
-    "started_at": "2026-12-14T12:00:00.000Z",
-    "ended_at": "2026-12-14T19:00:00.000Z",
-    "duration_hours": 8,
-    "observation_count": 8,
-    "elapsed_hours": 7,
-    "peak_pm25": 98.3,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Klang"
-  },
-  {
-    "episode_id": "shah_alam-2026-12-14T12:00:00+00:00",
-    "location_id": "shah_alam",
-    "started_at": "2026-12-14T12:00:00.000Z",
-    "ended_at": "2026-12-14T19:00:00.000Z",
-    "duration_hours": 8,
-    "observation_count": 8,
-    "elapsed_hours": 7,
-    "peak_pm25": 98.3,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Shah Alam"
-  },
-  {
-    "episode_id": "petaling_jaya-2026-12-11T16:00:00+00:00",
-    "location_id": "petaling_jaya",
-    "started_at": "2026-12-11T16:00:00.000Z",
-    "ended_at": "2026-12-11T19:00:00.000Z",
-    "duration_hours": 4,
-    "observation_count": 4,
-    "elapsed_hours": 3,
-    "peak_pm25": 44.9,
-    "severity": "unhealthy",
-    "is_active": false,
-    "location_name": "Petaling Jaya"
-  },
-  {
-    "episode_id": "klang-2026-12-11T16:00:00+00:00",
-    "location_id": "klang",
-    "started_at": "2026-12-11T16:00:00.000Z",
-    "ended_at": "2026-12-11T19:00:00.000Z",
-    "duration_hours": 4,
-    "observation_count": 4,
-    "elapsed_hours": 3,
-    "peak_pm25": 44.9,
-    "severity": "unhealthy",
-    "is_active": false,
-    "location_name": "Klang"
-  },
-  {
-    "episode_id": "putrajaya-2026-12-11T16:00:00+00:00",
+    "episode_id": "putrajaya-2026-12-14T12:00:00+00:00",
     "location_id": "putrajaya",
-    "started_at": "2026-12-11T16:00:00.000Z",
-    "ended_at": "2026-12-11T18:00:00.000Z",
-    "duration_hours": 3,
-    "observation_count": 3,
-    "elapsed_hours": 2,
-    "peak_pm25": 43.5,
-    "severity": "unhealthy",
+    "started_at": "2026-12-14T12:00:00.000Z",
+    "ended_at": "2026-12-14T19:00:00.000Z",
+    "duration_hours": 8,
+    "observation_count": 8,
+    "elapsed_hours": 7,
+    "peak_pm25": 78.5,
+    "severity": "severe",
     "is_active": false,
     "location_name": "Putrajaya"
   },
@@ -494,6 +520,32 @@
     "location_name": "Kuala Lumpur"
   },
   {
+    "episode_id": "klang-2026-12-11T16:00:00+00:00",
+    "location_id": "klang",
+    "started_at": "2026-12-11T16:00:00.000Z",
+    "ended_at": "2026-12-11T19:00:00.000Z",
+    "duration_hours": 4,
+    "observation_count": 4,
+    "elapsed_hours": 3,
+    "peak_pm25": 44.9,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Klang"
+  },
+  {
+    "episode_id": "petaling_jaya-2026-12-11T16:00:00+00:00",
+    "location_id": "petaling_jaya",
+    "started_at": "2026-12-11T16:00:00.000Z",
+    "ended_at": "2026-12-11T19:00:00.000Z",
+    "duration_hours": 4,
+    "observation_count": 4,
+    "elapsed_hours": 3,
+    "peak_pm25": 44.9,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Petaling Jaya"
+  },
+  {
     "episode_id": "shah_alam-2026-12-11T16:00:00+00:00",
     "location_id": "shah_alam",
     "started_at": "2026-12-11T16:00:00.000Z",
@@ -505,6 +557,19 @@
     "severity": "unhealthy",
     "is_active": false,
     "location_name": "Shah Alam"
+  },
+  {
+    "episode_id": "putrajaya-2026-12-11T16:00:00+00:00",
+    "location_id": "putrajaya",
+    "started_at": "2026-12-11T16:00:00.000Z",
+    "ended_at": "2026-12-11T18:00:00.000Z",
+    "duration_hours": 3,
+    "observation_count": 3,
+    "elapsed_hours": 2,
+    "peak_pm25": 43.5,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Putrajaya"
   },
   {
     "episode_id": "putrajaya-2026-12-11T11:00:00+00:00",
@@ -598,19 +663,6 @@
     "location_name": "Petaling Jaya"
   },
   {
-    "episode_id": "kuala_lumpur-2026-12-09T23:00:00+00:00",
-    "location_id": "kuala_lumpur",
-    "started_at": "2026-12-09T23:00:00.000Z",
-    "ended_at": "2026-12-10T02:00:00.000Z",
-    "duration_hours": 4,
-    "observation_count": 4,
-    "elapsed_hours": 3,
-    "peak_pm25": 51.8,
-    "severity": "unhealthy",
-    "is_active": false,
-    "location_name": "Kuala Lumpur"
-  },
-  {
     "episode_id": "shah_alam-2026-12-09T23:00:00+00:00",
     "location_id": "shah_alam",
     "started_at": "2026-12-09T23:00:00.000Z",
@@ -637,15 +689,15 @@
     "location_name": "Klang"
   },
   {
-    "episode_id": "kuala_lumpur-2026-12-09T11:00:00+00:00",
+    "episode_id": "kuala_lumpur-2026-12-09T23:00:00+00:00",
     "location_id": "kuala_lumpur",
-    "started_at": "2026-12-09T11:00:00.000Z",
-    "ended_at": "2026-12-09T21:00:00.000Z",
-    "duration_hours": 11,
-    "observation_count": 11,
-    "elapsed_hours": 10,
-    "peak_pm25": 107.1,
-    "severity": "severe",
+    "started_at": "2026-12-09T23:00:00.000Z",
+    "ended_at": "2026-12-10T02:00:00.000Z",
+    "duration_hours": 4,
+    "observation_count": 4,
+    "elapsed_hours": 3,
+    "peak_pm25": 51.8,
+    "severity": "unhealthy",
     "is_active": false,
     "location_name": "Kuala Lumpur"
   },
@@ -663,19 +715,6 @@
     "location_name": "Klang"
   },
   {
-    "episode_id": "petaling_jaya-2026-12-09T11:00:00+00:00",
-    "location_id": "petaling_jaya",
-    "started_at": "2026-12-09T11:00:00.000Z",
-    "ended_at": "2026-12-09T21:00:00.000Z",
-    "duration_hours": 11,
-    "observation_count": 11,
-    "elapsed_hours": 10,
-    "peak_pm25": 107.1,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Petaling Jaya"
-  },
-  {
     "episode_id": "shah_alam-2026-12-09T11:00:00+00:00",
     "location_id": "shah_alam",
     "started_at": "2026-12-09T11:00:00.000Z",
@@ -687,6 +726,19 @@
     "severity": "severe",
     "is_active": false,
     "location_name": "Shah Alam"
+  },
+  {
+    "episode_id": "petaling_jaya-2026-12-09T11:00:00+00:00",
+    "location_id": "petaling_jaya",
+    "started_at": "2026-12-09T11:00:00.000Z",
+    "ended_at": "2026-12-09T21:00:00.000Z",
+    "duration_hours": 11,
+    "observation_count": 11,
+    "elapsed_hours": 10,
+    "peak_pm25": 107.1,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Petaling Jaya"
   },
   {
     "episode_id": "putrajaya-2026-12-09T11:00:00+00:00",
@@ -702,6 +754,19 @@
     "location_name": "Putrajaya"
   },
   {
+    "episode_id": "kuala_lumpur-2026-12-09T11:00:00+00:00",
+    "location_id": "kuala_lumpur",
+    "started_at": "2026-12-09T11:00:00.000Z",
+    "ended_at": "2026-12-09T21:00:00.000Z",
+    "duration_hours": 11,
+    "observation_count": 11,
+    "elapsed_hours": 10,
+    "peak_pm25": 107.1,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Kuala Lumpur"
+  },
+  {
     "episode_id": "putrajaya-2026-12-07T12:00:00+00:00",
     "location_id": "putrajaya",
     "started_at": "2026-12-07T12:00:00.000Z",
@@ -715,8 +780,8 @@
     "location_name": "Putrajaya"
   },
   {
-    "episode_id": "klang-2026-12-07T11:00:00+00:00",
-    "location_id": "klang",
+    "episode_id": "petaling_jaya-2026-12-07T11:00:00+00:00",
+    "location_id": "petaling_jaya",
     "started_at": "2026-12-07T11:00:00.000Z",
     "ended_at": "2026-12-07T13:00:00.000Z",
     "duration_hours": 3,
@@ -725,7 +790,7 @@
     "peak_pm25": 59.6,
     "severity": "severe",
     "is_active": false,
-    "location_name": "Klang"
+    "location_name": "Petaling Jaya"
   },
   {
     "episode_id": "shah_alam-2026-12-07T11:00:00+00:00",
@@ -754,8 +819,8 @@
     "location_name": "Kuala Lumpur"
   },
   {
-    "episode_id": "petaling_jaya-2026-12-07T11:00:00+00:00",
-    "location_id": "petaling_jaya",
+    "episode_id": "klang-2026-12-07T11:00:00+00:00",
+    "location_id": "klang",
     "started_at": "2026-12-07T11:00:00.000Z",
     "ended_at": "2026-12-07T13:00:00.000Z",
     "duration_hours": 3,
@@ -764,7 +829,33 @@
     "peak_pm25": 59.6,
     "severity": "severe",
     "is_active": false,
-    "location_name": "Petaling Jaya"
+    "location_name": "Klang"
+  },
+  {
+    "episode_id": "putrajaya-2026-12-03T11:00:00+00:00",
+    "location_id": "putrajaya",
+    "started_at": "2026-12-03T11:00:00.000Z",
+    "ended_at": "2026-12-04T01:00:00.000Z",
+    "duration_hours": 15,
+    "observation_count": 15,
+    "elapsed_hours": 14,
+    "peak_pm25": 55.6,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Putrajaya"
+  },
+  {
+    "episode_id": "klang-2026-12-03T11:00:00+00:00",
+    "location_id": "klang",
+    "started_at": "2026-12-03T11:00:00.000Z",
+    "ended_at": "2026-12-03T20:00:00.000Z",
+    "duration_hours": 10,
+    "observation_count": 10,
+    "elapsed_hours": 9,
+    "peak_pm25": 71.0,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Klang"
   },
   {
     "episode_id": "kuala_lumpur-2026-12-03T11:00:00+00:00",
@@ -793,19 +884,6 @@
     "location_name": "Petaling Jaya"
   },
   {
-    "episode_id": "putrajaya-2026-12-03T11:00:00+00:00",
-    "location_id": "putrajaya",
-    "started_at": "2026-12-03T11:00:00.000Z",
-    "ended_at": "2026-12-04T01:00:00.000Z",
-    "duration_hours": 15,
-    "observation_count": 15,
-    "elapsed_hours": 14,
-    "peak_pm25": 55.6,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Putrajaya"
-  },
-  {
     "episode_id": "shah_alam-2026-12-03T11:00:00+00:00",
     "location_id": "shah_alam",
     "started_at": "2026-12-03T11:00:00.000Z",
@@ -819,21 +897,8 @@
     "location_name": "Shah Alam"
   },
   {
-    "episode_id": "klang-2026-12-03T11:00:00+00:00",
+    "episode_id": "klang-2026-12-02T11:00:00+00:00",
     "location_id": "klang",
-    "started_at": "2026-12-03T11:00:00.000Z",
-    "ended_at": "2026-12-03T20:00:00.000Z",
-    "duration_hours": 10,
-    "observation_count": 10,
-    "elapsed_hours": 9,
-    "peak_pm25": 71.0,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Klang"
-  },
-  {
-    "episode_id": "petaling_jaya-2026-12-02T11:00:00+00:00",
-    "location_id": "petaling_jaya",
     "started_at": "2026-12-02T11:00:00.000Z",
     "ended_at": "2026-12-02T16:00:00.000Z",
     "duration_hours": 6,
@@ -842,7 +907,7 @@
     "peak_pm25": 53.4,
     "severity": "unhealthy",
     "is_active": false,
-    "location_name": "Petaling Jaya"
+    "location_name": "Klang"
   },
   {
     "episode_id": "shah_alam-2026-12-02T11:00:00+00:00",
@@ -856,6 +921,19 @@
     "severity": "unhealthy",
     "is_active": false,
     "location_name": "Shah Alam"
+  },
+  {
+    "episode_id": "petaling_jaya-2026-12-02T11:00:00+00:00",
+    "location_id": "petaling_jaya",
+    "started_at": "2026-12-02T11:00:00.000Z",
+    "ended_at": "2026-12-02T16:00:00.000Z",
+    "duration_hours": 6,
+    "observation_count": 6,
+    "elapsed_hours": 5,
+    "peak_pm25": 53.4,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Petaling Jaya"
   },
   {
     "episode_id": "kuala_lumpur-2026-12-02T11:00:00+00:00",
@@ -884,19 +962,6 @@
     "location_name": "Putrajaya"
   },
   {
-    "episode_id": "klang-2026-12-02T11:00:00+00:00",
-    "location_id": "klang",
-    "started_at": "2026-12-02T11:00:00.000Z",
-    "ended_at": "2026-12-02T16:00:00.000Z",
-    "duration_hours": 6,
-    "observation_count": 6,
-    "elapsed_hours": 5,
-    "peak_pm25": 53.4,
-    "severity": "unhealthy",
-    "is_active": false,
-    "location_name": "Klang"
-  },
-  {
     "episode_id": "klang-2026-11-30T12:00:00+00:00",
     "location_id": "klang",
     "started_at": "2026-11-30T12:00:00.000Z",
@@ -921,6 +986,32 @@
     "severity": "severe",
     "is_active": false,
     "location_name": "Putrajaya"
+  },
+  {
+    "episode_id": "petaling_jaya-2026-11-30T12:00:00+00:00",
+    "location_id": "petaling_jaya",
+    "started_at": "2026-11-30T12:00:00.000Z",
+    "ended_at": "2026-11-30T18:00:00.000Z",
+    "duration_hours": 7,
+    "observation_count": 7,
+    "elapsed_hours": 6,
+    "peak_pm25": 51.7,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Petaling Jaya"
+  },
+  {
+    "episode_id": "shah_alam-2026-11-30T12:00:00+00:00",
+    "location_id": "shah_alam",
+    "started_at": "2026-11-30T12:00:00.000Z",
+    "ended_at": "2026-11-30T18:00:00.000Z",
+    "duration_hours": 7,
+    "observation_count": 7,
+    "elapsed_hours": 6,
+    "peak_pm25": 51.7,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Shah Alam"
   },
   {
     "episode_id": "kuala_lumpur-2026-11-30T12:00:00+00:00",
@@ -949,32 +1040,6 @@
     "location_name": "Johor Bahru"
   },
   {
-    "episode_id": "shah_alam-2026-11-30T12:00:00+00:00",
-    "location_id": "shah_alam",
-    "started_at": "2026-11-30T12:00:00.000Z",
-    "ended_at": "2026-11-30T18:00:00.000Z",
-    "duration_hours": 7,
-    "observation_count": 7,
-    "elapsed_hours": 6,
-    "peak_pm25": 51.7,
-    "severity": "unhealthy",
-    "is_active": false,
-    "location_name": "Shah Alam"
-  },
-  {
-    "episode_id": "petaling_jaya-2026-11-30T12:00:00+00:00",
-    "location_id": "petaling_jaya",
-    "started_at": "2026-11-30T12:00:00.000Z",
-    "ended_at": "2026-11-30T18:00:00.000Z",
-    "duration_hours": 7,
-    "observation_count": 7,
-    "elapsed_hours": 6,
-    "peak_pm25": 51.7,
-    "severity": "unhealthy",
-    "is_active": false,
-    "location_name": "Petaling Jaya"
-  },
-  {
     "episode_id": "johor_bahru-2026-11-29T12:00:00+00:00",
     "location_id": "johor_bahru",
     "started_at": "2026-11-29T12:00:00.000Z",
@@ -999,32 +1064,6 @@
     "severity": "unhealthy",
     "is_active": false,
     "location_name": "Johor Bahru"
-  },
-  {
-    "episode_id": "kuala_lumpur-2026-11-28T11:00:00+00:00",
-    "location_id": "kuala_lumpur",
-    "started_at": "2026-11-28T11:00:00.000Z",
-    "ended_at": "2026-11-28T13:00:00.000Z",
-    "duration_hours": 3,
-    "observation_count": 3,
-    "elapsed_hours": 2,
-    "peak_pm25": 43.7,
-    "severity": "unhealthy",
-    "is_active": false,
-    "location_name": "Kuala Lumpur"
-  },
-  {
-    "episode_id": "klang-2026-11-28T11:00:00+00:00",
-    "location_id": "klang",
-    "started_at": "2026-11-28T11:00:00.000Z",
-    "ended_at": "2026-11-28T13:00:00.000Z",
-    "duration_hours": 3,
-    "observation_count": 3,
-    "elapsed_hours": 2,
-    "peak_pm25": 43.7,
-    "severity": "unhealthy",
-    "is_active": false,
-    "location_name": "Klang"
   },
   {
     "episode_id": "shah_alam-2026-11-28T11:00:00+00:00",
@@ -1053,30 +1092,30 @@
     "location_name": "Petaling Jaya"
   },
   {
-    "episode_id": "klang-2026-11-27T11:00:00+00:00",
-    "location_id": "klang",
-    "started_at": "2026-11-27T11:00:00.000Z",
-    "ended_at": "2026-11-27T13:00:00.000Z",
-    "duration_hours": 3,
-    "observation_count": 3,
-    "elapsed_hours": 2,
-    "peak_pm25": 76.4,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Klang"
-  },
-  {
-    "episode_id": "kuala_lumpur-2026-11-27T11:00:00+00:00",
+    "episode_id": "kuala_lumpur-2026-11-28T11:00:00+00:00",
     "location_id": "kuala_lumpur",
-    "started_at": "2026-11-27T11:00:00.000Z",
-    "ended_at": "2026-11-27T13:00:00.000Z",
+    "started_at": "2026-11-28T11:00:00.000Z",
+    "ended_at": "2026-11-28T13:00:00.000Z",
     "duration_hours": 3,
     "observation_count": 3,
     "elapsed_hours": 2,
-    "peak_pm25": 76.4,
-    "severity": "severe",
+    "peak_pm25": 43.7,
+    "severity": "unhealthy",
     "is_active": false,
     "location_name": "Kuala Lumpur"
+  },
+  {
+    "episode_id": "klang-2026-11-28T11:00:00+00:00",
+    "location_id": "klang",
+    "started_at": "2026-11-28T11:00:00.000Z",
+    "ended_at": "2026-11-28T13:00:00.000Z",
+    "duration_hours": 3,
+    "observation_count": 3,
+    "elapsed_hours": 2,
+    "peak_pm25": 43.7,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Klang"
   },
   {
     "episode_id": "petaling_jaya-2026-11-27T11:00:00+00:00",
@@ -1105,17 +1144,30 @@
     "location_name": "Shah Alam"
   },
   {
-    "episode_id": "putrajaya-2026-11-26T11:00:00+00:00",
-    "location_id": "putrajaya",
-    "started_at": "2026-11-26T11:00:00.000Z",
-    "ended_at": "2026-11-26T16:00:00.000Z",
-    "duration_hours": 6,
-    "observation_count": 6,
-    "elapsed_hours": 5,
-    "peak_pm25": 50.5,
-    "severity": "unhealthy",
+    "episode_id": "kuala_lumpur-2026-11-27T11:00:00+00:00",
+    "location_id": "kuala_lumpur",
+    "started_at": "2026-11-27T11:00:00.000Z",
+    "ended_at": "2026-11-27T13:00:00.000Z",
+    "duration_hours": 3,
+    "observation_count": 3,
+    "elapsed_hours": 2,
+    "peak_pm25": 76.4,
+    "severity": "severe",
     "is_active": false,
-    "location_name": "Putrajaya"
+    "location_name": "Kuala Lumpur"
+  },
+  {
+    "episode_id": "klang-2026-11-27T11:00:00+00:00",
+    "location_id": "klang",
+    "started_at": "2026-11-27T11:00:00.000Z",
+    "ended_at": "2026-11-27T13:00:00.000Z",
+    "duration_hours": 3,
+    "observation_count": 3,
+    "elapsed_hours": 2,
+    "peak_pm25": 76.4,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Klang"
   },
   {
     "episode_id": "shah_alam-2026-11-26T11:00:00+00:00",
@@ -1129,19 +1181,6 @@
     "severity": "severe",
     "is_active": false,
     "location_name": "Shah Alam"
-  },
-  {
-    "episode_id": "kuala_lumpur-2026-11-26T11:00:00+00:00",
-    "location_id": "kuala_lumpur",
-    "started_at": "2026-11-26T11:00:00.000Z",
-    "ended_at": "2026-11-26T17:00:00.000Z",
-    "duration_hours": 7,
-    "observation_count": 7,
-    "elapsed_hours": 6,
-    "peak_pm25": 56.6,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Kuala Lumpur"
   },
   {
     "episode_id": "klang-2026-11-26T11:00:00+00:00",
@@ -1170,6 +1209,32 @@
     "location_name": "Petaling Jaya"
   },
   {
+    "episode_id": "kuala_lumpur-2026-11-26T11:00:00+00:00",
+    "location_id": "kuala_lumpur",
+    "started_at": "2026-11-26T11:00:00.000Z",
+    "ended_at": "2026-11-26T17:00:00.000Z",
+    "duration_hours": 7,
+    "observation_count": 7,
+    "elapsed_hours": 6,
+    "peak_pm25": 56.6,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Kuala Lumpur"
+  },
+  {
+    "episode_id": "putrajaya-2026-11-26T11:00:00+00:00",
+    "location_id": "putrajaya",
+    "started_at": "2026-11-26T11:00:00.000Z",
+    "ended_at": "2026-11-26T16:00:00.000Z",
+    "duration_hours": 6,
+    "observation_count": 6,
+    "elapsed_hours": 5,
+    "peak_pm25": 50.5,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Putrajaya"
+  },
+  {
     "episode_id": "klang-2026-11-25T14:00:00+00:00",
     "location_id": "klang",
     "started_at": "2026-11-25T14:00:00.000Z",
@@ -1196,19 +1261,6 @@
     "location_name": "Shah Alam"
   },
   {
-    "episode_id": "petaling_jaya-2026-11-25T14:00:00+00:00",
-    "location_id": "petaling_jaya",
-    "started_at": "2026-11-25T14:00:00.000Z",
-    "ended_at": "2026-11-25T17:00:00.000Z",
-    "duration_hours": 4,
-    "observation_count": 4,
-    "elapsed_hours": 3,
-    "peak_pm25": 39.3,
-    "severity": "unhealthy",
-    "is_active": false,
-    "location_name": "Petaling Jaya"
-  },
-  {
     "episode_id": "kuala_lumpur-2026-11-25T14:00:00+00:00",
     "location_id": "kuala_lumpur",
     "started_at": "2026-11-25T14:00:00.000Z",
@@ -1222,6 +1274,19 @@
     "location_name": "Kuala Lumpur"
   },
   {
+    "episode_id": "petaling_jaya-2026-11-25T14:00:00+00:00",
+    "location_id": "petaling_jaya",
+    "started_at": "2026-11-25T14:00:00.000Z",
+    "ended_at": "2026-11-25T17:00:00.000Z",
+    "duration_hours": 4,
+    "observation_count": 4,
+    "elapsed_hours": 3,
+    "peak_pm25": 39.3,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Petaling Jaya"
+  },
+  {
     "episode_id": "putrajaya-2026-11-24T11:00:00+00:00",
     "location_id": "putrajaya",
     "started_at": "2026-11-24T11:00:00.000Z",
@@ -1233,19 +1298,6 @@
     "severity": "unhealthy",
     "is_active": false,
     "location_name": "Putrajaya"
-  },
-  {
-    "episode_id": "klang-2026-11-24T10:00:00+00:00",
-    "location_id": "klang",
-    "started_at": "2026-11-24T10:00:00.000Z",
-    "ended_at": "2026-11-24T12:00:00.000Z",
-    "duration_hours": 3,
-    "observation_count": 3,
-    "elapsed_hours": 2,
-    "peak_pm25": 44.0,
-    "severity": "unhealthy",
-    "is_active": false,
-    "location_name": "Klang"
   },
   {
     "episode_id": "petaling_jaya-2026-11-24T10:00:00+00:00",
@@ -1287,6 +1339,19 @@
     "location_name": "Shah Alam"
   },
   {
+    "episode_id": "klang-2026-11-24T10:00:00+00:00",
+    "location_id": "klang",
+    "started_at": "2026-11-24T10:00:00.000Z",
+    "ended_at": "2026-11-24T12:00:00.000Z",
+    "duration_hours": 3,
+    "observation_count": 3,
+    "elapsed_hours": 2,
+    "peak_pm25": 44.0,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Klang"
+  },
+  {
     "episode_id": "putrajaya-2026-11-24T00:00:00+00:00",
     "location_id": "putrajaya",
     "started_at": "2026-11-24T00:00:00.000Z",
@@ -1311,32 +1376,6 @@
     "severity": "severe",
     "is_active": false,
     "location_name": "Putrajaya"
-  },
-  {
-    "episode_id": "petaling_jaya-2026-11-23T11:00:00+00:00",
-    "location_id": "petaling_jaya",
-    "started_at": "2026-11-23T11:00:00.000Z",
-    "ended_at": "2026-11-23T19:00:00.000Z",
-    "duration_hours": 9,
-    "observation_count": 9,
-    "elapsed_hours": 8,
-    "peak_pm25": 76.1,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Petaling Jaya"
-  },
-  {
-    "episode_id": "klang-2026-11-23T11:00:00+00:00",
-    "location_id": "klang",
-    "started_at": "2026-11-23T11:00:00.000Z",
-    "ended_at": "2026-11-23T19:00:00.000Z",
-    "duration_hours": 9,
-    "observation_count": 9,
-    "elapsed_hours": 8,
-    "peak_pm25": 76.1,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Klang"
   },
   {
     "episode_id": "kuala_lumpur-2026-11-23T11:00:00+00:00",
@@ -1365,6 +1404,58 @@
     "location_name": "Shah Alam"
   },
   {
+    "episode_id": "klang-2026-11-23T11:00:00+00:00",
+    "location_id": "klang",
+    "started_at": "2026-11-23T11:00:00.000Z",
+    "ended_at": "2026-11-23T19:00:00.000Z",
+    "duration_hours": 9,
+    "observation_count": 9,
+    "elapsed_hours": 8,
+    "peak_pm25": 76.1,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Klang"
+  },
+  {
+    "episode_id": "petaling_jaya-2026-11-23T11:00:00+00:00",
+    "location_id": "petaling_jaya",
+    "started_at": "2026-11-23T11:00:00.000Z",
+    "ended_at": "2026-11-23T19:00:00.000Z",
+    "duration_hours": 9,
+    "observation_count": 9,
+    "elapsed_hours": 8,
+    "peak_pm25": 76.1,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Petaling Jaya"
+  },
+  {
+    "episode_id": "klang-2026-11-22T12:00:00+00:00",
+    "location_id": "klang",
+    "started_at": "2026-11-22T12:00:00.000Z",
+    "ended_at": "2026-11-22T18:00:00.000Z",
+    "duration_hours": 7,
+    "observation_count": 7,
+    "elapsed_hours": 6,
+    "peak_pm25": 56.9,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Klang"
+  },
+  {
+    "episode_id": "kuala_lumpur-2026-11-22T12:00:00+00:00",
+    "location_id": "kuala_lumpur",
+    "started_at": "2026-11-22T12:00:00.000Z",
+    "ended_at": "2026-11-22T18:00:00.000Z",
+    "duration_hours": 7,
+    "observation_count": 7,
+    "elapsed_hours": 6,
+    "peak_pm25": 56.9,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Kuala Lumpur"
+  },
+  {
     "episode_id": "shah_alam-2026-11-22T12:00:00+00:00",
     "location_id": "shah_alam",
     "started_at": "2026-11-22T12:00:00.000Z",
@@ -1391,32 +1482,6 @@
     "location_name": "Petaling Jaya"
   },
   {
-    "episode_id": "kuala_lumpur-2026-11-22T12:00:00+00:00",
-    "location_id": "kuala_lumpur",
-    "started_at": "2026-11-22T12:00:00.000Z",
-    "ended_at": "2026-11-22T18:00:00.000Z",
-    "duration_hours": 7,
-    "observation_count": 7,
-    "elapsed_hours": 6,
-    "peak_pm25": 56.9,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Kuala Lumpur"
-  },
-  {
-    "episode_id": "klang-2026-11-22T12:00:00+00:00",
-    "location_id": "klang",
-    "started_at": "2026-11-22T12:00:00.000Z",
-    "ended_at": "2026-11-22T18:00:00.000Z",
-    "duration_hours": 7,
-    "observation_count": 7,
-    "elapsed_hours": 6,
-    "peak_pm25": 56.9,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Klang"
-  },
-  {
     "episode_id": "putrajaya-2026-11-22T11:00:00+00:00",
     "location_id": "putrajaya",
     "started_at": "2026-11-22T11:00:00.000Z",
@@ -1441,19 +1506,6 @@
     "severity": "severe",
     "is_active": false,
     "location_name": "Klang"
-  },
-  {
-    "episode_id": "putrajaya-2026-11-21T11:00:00+00:00",
-    "location_id": "putrajaya",
-    "started_at": "2026-11-21T11:00:00.000Z",
-    "ended_at": "2026-11-21T18:00:00.000Z",
-    "duration_hours": 8,
-    "observation_count": 8,
-    "elapsed_hours": 7,
-    "peak_pm25": 54.2,
-    "severity": "unhealthy",
-    "is_active": false,
-    "location_name": "Putrajaya"
   },
   {
     "episode_id": "kuala_lumpur-2026-11-21T11:00:00+00:00",
@@ -1495,6 +1547,19 @@
     "location_name": "Petaling Jaya"
   },
   {
+    "episode_id": "putrajaya-2026-11-21T11:00:00+00:00",
+    "location_id": "putrajaya",
+    "started_at": "2026-11-21T11:00:00.000Z",
+    "ended_at": "2026-11-21T18:00:00.000Z",
+    "duration_hours": 8,
+    "observation_count": 8,
+    "elapsed_hours": 7,
+    "peak_pm25": 54.2,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Putrajaya"
+  },
+  {
     "episode_id": "putrajaya-2026-11-20T12:00:00+00:00",
     "location_id": "putrajaya",
     "started_at": "2026-11-20T12:00:00.000Z",
@@ -1506,32 +1571,6 @@
     "severity": "unhealthy",
     "is_active": false,
     "location_name": "Putrajaya"
-  },
-  {
-    "episode_id": "kuala_lumpur-2026-11-20T11:00:00+00:00",
-    "location_id": "kuala_lumpur",
-    "started_at": "2026-11-20T11:00:00.000Z",
-    "ended_at": "2026-11-20T17:00:00.000Z",
-    "duration_hours": 7,
-    "observation_count": 7,
-    "elapsed_hours": 6,
-    "peak_pm25": 66.1,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Kuala Lumpur"
-  },
-  {
-    "episode_id": "petaling_jaya-2026-11-20T11:00:00+00:00",
-    "location_id": "petaling_jaya",
-    "started_at": "2026-11-20T11:00:00.000Z",
-    "ended_at": "2026-11-20T17:00:00.000Z",
-    "duration_hours": 7,
-    "observation_count": 7,
-    "elapsed_hours": 6,
-    "peak_pm25": 66.1,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Petaling Jaya"
   },
   {
     "episode_id": "klang-2026-11-20T11:00:00+00:00",
@@ -1547,6 +1586,19 @@
     "location_name": "Klang"
   },
   {
+    "episode_id": "petaling_jaya-2026-11-20T11:00:00+00:00",
+    "location_id": "petaling_jaya",
+    "started_at": "2026-11-20T11:00:00.000Z",
+    "ended_at": "2026-11-20T17:00:00.000Z",
+    "duration_hours": 7,
+    "observation_count": 7,
+    "elapsed_hours": 6,
+    "peak_pm25": 66.1,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Petaling Jaya"
+  },
+  {
     "episode_id": "shah_alam-2026-11-20T11:00:00+00:00",
     "location_id": "shah_alam",
     "started_at": "2026-11-20T11:00:00.000Z",
@@ -1558,6 +1610,19 @@
     "severity": "severe",
     "is_active": false,
     "location_name": "Shah Alam"
+  },
+  {
+    "episode_id": "kuala_lumpur-2026-11-20T11:00:00+00:00",
+    "location_id": "kuala_lumpur",
+    "started_at": "2026-11-20T11:00:00.000Z",
+    "ended_at": "2026-11-20T17:00:00.000Z",
+    "duration_hours": 7,
+    "observation_count": 7,
+    "elapsed_hours": 6,
+    "peak_pm25": 66.1,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Kuala Lumpur"
   },
   {
     "episode_id": "shah_alam-2026-11-19T11:00:00+00:00",
@@ -1573,19 +1638,6 @@
     "location_name": "Shah Alam"
   },
   {
-    "episode_id": "klang-2026-11-19T11:00:00+00:00",
-    "location_id": "klang",
-    "started_at": "2026-11-19T11:00:00.000Z",
-    "ended_at": "2026-11-19T15:00:00.000Z",
-    "duration_hours": 5,
-    "observation_count": 5,
-    "elapsed_hours": 4,
-    "peak_pm25": 80.6,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Klang"
-  },
-  {
     "episode_id": "johor_bahru-2026-11-19T11:00:00+00:00",
     "location_id": "johor_bahru",
     "started_at": "2026-11-19T11:00:00.000Z",
@@ -1597,19 +1649,6 @@
     "severity": "unhealthy",
     "is_active": false,
     "location_name": "Johor Bahru"
-  },
-  {
-    "episode_id": "petaling_jaya-2026-11-19T11:00:00+00:00",
-    "location_id": "petaling_jaya",
-    "started_at": "2026-11-19T11:00:00.000Z",
-    "ended_at": "2026-11-19T15:00:00.000Z",
-    "duration_hours": 5,
-    "observation_count": 5,
-    "elapsed_hours": 4,
-    "peak_pm25": 80.6,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Petaling Jaya"
   },
   {
     "episode_id": "putrajaya-2026-11-19T11:00:00+00:00",
@@ -1625,6 +1664,19 @@
     "location_name": "Putrajaya"
   },
   {
+    "episode_id": "klang-2026-11-19T11:00:00+00:00",
+    "location_id": "klang",
+    "started_at": "2026-11-19T11:00:00.000Z",
+    "ended_at": "2026-11-19T15:00:00.000Z",
+    "duration_hours": 5,
+    "observation_count": 5,
+    "elapsed_hours": 4,
+    "peak_pm25": 80.6,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Klang"
+  },
+  {
     "episode_id": "kuala_lumpur-2026-11-19T11:00:00+00:00",
     "location_id": "kuala_lumpur",
     "started_at": "2026-11-19T11:00:00.000Z",
@@ -1636,6 +1688,19 @@
     "severity": "severe",
     "is_active": false,
     "location_name": "Kuala Lumpur"
+  },
+  {
+    "episode_id": "petaling_jaya-2026-11-19T11:00:00+00:00",
+    "location_id": "petaling_jaya",
+    "started_at": "2026-11-19T11:00:00.000Z",
+    "ended_at": "2026-11-19T15:00:00.000Z",
+    "duration_hours": 5,
+    "observation_count": 5,
+    "elapsed_hours": 4,
+    "peak_pm25": 80.6,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Petaling Jaya"
   },
   {
     "episode_id": "putrajaya-2026-11-18T11:00:00+00:00",
@@ -1651,19 +1716,6 @@
     "location_name": "Putrajaya"
   },
   {
-    "episode_id": "shah_alam-2026-11-18T10:00:00+00:00",
-    "location_id": "shah_alam",
-    "started_at": "2026-11-18T10:00:00.000Z",
-    "ended_at": "2026-11-18T13:00:00.000Z",
-    "duration_hours": 4,
-    "observation_count": 4,
-    "elapsed_hours": 3,
-    "peak_pm25": 62.4,
-    "severity": "severe",
-    "is_active": false,
-    "location_name": "Shah Alam"
-  },
-  {
     "episode_id": "kuala_lumpur-2026-11-18T10:00:00+00:00",
     "location_id": "kuala_lumpur",
     "started_at": "2026-11-18T10:00:00.000Z",
@@ -1675,6 +1727,19 @@
     "severity": "severe",
     "is_active": false,
     "location_name": "Kuala Lumpur"
+  },
+  {
+    "episode_id": "shah_alam-2026-11-18T10:00:00+00:00",
+    "location_id": "shah_alam",
+    "started_at": "2026-11-18T10:00:00.000Z",
+    "ended_at": "2026-11-18T13:00:00.000Z",
+    "duration_hours": 4,
+    "observation_count": 4,
+    "elapsed_hours": 3,
+    "peak_pm25": 62.4,
+    "severity": "severe",
+    "is_active": false,
+    "location_name": "Shah Alam"
   },
   {
     "episode_id": "petaling_jaya-2026-11-18T10:00:00+00:00",
@@ -1716,19 +1781,6 @@
     "location_name": "Putrajaya"
   },
   {
-    "episode_id": "shah_alam-2026-11-17T10:00:00+00:00",
-    "location_id": "shah_alam",
-    "started_at": "2026-11-17T10:00:00.000Z",
-    "ended_at": "2026-11-17T12:00:00.000Z",
-    "duration_hours": 3,
-    "observation_count": 3,
-    "elapsed_hours": 2,
-    "peak_pm25": 53.4,
-    "severity": "unhealthy",
-    "is_active": false,
-    "location_name": "Shah Alam"
-  },
-  {
     "episode_id": "klang-2026-11-17T10:00:00+00:00",
     "location_id": "klang",
     "started_at": "2026-11-17T10:00:00.000Z",
@@ -1740,19 +1792,6 @@
     "severity": "unhealthy",
     "is_active": false,
     "location_name": "Klang"
-  },
-  {
-    "episode_id": "kuala_lumpur-2026-11-17T10:00:00+00:00",
-    "location_id": "kuala_lumpur",
-    "started_at": "2026-11-17T10:00:00.000Z",
-    "ended_at": "2026-11-17T12:00:00.000Z",
-    "duration_hours": 3,
-    "observation_count": 3,
-    "elapsed_hours": 2,
-    "peak_pm25": 53.4,
-    "severity": "unhealthy",
-    "is_active": false,
-    "location_name": "Kuala Lumpur"
   },
   {
     "episode_id": "petaling_jaya-2026-11-17T10:00:00+00:00",
@@ -1768,6 +1807,32 @@
     "location_name": "Petaling Jaya"
   },
   {
+    "episode_id": "kuala_lumpur-2026-11-17T10:00:00+00:00",
+    "location_id": "kuala_lumpur",
+    "started_at": "2026-11-17T10:00:00.000Z",
+    "ended_at": "2026-11-17T12:00:00.000Z",
+    "duration_hours": 3,
+    "observation_count": 3,
+    "elapsed_hours": 2,
+    "peak_pm25": 53.4,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Kuala Lumpur"
+  },
+  {
+    "episode_id": "shah_alam-2026-11-17T10:00:00+00:00",
+    "location_id": "shah_alam",
+    "started_at": "2026-11-17T10:00:00.000Z",
+    "ended_at": "2026-11-17T12:00:00.000Z",
+    "duration_hours": 3,
+    "observation_count": 3,
+    "elapsed_hours": 2,
+    "peak_pm25": 53.4,
+    "severity": "unhealthy",
+    "is_active": false,
+    "location_name": "Shah Alam"
+  },
+  {
     "episode_id": "petaling_jaya-2026-11-16T10:00:00+00:00",
     "location_id": "petaling_jaya",
     "started_at": "2026-11-16T10:00:00.000Z",
@@ -1781,17 +1846,17 @@
     "location_name": "Petaling Jaya"
   },
   {
-    "episode_id": "kuala_lumpur-2026-11-16T10:00:00+00:00",
-    "location_id": "kuala_lumpur",
+    "episode_id": "putrajaya-2026-11-16T10:00:00+00:00",
+    "location_id": "putrajaya",
     "started_at": "2026-11-16T10:00:00.000Z",
-    "ended_at": "2026-11-16T16:00:00.000Z",
-    "duration_hours": 7,
-    "observation_count": 7,
-    "elapsed_hours": 6,
-    "peak_pm25": 104.5,
+    "ended_at": "2026-11-16T15:00:00.000Z",
+    "duration_hours": 6,
+    "observation_count": 6,
+    "elapsed_hours": 5,
+    "peak_pm25": 82.4,
     "severity": "severe",
     "is_active": false,
-    "location_name": "Kuala Lumpur"
+    "location_name": "Putrajaya"
   },
   {
     "episode_id": "klang-2026-11-16T10:00:00+00:00",
@@ -1820,16 +1885,16 @@
     "location_name": "Shah Alam"
   },
   {
-    "episode_id": "putrajaya-2026-11-16T10:00:00+00:00",
-    "location_id": "putrajaya",
+    "episode_id": "kuala_lumpur-2026-11-16T10:00:00+00:00",
+    "location_id": "kuala_lumpur",
     "started_at": "2026-11-16T10:00:00.000Z",
-    "ended_at": "2026-11-16T15:00:00.000Z",
-    "duration_hours": 6,
-    "observation_count": 6,
-    "elapsed_hours": 5,
-    "peak_pm25": 82.4,
+    "ended_at": "2026-11-16T16:00:00.000Z",
+    "duration_hours": 7,
+    "observation_count": 7,
+    "elapsed_hours": 6,
+    "peak_pm25": 104.5,
     "severity": "severe",
     "is_active": false,
-    "location_name": "Putrajaya"
+    "location_name": "Kuala Lumpur"
   }
 ]
