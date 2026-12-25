@@ -8706,6 +8706,15 @@
     "observed_at": "2026-11-22T17:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1243.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-22T17:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
     "pollutant": "pm10",
     "value": 51.3,
     "unit": "µg/m³",
@@ -8739,11 +8748,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-22T17:00:00.000Z",
+    "observed_at": "2026-11-22T18:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 1243.0,
+    "pollutant": "pm25",
+    "value": 36.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -8751,8 +8760,8 @@
     "observed_at": "2026-11-22T18:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 36.3,
+    "pollutant": "co",
+    "value": 1316.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -8793,11 +8802,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-22T18:00:00.000Z",
+    "observed_at": "2026-11-22T19:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 1316.0,
+    "pollutant": "pm25",
+    "value": 32.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -8805,8 +8814,8 @@
     "observed_at": "2026-11-22T19:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 32.6,
+    "pollutant": "co",
+    "value": 1332.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -8843,15 +8852,6 @@
     "location_name": "Kuala Lumpur",
     "pollutant": "so2",
     "value": 31.4,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-22T19:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 1332.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -8922,6 +8922,15 @@
     "observed_at": "2026-11-22T21:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1290.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-22T21:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
     "pollutant": "pm10",
     "value": 25.9,
     "unit": "µg/m³",
@@ -8955,11 +8964,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-22T21:00:00.000Z",
+    "observed_at": "2026-11-22T22:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 1290.0,
+    "pollutant": "pm25",
+    "value": 18.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -8967,8 +8976,8 @@
     "observed_at": "2026-11-22T22:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 18.3,
+    "pollutant": "co",
+    "value": 1252.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9009,11 +9018,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-22T22:00:00.000Z",
+    "observed_at": "2026-11-22T23:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 1252.0,
+    "pollutant": "pm25",
+    "value": 15.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9021,8 +9030,8 @@
     "observed_at": "2026-11-22T23:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 15.3,
+    "pollutant": "co",
+    "value": 1201.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9063,11 +9072,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-22T23:00:00.000Z",
+    "observed_at": "2026-11-23T00:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 1201.0,
+    "pollutant": "pm25",
+    "value": 28.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9075,8 +9084,8 @@
     "observed_at": "2026-11-23T00:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 28.0,
+    "pollutant": "co",
+    "value": 1146.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9117,11 +9126,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-23T00:00:00.000Z",
+    "observed_at": "2026-11-23T01:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 1146.0,
+    "pollutant": "pm25",
+    "value": 30.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9129,8 +9138,8 @@
     "observed_at": "2026-11-23T01:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 30.6,
+    "pollutant": "co",
+    "value": 1092.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9167,15 +9176,6 @@
     "location_name": "Kuala Lumpur",
     "pollutant": "so2",
     "value": 20.6,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-23T01:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 1092.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9246,6 +9246,15 @@
     "observed_at": "2026-11-23T03:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 972.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-23T03:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
     "pollutant": "pm10",
     "value": 26.7,
     "unit": "µg/m³",
@@ -9279,11 +9288,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-23T03:00:00.000Z",
+    "observed_at": "2026-11-23T04:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 972.0,
+    "pollutant": "pm25",
+    "value": 23.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9291,8 +9300,8 @@
     "observed_at": "2026-11-23T04:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 23.6,
+    "pollutant": "co",
+    "value": 882.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9333,11 +9342,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-23T04:00:00.000Z",
+    "observed_at": "2026-11-23T05:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 882.0,
+    "pollutant": "pm25",
+    "value": 21.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9345,8 +9354,8 @@
     "observed_at": "2026-11-23T05:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 21.7,
+    "pollutant": "co",
+    "value": 787.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9387,11 +9396,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-23T05:00:00.000Z",
+    "observed_at": "2026-11-23T06:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 787.0,
+    "pollutant": "pm25",
+    "value": 17.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9399,8 +9408,8 @@
     "observed_at": "2026-11-23T06:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 17.2,
+    "pollutant": "co",
+    "value": 756.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9441,11 +9450,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-23T06:00:00.000Z",
+    "observed_at": "2026-11-23T07:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 756.0,
+    "pollutant": "pm25",
+    "value": 18.4,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9453,8 +9462,8 @@
     "observed_at": "2026-11-23T07:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 18.4,
+    "pollutant": "co",
+    "value": 684.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9491,15 +9500,6 @@
     "location_name": "Kuala Lumpur",
     "pollutant": "so2",
     "value": 13.6,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-23T07:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 684.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9570,6 +9570,15 @@
     "observed_at": "2026-11-23T09:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1118.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-23T09:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
     "pollutant": "pm10",
     "value": 25.7,
     "unit": "µg/m³",
@@ -9603,11 +9612,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-23T09:00:00.000Z",
+    "observed_at": "2026-11-23T10:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 1118.0,
+    "pollutant": "pm25",
+    "value": 33.5,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9615,8 +9624,8 @@
     "observed_at": "2026-11-23T10:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 33.5,
+    "pollutant": "co",
+    "value": 2478.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9657,11 +9666,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-23T10:00:00.000Z",
+    "observed_at": "2026-11-23T11:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 2478.0,
+    "pollutant": "pm25",
+    "value": 55.5,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9669,8 +9678,8 @@
     "observed_at": "2026-11-23T11:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 55.5,
+    "pollutant": "co",
+    "value": 4286.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9711,11 +9720,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-23T11:00:00.000Z",
+    "observed_at": "2026-11-23T12:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "co",
-    "value": 4286.0,
+    "value": 5519.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9765,11 +9774,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-23T12:00:00.000Z",
+    "observed_at": "2026-11-23T13:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "co",
-    "value": 5519.0,
+    "value": 5606.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9819,11 +9828,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-23T13:00:00.000Z",
+    "observed_at": "2026-11-23T14:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "co",
-    "value": 5606.0,
+    "value": 5117.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9869,15 +9878,6 @@
     "location_name": "Kuala Lumpur",
     "pollutant": "so2",
     "value": 65.1,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-23T14:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 5117.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -9939,6 +9939,15 @@
     "observed_at": "2026-11-23T16:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 4841.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-23T16:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
     "pollutant": "pm25",
     "value": 74.0,
     "unit": "µg/m³",
@@ -9981,11 +9990,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-23T16:00:00.000Z",
+    "observed_at": "2026-11-23T17:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "co",
-    "value": 4841.0,
+    "value": 5054.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10035,11 +10044,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-23T17:00:00.000Z",
+    "observed_at": "2026-11-23T18:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "co",
-    "value": 5054.0,
+    "value": 4958.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10089,11 +10098,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-23T18:00:00.000Z",
+    "observed_at": "2026-11-23T19:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "co",
-    "value": 4958.0,
+    "value": 4212.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10143,11 +10152,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-23T19:00:00.000Z",
+    "observed_at": "2026-11-23T20:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "co",
-    "value": 4212.0,
+    "value": 3158.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10193,15 +10202,6 @@
     "location_name": "Kuala Lumpur",
     "pollutant": "so2",
     "value": 26.4,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-23T20:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 3158.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10263,6 +10263,15 @@
     "observed_at": "2026-11-23T22:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 2269.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-23T22:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
     "pollutant": "pm25",
     "value": 17.9,
     "unit": "µg/m³",
@@ -10305,11 +10314,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-23T22:00:00.000Z",
+    "observed_at": "2026-11-23T23:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "co",
-    "value": 2269.0,
+    "value": 2435.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10359,11 +10368,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-23T23:00:00.000Z",
+    "observed_at": "2026-11-24T00:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "co",
-    "value": 2435.0,
+    "value": 2441.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10413,11 +10422,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T00:00:00.000Z",
+    "observed_at": "2026-11-24T01:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "co",
-    "value": 2441.0,
+    "value": 2045.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10467,11 +10476,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T01:00:00.000Z",
+    "observed_at": "2026-11-24T02:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "co",
-    "value": 2045.0,
+    "value": 1490.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10517,15 +10526,6 @@
     "location_name": "Kuala Lumpur",
     "pollutant": "so2",
     "value": 20.1,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T02:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 1490.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10587,6 +10587,15 @@
     "observed_at": "2026-11-24T04:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 839.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T04:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
     "pollutant": "pm25",
     "value": 22.3,
     "unit": "µg/m³",
@@ -10629,11 +10638,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T04:00:00.000Z",
+    "observed_at": "2026-11-24T05:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "co",
-    "value": 839.0,
+    "value": 744.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10683,11 +10692,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T05:00:00.000Z",
+    "observed_at": "2026-11-24T06:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "co",
-    "value": 744.0,
+    "value": 724.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10737,33 +10746,6 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T06:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 724.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T07:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 19.6,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T07:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm10",
-    "value": 20.6,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
     "observed_at": "2026-11-24T07:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
@@ -10776,8 +10758,8 @@
     "observed_at": "2026-11-24T07:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "o3",
-    "value": 159.0,
+    "pollutant": "co",
+    "value": 736.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10794,26 +10776,26 @@
     "observed_at": "2026-11-24T07:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 736.0,
+    "pollutant": "o3",
+    "value": 159.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T08:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 21.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T08:00:00.000Z",
+    "observed_at": "2026-11-24T07:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "pm10",
-    "value": 22.4,
+    "value": 20.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T07:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 19.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10821,17 +10803,8 @@
     "observed_at": "2026-11-24T08:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "no2",
-    "value": 24.7,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T08:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "o3",
-    "value": 128.0,
+    "pollutant": "co",
+    "value": 823.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10848,35 +10821,35 @@
     "observed_at": "2026-11-24T08:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 823.0,
+    "pollutant": "o3",
+    "value": 128.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T09:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 24.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T09:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm10",
-    "value": 24.6,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T09:00:00.000Z",
+    "observed_at": "2026-11-24T08:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "no2",
-    "value": 37.1,
+    "value": 24.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T08:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 22.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T08:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 21.8,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10893,6 +10866,15 @@
     "observed_at": "2026-11-24T09:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1069.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T09:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
     "pollutant": "so2",
     "value": 23.9,
     "unit": "µg/m³",
@@ -10902,8 +10884,26 @@
     "observed_at": "2026-11-24T09:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 1069.0,
+    "pollutant": "no2",
+    "value": 37.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T09:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 24.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T09:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 24.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10920,26 +10920,8 @@
     "observed_at": "2026-11-24T10:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm10",
-    "value": 39.1,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T10:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "no2",
-    "value": 57.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T10:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "o3",
-    "value": 61.0,
+    "pollutant": "co",
+    "value": 1644.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10956,35 +10938,26 @@
     "observed_at": "2026-11-24T10:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 1644.0,
+    "pollutant": "o3",
+    "value": 61.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T11:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 43.9,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T11:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm10",
-    "value": 44.1,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T11:00:00.000Z",
+    "observed_at": "2026-11-24T10:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "no2",
-    "value": 82.2,
+    "value": 57.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T10:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 39.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11016,6 +10989,33 @@
     "source": "open_meteo_air_quality"
   },
   {
+    "observed_at": "2026-11-24T11:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 82.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T11:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 44.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T11:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 43.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
     "observed_at": "2026-11-24T12:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
@@ -11028,26 +11028,8 @@
     "observed_at": "2026-11-24T12:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm10",
-    "value": 44.7,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T12:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "no2",
-    "value": 91.6,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T12:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "o3",
-    "value": 15.0,
+    "pollutant": "co",
+    "value": 2852.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11064,35 +11046,26 @@
     "observed_at": "2026-11-24T12:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 2852.0,
+    "pollutant": "o3",
+    "value": 15.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T13:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 27.1,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T13:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm10",
-    "value": 27.3,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T13:00:00.000Z",
+    "observed_at": "2026-11-24T12:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "no2",
-    "value": 84.2,
+    "value": 91.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T12:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 44.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11100,8 +11073,8 @@
     "observed_at": "2026-11-24T13:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "o3",
-    "value": 12.0,
+    "pollutant": "co",
+    "value": 2858.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11118,35 +11091,35 @@
     "observed_at": "2026-11-24T13:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 2858.0,
+    "pollutant": "o3",
+    "value": 12.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T14:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 22.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T14:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm10",
-    "value": 23.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T14:00:00.000Z",
+    "observed_at": "2026-11-24T13:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "no2",
-    "value": 73.7,
+    "value": 84.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T13:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 27.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T13:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 27.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11154,8 +11127,8 @@
     "observed_at": "2026-11-24T14:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "o3",
-    "value": 7.0,
+    "pollutant": "co",
+    "value": 2603.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11172,26 +11145,44 @@
     "observed_at": "2026-11-24T14:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 2603.0,
+    "pollutant": "o3",
+    "value": 7.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T15:00:00.000Z",
+    "observed_at": "2026-11-24T14:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 21.9,
+    "pollutant": "no2",
+    "value": 73.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T15:00:00.000Z",
+    "observed_at": "2026-11-24T14:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "pm10",
-    "value": 22.1,
+    "value": 23.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T14:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 22.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T15:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 3.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11208,8 +11199,8 @@
     "observed_at": "2026-11-24T15:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "o3",
-    "value": 3.0,
+    "pollutant": "pm10",
+    "value": 22.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11232,11 +11223,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T16:00:00.000Z",
+    "observed_at": "2026-11-24T15:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "pm25",
-    "value": 19.3,
+    "value": 21.9,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11244,26 +11235,8 @@
     "observed_at": "2026-11-24T16:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm10",
-    "value": 19.4,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T16:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "no2",
-    "value": 59.2,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T16:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "o3",
-    "value": 1.0,
+    "pollutant": "co",
+    "value": 1929.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11280,35 +11253,35 @@
     "observed_at": "2026-11-24T16:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 1929.0,
+    "pollutant": "o3",
+    "value": 1.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T17:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 17.1,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T17:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm10",
-    "value": 17.2,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T17:00:00.000Z",
+    "observed_at": "2026-11-24T16:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "no2",
-    "value": 55.0,
+    "value": 59.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T16:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 19.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T16:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 19.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11316,8 +11289,8 @@
     "observed_at": "2026-11-24T17:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "o3",
-    "value": 0.0,
+    "pollutant": "co",
+    "value": 1510.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11334,35 +11307,35 @@
     "observed_at": "2026-11-24T17:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 1510.0,
+    "pollutant": "o3",
+    "value": 0.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T18:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 16.5,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T18:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm10",
-    "value": 16.7,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T18:00:00.000Z",
+    "observed_at": "2026-11-24T17:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "no2",
-    "value": 51.3,
+    "value": 55.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T17:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 17.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T17:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 17.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11370,8 +11343,8 @@
     "observed_at": "2026-11-24T18:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "o3",
-    "value": 0.0,
+    "pollutant": "co",
+    "value": 1145.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11388,13 +11361,31 @@
     "observed_at": "2026-11-24T18:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 1145.0,
+    "pollutant": "o3",
+    "value": 0.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T19:00:00.000Z",
+    "observed_at": "2026-11-24T18:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 51.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T18:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 16.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T18:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "pm25",
@@ -11406,26 +11397,8 @@
     "observed_at": "2026-11-24T19:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "pm10",
-    "value": 16.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T19:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "no2",
-    "value": 47.4,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T19:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "o3",
-    "value": 0.0,
+    "pollutant": "co",
+    "value": 826.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11442,35 +11415,35 @@
     "observed_at": "2026-11-24T19:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 826.0,
+    "pollutant": "o3",
+    "value": 0.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T20:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 15.1,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T20:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm10",
-    "value": 15.3,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T20:00:00.000Z",
+    "observed_at": "2026-11-24T19:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "no2",
-    "value": 43.9,
+    "value": 47.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T19:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 16.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T19:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 16.5,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11478,8 +11451,8 @@
     "observed_at": "2026-11-24T20:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "o3",
-    "value": 0.0,
+    "pollutant": "co",
+    "value": 560.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11496,35 +11469,35 @@
     "observed_at": "2026-11-24T20:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 560.0,
+    "pollutant": "o3",
+    "value": 0.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T21:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 13.2,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T21:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm10",
-    "value": 13.5,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T21:00:00.000Z",
+    "observed_at": "2026-11-24T20:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "no2",
-    "value": 41.4,
+    "value": 43.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T20:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 15.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T20:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 15.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11532,8 +11505,8 @@
     "observed_at": "2026-11-24T21:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "o3",
-    "value": 0.0,
+    "pollutant": "co",
+    "value": 487.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11550,35 +11523,35 @@
     "observed_at": "2026-11-24T21:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 487.0,
+    "pollutant": "o3",
+    "value": 0.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T22:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 13.6,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T22:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm10",
-    "value": 14.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T22:00:00.000Z",
+    "observed_at": "2026-11-24T21:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "no2",
-    "value": 41.1,
+    "value": 41.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T21:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 13.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T21:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 13.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11586,8 +11559,8 @@
     "observed_at": "2026-11-24T22:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "o3",
-    "value": 0.0,
+    "pollutant": "co",
+    "value": 781.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11604,35 +11577,35 @@
     "observed_at": "2026-11-24T22:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 781.0,
+    "pollutant": "o3",
+    "value": 0.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T23:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm25",
-    "value": 17.4,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T23:00:00.000Z",
-    "location_id": "kuala_lumpur",
-    "location_name": "Kuala Lumpur",
-    "pollutant": "pm10",
-    "value": 17.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T23:00:00.000Z",
+    "observed_at": "2026-11-24T22:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "no2",
-    "value": 41.9,
+    "value": 41.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T22:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 14.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T22:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 13.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11640,8 +11613,8 @@
     "observed_at": "2026-11-24T23:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "o3",
-    "value": 2.0,
+    "pollutant": "co",
+    "value": 1268.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11658,8 +11631,35 @@
     "observed_at": "2026-11-24T23:00:00.000Z",
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
-    "pollutant": "co",
-    "value": 1268.0,
+    "pollutant": "o3",
+    "value": 2.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T23:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 41.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T23:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 17.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T23:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 17.4,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -49189,7 +49189,7 @@
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "co",
-    "value": 2597.0,
+    "value": 2607.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -49243,7 +49243,1303 @@
     "location_id": "kuala_lumpur",
     "location_name": "Kuala Lumpur",
     "pollutant": "co",
-    "value": 2651.0,
+    "value": 2671.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T00:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 28.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T00:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 28.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T00:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 46.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T00:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 6.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T00:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 35.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T00:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 2552.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T01:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 23.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T01:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 25.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T01:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 38.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T01:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 42.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T01:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 33.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T01:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 2016.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T02:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 17.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T02:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 19.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T02:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 26.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T02:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 92.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T02:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 29.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T02:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1298.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T03:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 17.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T03:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 20.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T03:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 18.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T03:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 126.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T03:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 25.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T03:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 773.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T04:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 17.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T04:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 20.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T04:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 14.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T04:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 129.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T04:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 21.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T04:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 628.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T05:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 13.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T05:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 15.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T05:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 13.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T05:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 117.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T05:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 16.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T05:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 676.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T06:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 13.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T06:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 14.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T06:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 13.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T06:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 108.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T06:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 14.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T06:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 734.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T07:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 14.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T07:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 15.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T07:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 10.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T07:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 115.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T07:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 12.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T07:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 704.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T08:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 13.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T08:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 15.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T08:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 9.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T08:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 126.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T08:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 13.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T08:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 684.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T09:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 15.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T09:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 16.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T09:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 16.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T09:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 122.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T09:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 17.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T09:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 781.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T10:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 17.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T10:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 18.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T10:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 43.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T10:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 87.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T10:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 28.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T10:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1118.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T11:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 33.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T11:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 34.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T11:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 79.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T11:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 37.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T11:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 42.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T11:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1572.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T12:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 55.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T12:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 57.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T12:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 96.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T12:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 3.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T12:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 54.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T12:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1885.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T13:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 63.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T13:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 66.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T13:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 91.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T13:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 2.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T13:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 56.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T13:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1914.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T14:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 67.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T14:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 69.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T14:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 84.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T14:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 1.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T14:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 59.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T14:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1803.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T15:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 68.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T15:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 70.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T15:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 77.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T15:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 0.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T15:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 59.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T15:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1722.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T16:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 60.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T16:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 62.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T16:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 70.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T16:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 0.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T16:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 54.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T16:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1757.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T17:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 54.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T17:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 55.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T17:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 64.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T17:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 0.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T17:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 44.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T17:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1824.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T18:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 43.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T18:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 44.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T18:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 56.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T18:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 0.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T18:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 36.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T18:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1836.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T19:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 27.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T19:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 28.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T19:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 47.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T19:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 3.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T19:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 29.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T19:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1705.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T20:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 19.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T20:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 19.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T20:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 38.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T20:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 7.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T20:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 22.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T20:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1521.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T21:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 13.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T21:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 13.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T21:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 31.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T21:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 10.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T21:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 19.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T21:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1467.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T22:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 9.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T22:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 10.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T22:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 31.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T22:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 7.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T22:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 21.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T22:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 1724.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T23:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm25",
+    "value": 11.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T23:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "pm10",
+    "value": 11.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T23:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "no2",
+    "value": 35.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T23:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "o3",
+    "value": 3.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T23:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "so2",
+    "value": 26.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-24T23:00:00.000Z",
+    "location_id": "kuala_lumpur",
+    "location_name": "Kuala Lumpur",
+    "pollutant": "co",
+    "value": 2112.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   }
