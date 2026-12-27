@@ -49,7 +49,7 @@ def fetch_with_snapshots(
                 "longitude": round(loc.longitude, 4),
                 "hourly": ",".join(FIELDS),
                 "past_days": days,
-                "forecast_days": 0,
+                "forecast_days": 1,  # 1 = include today; future hours dropped below
                 "timezone": "UTC",
             }
             checked = pd.Timestamp.now(tz="UTC")
@@ -89,6 +89,8 @@ def fetch_with_snapshots(
                         obs_time = pd.to_datetime(timestamp, utc=True)
                     except (ValueError, TypeError):
                         continue
+                    if obs_time > checked:
+                        continue  # not yet observed: forecast, not data
 
                     for field, pollutant in FIELDS.items():
                         values = hourly.get(field)

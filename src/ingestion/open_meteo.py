@@ -102,6 +102,8 @@ def fetch_with_snapshots(
                         obs_time = pd.to_datetime(timestamp, utc=True)
                     except (ValueError, TypeError):
                         continue
+                    if obs_time > checked:
+                        continue  # not yet observed: forecast, not data
 
                     rows.append({
                         "observed_at": obs_time,

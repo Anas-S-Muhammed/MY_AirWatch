@@ -163,6 +163,7 @@ export default function App() {
   const [historyLoading, setHistoryLoading] = useState(false);
   const [historyError, setHistoryError] = useState("");
   const [weather, setWeather] = useState<WeatherPoint[]>([]);
+  const [weatherSeries, setWeatherSeries] = useState<WeatherPoint[]>([]);
   const [weatherLoading, setWeatherLoading] = useState(false);
   const [weatherError, setWeatherError] = useState("");
   const [modelEvaluation, setModelEvaluation] = useState<ModelEvaluation | null>(null);
@@ -321,6 +322,15 @@ export default function App() {
         }
       });
 
+    // Chart-only series: if it is missing, the pollutant lines still draw.
+    setWeatherSeries([]);
+    api
+      .weatherHistory(location, days, c.signal)
+      .then((rows) => {
+        if (!c.signal.aborted && Array.isArray(rows)) setWeatherSeries(rows);
+      })
+      .catch(() => undefined);
+
     return () => c.abort();
   }, [page, location, days, refresh]);
 
@@ -350,15 +360,15 @@ export default function App() {
       m.set(k, row);
     }
 
-    for (const w of weather) {
+    for (const w of weatherSeries) {
       const k = new Date(w.observed_at ?? "").toLocaleString("en-MY", {
         timeZone: "Asia/Kuala_Lumpur",
         day: "2-digit",
         month: "short",
         hour: "2-digit",
       });
-      if (!k) continue;
-      const row = m.get(k) ?? { time: k };
+      const row = m.get(k);
+      if (!row) continue;
       row.temperature_c = w.temperature_c ?? undefined;
       row.humidity_pct = w.humidity_pct ?? undefined;
       row.precipitation_mm = w.precipitation_mm ?? undefined;
@@ -366,7 +376,7 @@ export default function App() {
     }
 
     return [...m.values()];
-  }, [history, weather]);
+  }, [history, weatherSeries]);
 
   const state = status(overview?.state ?? health?.state);
   const visibleEpisodes = (Array.isArray(episodes) ? episodes : []).filter(
@@ -667,7 +677,7 @@ export default function App() {
                         </div>
                         <div className="table-foot">
                           <span>Showing {overview.locations.length} configured locations</span>
-                          <span>Source: Open-Meteo air-quality model</span>
+                          <span>Source: Open-Meteo air-quality model · nearby places can share a grid cell</span>
                         </div>
                       </div>
                     )}
@@ -790,7 +800,7 @@ export default function App() {
                 ) : chart.length ? (
                   <ErrorBoundary fallbackTitle="The trend chart could not be displayed.">
                     <Suspense fallback={<Skeleton />}>
-                      <TrendChart data={chart} weather={weather} />
+                      <TrendChart data={chart} weather={weatherSeries} />
                     </Suspense>
                   </ErrorBoundary>
                 ) : (
@@ -1222,7 +1232,8 @@ export default function App() {
                   <p>
                     Air-quality and weather observations are requested from Open-Meteo for
                     configured coordinates. Air-quality values are model-derived estimates for a grid
-                    cell, not a nearby station measurement or official regulatory reading.
+                    cell, not a nearby station measurement or official regulatory reading. Places close
+                    together can fall in the same cell and show identical values.
                   </p>
                   <div className="method-tags">
                     <span>Open-Meteo Air Quality</span>

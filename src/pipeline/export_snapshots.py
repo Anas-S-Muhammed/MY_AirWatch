@@ -24,7 +24,7 @@ def _write_json(output_dir: Path, name: str, payload: Any) -> None:
     target = output_dir / name
     tmp_target = output_dir / f"{name}.tmp"
     tmp_target.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2, default=str),
+        json.dumps(payload, ensure_ascii=False, separators=(",", ":"), default=str),
         encoding="utf-8",
     )
     tmp_target.replace(target)
@@ -46,6 +46,8 @@ def export_snapshots(output_dir: Path) -> dict[str, Any]:
             location_id=location_id, pollutant=None, days=90, limit=20000
         )
         _write_json(output_dir, f"history-{location_id}.json", history)
+        weather = api_module.weather_history(location_id=location_id, days=90, limit=20000)
+        _write_json(output_dir, f"weather-history-{location_id}.json", weather)
 
     manifest = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
@@ -58,6 +60,7 @@ def export_snapshots(output_dir: Path) -> dict[str, Any]:
             "model-evaluation.json",
             "weather-latest.json",
             *[f"history-{loc}.json" for loc in location_ids],
+            *[f"weather-history-{loc}.json" for loc in location_ids],
         ],
     }
     _write_json(output_dir, "manifest.json", manifest)

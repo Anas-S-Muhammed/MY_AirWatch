@@ -119,7 +119,7 @@ def main(argv: list[str] | None = None) -> int:
         # the single-writer warehouse is not locked during network/provider
         # latency. The run is still recorded on failure (see except below).
         air, air_health, air_raw = fetch_air(run_id, args.days)
-        weather, weather_health, weather_raw = fetch_weather(run_id, args.days, 0)
+        weather, weather_health, weather_raw = fetch_weather(run_id, args.days, 1)
 
         _save_bronze(air_raw + weather_raw, run_id, started)
 

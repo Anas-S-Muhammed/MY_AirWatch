@@ -7,6 +7,7 @@ import type {
   Overview,
   WeatherPoint,
 } from "../types/api";
+import { ageEpisodes, ageHealth, ageOverview } from "./freshness";
 
 export class ApiError extends Error {
   constructor(
@@ -268,26 +269,29 @@ function isSnapshotMode(): boolean {
   return resolveDataMode().kind === "snapshot";
 }
 
+const snapshotOverview = async (signal?: AbortSignal): Promise<Overview> =>
+  ageOverview(await fetchSnapshot<Overview>("overview.json", signal));
+
 export const api = {
   overview: (signal?: AbortSignal) =>
     isSnapshotMode()
-      ? fetchSnapshot<Overview>("overview.json", signal)
+      ? snapshotOverview(signal)
       : request<Overview>("/api/v1/overview", signal),
   locations: async (signal?: AbortSignal): Promise<LocationStatus[]> =>
     isSnapshotMode()
-      ? (await fetchSnapshot<Overview>("overview.json", signal)).locations
+      ? (await snapshotOverview(signal)).locations
       : request<LocationStatus[]>("/api/v1/locations", signal),
   latest: async (signal?: AbortSignal): Promise<LocationStatus[]> =>
     isSnapshotMode()
-      ? (await fetchSnapshot<Overview>("overview.json", signal)).locations
+      ? (await snapshotOverview(signal)).locations
       : request<LocationStatus[]>("/api/v1/air-quality/latest", signal),
   health: (signal?: AbortSignal) =>
     isSnapshotMode()
-      ? fetchSnapshot<DataHealth>("data-health.json", signal)
+      ? fetchSnapshot<DataHealth>("data-health.json", signal).then((h) => ageHealth(h))
       : request<DataHealth>("/api/v1/data-health", signal),
   episodes: (signal?: AbortSignal) =>
     isSnapshotMode()
-      ? fetchSnapshot<Episode[]>("episodes.json", signal)
+      ? fetchSnapshot<Episode[]>("episodes.json", signal).then((e) => ageEpisodes(e))
       : request<Episode[]>("/api/v1/episodes", signal),
   modelEvaluation: (signal?: AbortSignal) =>
     isSnapshotMode()
@@ -303,6 +307,18 @@ export const api = {
       signal
     );
   },
+  weatherHistory: async (
+    location: string,
+    days: number,
+    signal?: AbortSignal
+  ): Promise<WeatherPoint[]> =>
+    isSnapshotMode()
+      ? // The chart only draws hours that also have air readings, so no windowing here.
+        fetchSnapshot<WeatherPoint[]>(`weather-history-${encodeURIComponent(location)}.json`, signal)
+      : request<WeatherPoint[]>(
+          `/api/v1/weather/history?location_id=${encodeURIComponent(location)}&days=${days}&limit=20000`,
+          signal
+        ),
   history: async (location: string, days: number, signal?: AbortSignal): Promise<HistoryPoint[]> => {
     if (isSnapshotMode()) {
       const rows = await fetchSnapshot<HistoryPoint[]>(
@@ -319,7 +335,7 @@ export const api = {
         .sort((a, b) => a.observed_at.localeCompare(b.observed_at));
     }
     return request<HistoryPoint[]>(
-      `/api/v1/air-quality/history?location_id=${encodeURIComponent(location)}&days=${days}`,
+      `/api/v1/air-quality/history?location_id=${encodeURIComponent(location)}&days=${days}&limit=20000`,
       signal
     );
   },

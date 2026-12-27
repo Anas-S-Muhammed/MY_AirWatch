@@ -6,7 +6,7 @@ name: pipeline-snapshots
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -39,9 +39,10 @@ jobs:
         run: pip install .
 
       - name: Ingest and rebuild warehouse
-        run: |
-          python -m src.pipeline.run_all --days 30 || \
-            echo "Pipeline finished degraded/failed; exporting snapshots from the warehouse as-is."
+        id: ingest
+        # Keep going so data health can publish the failure; the job fails at the end.
+        continue-on-error: true
+        run: python -m src.pipeline.run_all --days 30
 
       - name: Export static snapshots
         run: python -m src.pipeline.export_snapshots
@@ -55,5 +56,12 @@ jobs:
             echo "Snapshots unchanged; nothing to commit."
           else
             git commit -m "data: refresh published snapshots"
+            git pull --rebase
             git push
           fi
+
+      - name: Report a failed ingest
+        if: steps.ingest.outcome == 'failure'
+        run: |
+          echo "::error::Ingestion failed; see the 'Ingest and rebuild warehouse' step."
+          exit 1

@@ -129,7 +129,7 @@ Convenience targets are available in the Makefile: `make install`, `make pipelin
 ## Deployment (Vercel, static snapshots)
 
 Production runs **no always-on backend**. A scheduled GitHub Actions workflow
-(`.github/workflows/pipeline.yml`, daily cron + manual dispatch) ingests
+(`.github/workflows/pipeline.yml`, every 3 hours + manual dispatch) ingests
 Open-Meteo, rebuilds the DuckDB Gold tables, exports API-shaped JSON snapshots
 (`python -m src.pipeline.export_snapshots` →
 `frontend/public/data/snapshots/`), and commits them; the push redeploys the

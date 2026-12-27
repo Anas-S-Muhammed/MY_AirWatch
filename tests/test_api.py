@@ -4,6 +4,25 @@ from fastapi.testclient import TestClient
 from app import api
 
 
+def test_weather_history_returns_rows_in_time_order(tmp_path, monkeypatch):
+    path = tmp_path / "weather.duckdb"
+    con = duckdb.connect(str(path))
+    con.execute(
+        "CREATE TABLE weather_measurements "
+        "(observed_at TIMESTAMP, location_id VARCHAR, location_name VARCHAR, temperature_c DOUBLE)"
+    )
+    con.execute("""
+        INSERT INTO weather_measurements VALUES
+        (CURRENT_TIMESTAMP - INTERVAL '1 day', 'kl', 'Kuala Lumpur', 30),
+        (CURRENT_TIMESTAMP - INTERVAL '2 days', 'kl', 'Kuala Lumpur', 28)
+    """)
+    con.close()
+    monkeypatch.setattr(api, "database_path", lambda: path)
+
+    response = TestClient(api.app).get("/api/v1/weather/history?location_id=kl&days=7")
+    assert [row["temperature_c"] for row in response.json()] == [28, 30]
+
+
 def test_liveness_endpoint_returns_alive():
     client = TestClient(api.app)
     response = client.get("/health/live")

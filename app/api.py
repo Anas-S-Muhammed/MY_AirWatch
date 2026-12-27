@@ -563,6 +563,26 @@ def weather_latest(
     return _maybe(sql, params)
 
 
+@app.get("/api/v1/weather/history", response_model=list[WeatherRecord], tags=["Weather"])
+def weather_history(
+    location_id: str | None = None,
+    days: int = Query(7, ge=1, le=365),
+    limit: int = Query(5000, ge=1, le=20000),
+) -> list[dict[str, Any]]:
+    loc_id = _validate_location_id_input(location_id)
+    clauses = ["observed_at >= CURRENT_TIMESTAMP - (? * INTERVAL '1 day')"]
+    params: list[Any] = [days]
+    if loc_id:
+        clauses.append("location_id = ?")
+        params.append(loc_id)
+    params.append(limit)
+    sql = (
+        "SELECT * FROM (SELECT * FROM weather_measurements "
+        f"WHERE {' AND '.join(clauses)} ORDER BY observed_at DESC LIMIT ?) ORDER BY observed_at"
+    )
+    return _maybe(sql, params)
+
+
 @app.get("/api/v1/episodes", response_model=list[Episode], tags=["Episodes and alerts"])
 def get_episodes(
     location_id: str | None = None,
