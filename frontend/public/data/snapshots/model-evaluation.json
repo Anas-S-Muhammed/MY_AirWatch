@@ -1,15 +1,1 @@
-[
-  {
-    "model_status": "insufficient_history",
-    "rows": 360,
-    "training_rows": 288,
-    "evaluation_rows": 72,
-    "accuracy": null,
-    "f1": null,
-    "split_day": "2026-12-19",
-    "features": "pm25_mean,pm25_max,pm10_mean,precipitation_mm,coverage_pct",
-    "target": "next_day_unhealthy_pm25",
-    "evaluation": "time-ordered next-day holdout",
-    "run_id": "95c8fe49-5a84-4621-9a51-fe8e34b843b4"
-  }
-]
+[{"model_status":"insufficient_history","rows":369,"training_rows":288,"evaluation_rows":81,"accuracy":null,"f1":null,"split_day":"2026-12-19","features":"pm25_mean,pm25_max,pm10_mean,precipitation_mm,coverage_pct","target":"next_day_unhealthy_pm25","evaluation":"time-ordered next-day holdout","run_id":"6385511b-5039-439d-98cd-e8452721c28d"}]
