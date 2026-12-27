@@ -35,3 +35,59 @@ locations:
     name: Kota Kinabalu
     latitude: 5.9804
     longitude: 116.0735
+  - id: ipoh
+    name: Ipoh
+    latitude: 4.5975
+    longitude: 101.0901
+  - id: seremban
+    name: Seremban
+    latitude: 2.7258
+    longitude: 101.9424
+  - id: melaka
+    name: Melaka
+    latitude: 2.1896
+    longitude: 102.2501
+  - id: alor_setar
+    name: Alor Setar
+    latitude: 6.1248
+    longitude: 100.3678
+  - id: kangar
+    name: Kangar
+    latitude: 6.4414
+    longitude: 100.1986
+  - id: kota_bharu
+    name: Kota Bharu
+    latitude: 6.1254
+    longitude: 102.2381
+  - id: kuala_terengganu
+    name: Kuala Terengganu
+    latitude: 5.3302
+    longitude: 103.1408
+  - id: kuantan
+    name: Kuantan
+    latitude: 3.8077
+    longitude: 103.3260
+  - id: sibu
+    name: Sibu
+    latitude: 2.2873
+    longitude: 111.8305
+  - id: bintulu
+    name: Bintulu
+    latitude: 3.1713
+    longitude: 113.0419
+  - id: miri
+    name: Miri
+    latitude: 4.3995
+    longitude: 113.9914
+  - id: sandakan
+    name: Sandakan
+    latitude: 5.8394
+    longitude: 118.1172
+  - id: tawau
+    name: Tawau
+    latitude: 4.2448
+    longitude: 117.8911
+  - id: labuan
+    name: Labuan
+    latitude: 5.2831
+    longitude: 115.2308

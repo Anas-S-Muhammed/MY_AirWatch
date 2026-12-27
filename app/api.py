@@ -586,7 +586,7 @@ def weather_history(
 @app.get("/api/v1/episodes", response_model=list[Episode], tags=["Episodes and alerts"])
 def get_episodes(
     location_id: str | None = None,
-    limit: int = Query(200, ge=1, le=1000),
+    limit: int = Query(200, ge=1, le=10000),
 ) -> list[dict[str, Any]]:
     loc_id = _validate_location_id_input(location_id)
     where = "WHERE location_id = ?" if loc_id else ""

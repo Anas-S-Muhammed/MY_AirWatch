@@ -42,7 +42,7 @@ jobs:
         id: ingest
         # Keep going so data health can publish the failure; the job fails at the end.
         continue-on-error: true
-        run: python -m src.pipeline.run_all --days 30
+        run: python -m src.pipeline.run_all --days 92
 
       - name: Export static snapshots
         run: python -m src.pipeline.export_snapshots

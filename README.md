@@ -59,7 +59,7 @@ On Windows PowerShell, use `Copy-Item .env.example .env`.
 python -m src.pipeline.run_all --days 2
 ```
 
-The public APIs need no private key. The command writes raw payload snapshots under `data/bronze/`, normalized records into DuckDB at `data/warehouse/my_airwatch.duckdb`, Gold tables and CSV exports to `data/gold/`, and a per-run report to `reports/runs/`. Choose a 1–30 day source window with `--days`.
+The public APIs need no private key. The command writes raw payload snapshots under `data/bronze/`, normalized records into DuckDB at `data/warehouse/my_airwatch.duckdb`, Gold tables and CSV exports to `data/gold/`, and a per-run report to `reports/runs/`. Choose a 1–92 day source window with `--days`.
 
 ### 3. Start the API and frontend
 

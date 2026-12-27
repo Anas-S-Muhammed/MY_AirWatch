@@ -24,7 +24,7 @@
 
 Production (Vercel) serves static snapshots, not the live API:
 
-1. `.github/workflows/pipeline.yml` runs every 3 hours (and on manual dispatch): restore cached warehouse → `python -m src.pipeline.run_all --days 30` → `python -m src.pipeline.export_snapshots` → commit `frontend/public/data/snapshots/` if changed (push triggers the Vercel deploy).
+1. `.github/workflows/pipeline.yml` runs every 3 hours (and on manual dispatch): restore cached warehouse → `python -m src.pipeline.run_all --days 92` → `python -m src.pipeline.export_snapshots` → commit `frontend/public/data/snapshots/` if changed (push triggers the Vercel deploy).
 2. Manually refresh snapshots locally with `python -m src.pipeline.export_snapshots` after a pipeline run.
 3. If a run finishes degraded/failed, the workflow still exports from the warehouse as-is; check `reports/runs/` output in the workflow log plus the `manifest.json` `generated_at` in the snapshots.
 4. Frontend snapshot mode is selected automatically in production builds with no `VITE_API_BASE_URL`; setting that variable (or `window.__AIRWATCH_CONFIG__.apiBaseUrl`) switches back to a live API.

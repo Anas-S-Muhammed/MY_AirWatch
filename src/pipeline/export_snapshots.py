@@ -36,18 +36,25 @@ def export_snapshots(output_dir: Path) -> dict[str, Any]:
     overview = api_module.overview()
     _write_json(output_dir, "overview.json", overview)
     _write_json(output_dir, "data-health.json", api_module.data_health())
-    _write_json(output_dir, "episodes.json", api_module.get_episodes(limit=1000))
+    _write_json(output_dir, "episodes.json", api_module.get_episodes(limit=10000))
     _write_json(output_dir, "model-evaluation.json", api_module.model_evaluation())
     _write_json(output_dir, "weather-latest.json", api_module.weather_latest(limit=1000))
 
     location_ids = [loc["location_id"] for loc in overview["locations"]]
     for location_id in location_ids:
         history = api_module.air_history(
-            location_id=location_id, pollutant=None, days=90, limit=20000
+            location_id=location_id, pollutant=None, days=93, limit=20000
         )
         _write_json(output_dir, f"history-{location_id}.json", history)
-        weather = api_module.weather_history(location_id=location_id, days=90, limit=20000)
-        _write_json(output_dir, f"weather-history-{location_id}.json", weather)
+        weather = api_module.weather_history(location_id=location_id, days=93, limit=20000)
+        # Only what the trend chart draws, to keep the committed files small.
+        chart_fields = ("observed_at", "location_id", "temperature_c", "humidity_pct",
+                        "precipitation_mm")
+        _write_json(
+            output_dir,
+            f"weather-history-{location_id}.json",
+            [{key: row.get(key) for key in chart_fields} for row in weather],
+        )
 
     manifest = {
         "generated_at": datetime.now(timezone.utc).isoformat(),

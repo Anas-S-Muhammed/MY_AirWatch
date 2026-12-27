@@ -101,8 +101,8 @@ def main(argv: list[str] | None = None) -> int:
         "--days",
         type=int,
         default=2,
-        choices=range(1, 31),
-        metavar="1..30",
+        choices=range(1, 93),
+        metavar="1..92",
         help="past days to request from public source APIs",
     )
     args = parser.parse_args(argv)
