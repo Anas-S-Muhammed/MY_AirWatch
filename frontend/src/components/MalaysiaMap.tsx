@@ -72,7 +72,6 @@ export default function MalaysiaMap({ locations, thresholds }: { locations: Loca
       if (outline) {
         const boundary = L.geoJSON(outline, { style: { color: "#83b5a6", opacity: 0.9, weight: 1.2, fillColor: "#28584f", fillOpacity: 0.34 } }).addTo(map);
         map.fitBounds(boundary.getBounds(), { padding: [46, 46] });
-        map.setZoom(map.getZoom() + 0.7);
       } else {
         setBasemapUnavailable(true);
       }
@@ -146,7 +145,7 @@ export default function MalaysiaMap({ locations, thresholds }: { locations: Loca
 
   return <section className="map-explorer" aria-label="Malaysia air quality map explorer">
     <div className="map-heading">
-      <div><span className="eyebrow">NATIONAL COVERAGE · PENINSULAR + EAST MALAYSIA</span><h1>Read the landscape.</h1><p>Explore available model estimates by configured location. Select a marker for its latest value and source time.</p></div>
+      <div><span className="eyebrow">NATIONAL COVERAGE · PENINSULAR + EAST MALAYSIA</span><h1>Air quality map</h1><p>Explore available model estimates by configured location. Select a marker for its latest value and source time.</p></div>
       <div className="map-source"><i /> OPEN-METEO · GRID ESTIMATES</div>
     </div>
     <div className="map-toolbar">

@@ -497,8 +497,8 @@ export default function App() {
               <div className="page-head">
                 <div>
                   <div className="eyebrow">NATIONAL AIR QUALITY MONITOR</div>
-                  <h1>Malaysia, in the air.</h1>
-                  <p>A clear read on air conditions across monitored locations.</p>
+                  <h1>Air quality overview</h1>
+                  <p>Latest PM2.5 and PM10 estimates for monitored locations across Malaysia.</p>
                 </div>
                 <div className="asof">
                   <span>LAST PIPELINE RUN</span>
@@ -608,6 +608,45 @@ export default function App() {
                           <div className="kpi-foot">{foot}</div>
                         </article>
                       ))}
+                    </div>
+
+                    <div className="kpis">
+                      {(() => {
+                        const current = overview.locations.filter(
+                          (l) => l.status !== "stale" && l.pm25 != null
+                        );
+                        const values = current.map((l) => l.pm25 as number);
+                        const advisory = overview.thresholds?.pollutants?.pm25?.advisory ?? 15;
+                        const average = values.length
+                          ? values.reduce((a, b) => a + b, 0) / values.length
+                          : null;
+                        const items: Array<[string, string | number, string, string]> = [
+                          ["AVERAGE PM2.5", fmt(average), "µg/m³", `Across ${values.length} current locations`],
+                          ["LOWEST PM2.5", fmt(values.length ? Math.min(...values) : null), "µg/m³", "Latest available reading"],
+                          [
+                            "ABOVE ADVISORY",
+                            values.length ? values.filter((v) => v >= advisory).length : "—",
+                            `/ ${values.length}`,
+                            `Locations at or above ${advisory} µg/m³`,
+                          ],
+                          [
+                            "RECORDS FETCHED",
+                            health?.latest_run?.records_fetched?.toLocaleString("en-MY") ?? "—",
+                            "",
+                            "In the latest pipeline run",
+                          ],
+                        ];
+                        return items.map(([label, value, unit, foot]) => (
+                          <article className="kpi" key={label}>
+                            <div className="kpi-label">{label}</div>
+                            <div className="kpi-value">
+                              {value}
+                              <small> {unit}</small>
+                            </div>
+                            <div className="kpi-foot">{foot}</div>
+                          </article>
+                        ));
+                      })()}
                     </div>
 
                     <div className="section-heading">

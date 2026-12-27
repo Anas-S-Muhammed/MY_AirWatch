@@ -46,7 +46,7 @@ export default function Landing({ overview, loading, error, onRetry, onNavigate 
     <section className="landing-hero">
       <div className="landing-copy">
         <span className="landing-kicker"><Wind size={13}/> A clearer view of the air around us</span>
-        <h1>See the air<br/>between <em>us.</em></h1>
+        <h1>Air quality across <em>Malaysia</em></h1>
         <p className="landing-intro">MY AirWatch brings air-quality and weather patterns across Malaysia into one honest, explorable picture.</p>
         <div className="landing-actions"><button className="landing-primary" onClick={() => onNavigate("overview")}>Enter the monitor <ArrowRight size={16}/></button><button className="landing-secondary" onClick={() => onNavigate("map")}>Explore the map <Map size={15}/></button></div>
         <div className="landing-trust"><ShieldCheck size={15}/><span>Every value is timestamped. Model estimates stay labelled as model estimates.</span></div>
@@ -69,7 +69,7 @@ export default function Landing({ overview, loading, error, onRetry, onNavigate 
       <div><span>HIGHEST RECENT PM2.5</span><b>{overview?.highest_pm25 == null ? "—" : <>{overview.highest_pm25.toFixed(1)}<i> µg/m³</i></>}</b><small>{overview?.highest_pm25 == null ? "No fresh reading to report" : "Freshest reporting locations only"}</small></div>
       <button className="data-link" onClick={() => onNavigate("health")}>Read the data health <ArrowUpRight size={14}/></button>
     </section>
-    <section className="landing-capabilities"><div className="capabilities-title"><span>01 — WHAT YOU CAN EXPLORE</span><h2>From a place<br/>to a pattern.</h2></div><div className="capability-list">
+    <section className="landing-capabilities"><div className="capabilities-title"><span>01 — WHAT YOU CAN EXPLORE</span><h2>Explore<br/>the data</h2></div><div className="capability-list">
       <button onClick={() => onNavigate("map")}><span className="capability-icon"><Map size={18}/></span><span><b>See the national picture</b><small>Move between locations and inspect the latest available pollutant estimates.</small></span><ArrowUpRight size={15}/></button>
       <button onClick={() => onNavigate("trends")}><span className="capability-icon"><BarChart3 size={18}/></span><span><b>Follow the change</b><small>Explore actual hourly observations with missing periods left visible.</small></span><ArrowUpRight size={15}/></button>
       <button onClick={() => onNavigate("episodes")}><span className="capability-icon"><Cloud size={18}/></span><span><b>Understand unusual events</b><small>Inspect sustained threshold exceedances with their duration and evidence.</small></span><ArrowUpRight size={15}/></button>

@@ -127,7 +127,7 @@ describe("AirWatch dashboard", () => {
     mockApi();
     render(<App />);
     fireEvent.click(screen.getByRole("button", { name: "Overview" }));
-    expect(await screen.findByText("Malaysia, in the air.")).toBeInTheDocument();
+    expect(await screen.findByText("Air quality overview")).toBeInTheDocument();
     expect(screen.getByText("Kuala Lumpur")).toBeInTheDocument();
     expect(screen.getAllByText("18.4").length).toBeGreaterThan(0);
     expect(screen.getByText("advisory").className).toContain("badge advisory");
@@ -148,7 +148,7 @@ describe("AirWatch dashboard", () => {
     );
     render(<App />);
     expect(await screen.findByText("Syncing")).toBeInTheDocument();
-    expect(await screen.findByRole("heading", { name: /See the air/ })).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { name: /Air quality across/ })).toBeInTheDocument();
   });
 
   it("shows a recoverable API error instead of a blank dashboard", async () => {
@@ -171,7 +171,7 @@ describe("AirWatch dashboard", () => {
   it("passes selected location and time range to the trends API", async () => {
     const fetchMock = mockApi();
     render(<App />);
-    await screen.findByRole("heading", { name: /See the air/ });
+    await screen.findByRole("heading", { name: /Air quality across/ });
     fireEvent.click(screen.getByRole("button", { name: "Trends" }));
     fireEvent.change(screen.getByLabelText("LOCATION"), { target: { value: "jb" } });
     await waitFor(() =>
@@ -226,7 +226,7 @@ describe("AirWatch dashboard", () => {
     render(<App />);
     fireEvent.click(screen.getByRole("button", { name: "Overview" }));
     // Overview data must STILL render successfully!
-    expect(await screen.findByText("Malaysia, in the air.")).toBeInTheDocument();
+    expect(await screen.findByText("Air quality overview")).toBeInTheDocument();
     expect(screen.getByText("Kuala Lumpur")).toBeInTheDocument();
     // Partial notice must be visible
     expect(await screen.findByText(/Partial data notice/)).toBeInTheDocument();
