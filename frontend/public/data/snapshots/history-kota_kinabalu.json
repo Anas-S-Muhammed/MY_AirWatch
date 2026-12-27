@@ -2595,26 +2595,8 @@
     "observed_at": "2026-11-18T00:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 15.3,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-18T00:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 16.4,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-18T00:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 5.1,
+    "pollutant": "so2",
+    "value": 4.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -2631,8 +2613,26 @@
     "observed_at": "2026-11-18T00:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 4.0,
+    "pollutant": "no2",
+    "value": 5.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-18T00:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 16.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-18T00:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 15.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -2649,26 +2649,8 @@
     "observed_at": "2026-11-18T01:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 12.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-18T01:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 13.5,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-18T01:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 4.1,
+    "pollutant": "co",
+    "value": 227.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -2685,7 +2667,7 @@
     "observed_at": "2026-11-18T01:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
+    "pollutant": "no2",
     "value": 4.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
@@ -2694,17 +2676,26 @@
     "observed_at": "2026-11-18T01:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 227.0,
+    "pollutant": "pm10",
+    "value": 13.5,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-18T02:00:00.000Z",
+    "observed_at": "2026-11-18T01:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
-    "value": 11.2,
+    "value": 12.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-18T01:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 4.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -2712,26 +2703,8 @@
     "observed_at": "2026-11-18T02:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 13.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-18T02:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 2.7,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-18T02:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 94.0,
+    "pollutant": "co",
+    "value": 220.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -2748,8 +2721,35 @@
     "observed_at": "2026-11-18T02:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 220.0,
+    "pollutant": "o3",
+    "value": 94.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-18T02:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 2.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-18T02:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 13.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-18T02:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 11.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -2757,8 +2757,8 @@
     "observed_at": "2026-11-18T03:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 10.7,
+    "pollutant": "no2",
+    "value": 1.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -2775,8 +2775,17 @@
     "observed_at": "2026-11-18T03:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 1.7,
+    "pollutant": "co",
+    "value": 213.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-18T03:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 10.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -2795,15 +2804,6 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "so2",
     "value": 4.2,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-18T03:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 213.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -2973,8 +2973,8 @@
     "observed_at": "2026-11-18T07:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 7.7,
+    "pollutant": "no2",
+    "value": 2.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -2991,8 +2991,8 @@
     "observed_at": "2026-11-18T07:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 2.6,
+    "pollutant": "o3",
+    "value": 79.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -3000,8 +3000,8 @@
     "observed_at": "2026-11-18T07:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 79.0,
+    "pollutant": "pm25",
+    "value": 7.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -3081,6 +3081,15 @@
     "observed_at": "2026-11-18T09:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 60.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-18T09:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
     "value": 8.1,
     "unit": "µg/m³",
@@ -3108,15 +3117,6 @@
     "observed_at": "2026-11-18T09:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 60.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-18T09:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "so2",
     "value": 3.2,
     "unit": "µg/m³",
@@ -3135,8 +3135,8 @@
     "observed_at": "2026-11-18T10:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 8.1,
+    "pollutant": "pm10",
+    "value": 9.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -3144,8 +3144,8 @@
     "observed_at": "2026-11-18T10:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 9.1,
+    "pollutant": "pm25",
+    "value": 8.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -3189,8 +3189,8 @@
     "observed_at": "2026-11-18T11:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 9.9,
+    "pollutant": "so2",
+    "value": 4.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -3225,8 +3225,8 @@
     "observed_at": "2026-11-18T11:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 4.7,
+    "pollutant": "co",
+    "value": 490.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -3234,8 +3234,8 @@
     "observed_at": "2026-11-18T11:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 490.0,
+    "pollutant": "pm25",
+    "value": 9.9,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -3405,8 +3405,8 @@
     "observed_at": "2026-11-18T15:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 13.7,
+    "pollutant": "o3",
+    "value": 28.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -3432,8 +3432,8 @@
     "observed_at": "2026-11-18T15:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 28.0,
+    "pollutant": "pm25",
+    "value": 13.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -3567,6 +3567,24 @@
     "observed_at": "2026-11-18T18:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 14.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-18T18:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 172.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-18T18:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
     "value": 16.1,
     "unit": "µg/m³",
@@ -3585,15 +3603,6 @@
     "observed_at": "2026-11-18T18:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 14.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-18T18:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "o3",
     "value": 24.0,
     "unit": "µg/m³",
@@ -3605,15 +3614,6 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "so2",
     "value": 5.7,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-18T18:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 172.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -3837,8 +3837,8 @@
     "observed_at": "2026-11-18T23:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 15.9,
+    "pollutant": "o3",
+    "value": 44.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -3864,8 +3864,8 @@
     "observed_at": "2026-11-18T23:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 44.0,
+    "pollutant": "pm25",
+    "value": 15.9,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4107,8 +4107,8 @@
     "observed_at": "2026-11-19T04:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 6.9,
+    "pollutant": "pm10",
+    "value": 8.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4116,8 +4116,8 @@
     "observed_at": "2026-11-19T04:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 8.6,
+    "pollutant": "pm25",
+    "value": 6.9,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4161,6 +4161,24 @@
     "observed_at": "2026-11-19T05:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 160.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-19T05:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-19T05:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
     "value": 7.0,
     "unit": "µg/m³",
@@ -4190,33 +4208,6 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "o3",
     "value": 80.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-19T05:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 2.4,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-19T05:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 160.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-19T06:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 6.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4262,6 +4253,15 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 152.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-19T06:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 6.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4323,6 +4323,15 @@
     "observed_at": "2026-11-19T08:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 7.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-19T08:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
     "value": 5.7,
     "unit": "µg/m³",
@@ -4332,8 +4341,8 @@
     "observed_at": "2026-11-19T08:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 7.1,
+    "pollutant": "co",
+    "value": 150.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4365,11 +4374,20 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-19T08:00:00.000Z",
+    "observed_at": "2026-11-19T09:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-19T09:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
-    "value": 150.0,
+    "value": 184.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4410,20 +4428,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-19T09:00:00.000Z",
+    "observed_at": "2026-11-19T10:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 2.5,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-19T09:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 184.0,
+    "pollutant": "no2",
+    "value": 7.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4442,15 +4451,6 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "pm10",
     "value": 7.6,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-19T10:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 7.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4478,6 +4478,15 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 285.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-19T11:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 418.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4527,11 +4536,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-19T11:00:00.000Z",
+    "observed_at": "2026-11-19T12:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 418.0,
+    "pollutant": "so2",
+    "value": 5.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4575,15 +4584,6 @@
     "observed_at": "2026-11-19T12:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 5.2,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-19T12:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 495.0,
     "unit": "µg/m³",
@@ -4593,35 +4593,8 @@
     "observed_at": "2026-11-19T13:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 11.9,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-19T13:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 13.2,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-19T13:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 11.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-19T13:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 30.0,
+    "pollutant": "co",
+    "value": 468.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4638,17 +4611,35 @@
     "observed_at": "2026-11-19T13:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 468.0,
+    "pollutant": "o3",
+    "value": 30.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-19T14:00:00.000Z",
+    "observed_at": "2026-11-19T13:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 11.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-19T13:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 13.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-19T13:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
-    "value": 12.6,
+    "value": 11.9,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4665,6 +4656,15 @@
     "observed_at": "2026-11-19T14:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 12.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-19T14:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
     "pollutant": "no2",
     "value": 12.0,
     "unit": "µg/m³",
@@ -4674,8 +4674,8 @@
     "observed_at": "2026-11-19T14:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 27.0,
+    "pollutant": "co",
+    "value": 386.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4692,35 +4692,8 @@
     "observed_at": "2026-11-19T14:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 386.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-19T15:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 12.2,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-19T15:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 13.4,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-19T15:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 12.0,
+    "pollutant": "o3",
+    "value": 27.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4737,8 +4710,8 @@
     "observed_at": "2026-11-19T15:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 5.2,
+    "pollutant": "pm25",
+    "value": 12.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4748,6 +4721,33 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 312.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-19T15:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 5.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-19T15:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 12.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-19T15:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 13.4,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4809,8 +4809,8 @@
     "observed_at": "2026-11-19T17:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 12.3,
+    "pollutant": "o3",
+    "value": 22.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -4836,8 +4836,8 @@
     "observed_at": "2026-11-19T17:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 22.0,
+    "pollutant": "pm25",
+    "value": 12.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5025,15 +5025,6 @@
     "observed_at": "2026-11-19T21:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 11.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-19T21:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "pm10",
     "value": 12.8,
     "unit": "µg/m³",
@@ -5072,6 +5063,15 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 212.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-19T21:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 11.8,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5223,8 +5223,8 @@
     "observed_at": "2026-11-20T00:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 4.3,
+    "pollutant": "co",
+    "value": 218.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5232,17 +5232,8 @@
     "observed_at": "2026-11-20T00:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 218.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-20T01:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 18.7,
+    "pollutant": "so2",
+    "value": 4.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5292,29 +5283,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-20T02:00:00.000Z",
+    "observed_at": "2026-11-20T01:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
-    "value": 15.5,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-20T02:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 18.3,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-20T02:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 2.4,
+    "value": 18.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5331,8 +5304,17 @@
     "observed_at": "2026-11-20T02:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 3.1,
+    "pollutant": "pm25",
+    "value": 15.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-20T02:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 2.4,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5342,6 +5324,24 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 185.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-20T02:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 3.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-20T02:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 18.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5511,26 +5511,26 @@
     "observed_at": "2026-11-20T06:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 6.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-20T06:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 8.3,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-20T06:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "no2",
     "value": 2.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-20T06:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 142.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-20T06:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 6.8,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5556,8 +5556,8 @@
     "observed_at": "2026-11-20T06:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 142.0,
+    "pollutant": "pm10",
+    "value": 8.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5673,17 +5673,8 @@
     "observed_at": "2026-11-20T09:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 6.3,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-20T09:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 7.2,
+    "pollutant": "so2",
+    "value": 2.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5709,8 +5700,8 @@
     "observed_at": "2026-11-20T09:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 2.6,
+    "pollutant": "pm25",
+    "value": 6.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5720,6 +5711,15 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 214.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-20T09:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 7.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5781,8 +5781,8 @@
     "observed_at": "2026-11-20T11:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 7.6,
+    "pollutant": "so2",
+    "value": 3.4,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5790,8 +5790,8 @@
     "observed_at": "2026-11-20T11:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 8.2,
+    "pollutant": "pm25",
+    "value": 7.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5817,8 +5817,8 @@
     "observed_at": "2026-11-20T11:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 3.4,
+    "pollutant": "co",
+    "value": 392.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5826,17 +5826,8 @@
     "observed_at": "2026-11-20T11:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 392.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-20T12:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 10.1,
+    "pollutant": "pm10",
+    "value": 8.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5853,8 +5844,8 @@
     "observed_at": "2026-11-20T12:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 12.7,
+    "pollutant": "pm25",
+    "value": 10.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5882,6 +5873,15 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 463.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-20T12:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 12.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -5997,15 +5997,6 @@
     "observed_at": "2026-11-20T15:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 11.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-20T15:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "pm10",
     "value": 12.0,
     "unit": "µg/m³",
@@ -6044,6 +6035,15 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 457.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-20T15:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 11.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -6123,15 +6123,6 @@
     "observed_at": "2026-11-20T17:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 8.4,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-20T17:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "o3",
     "value": 36.0,
     "unit": "µg/m³",
@@ -6152,6 +6143,15 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 309.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-20T17:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 8.4,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -6213,15 +6213,6 @@
     "observed_at": "2026-11-20T19:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 7.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-20T19:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "pm10",
     "value": 8.5,
     "unit": "µg/m³",
@@ -6260,6 +6251,15 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 214.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-20T19:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 7.8,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -6303,8 +6303,8 @@
     "observed_at": "2026-11-20T20:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 2.4,
+    "pollutant": "co",
+    "value": 205.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -6312,8 +6312,17 @@
     "observed_at": "2026-11-20T20:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 205.0,
+    "pollutant": "so2",
+    "value": 2.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-20T21:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 36.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -6341,15 +6350,6 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "no2",
     "value": 5.9,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-20T21:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 36.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -6429,35 +6429,17 @@
     "observed_at": "2026-11-20T23:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 5.3,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-20T23:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 5.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-20T23:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 4.7,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-20T23:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "o3",
     "value": 49.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-20T23:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 240.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -6474,8 +6456,26 @@
     "observed_at": "2026-11-20T23:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 240.0,
+    "pollutant": "no2",
+    "value": 4.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-20T23:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 5.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-20T23:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 5.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10371,33 +10371,6 @@
     "observed_at": "2026-11-24T00:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 3.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T00:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 225.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T00:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 3.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T00:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "o3",
     "value": 54.0,
     "unit": "µg/m³",
@@ -10416,8 +10389,44 @@
     "observed_at": "2026-11-24T00:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 3.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T00:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
     "value": 7.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T00:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 225.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T00:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 3.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T01:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 8.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10461,17 +10470,17 @@
     "observed_at": "2026-11-24T01:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 8.6,
+    "pollutant": "pm25",
+    "value": 7.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T01:00:00.000Z",
+    "observed_at": "2026-11-24T02:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 7.6,
+    "pollutant": "o3",
+    "value": 81.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10497,8 +10506,8 @@
     "observed_at": "2026-11-24T02:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 81.0,
+    "pollutant": "no2",
+    "value": 2.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10506,8 +10515,8 @@
     "observed_at": "2026-11-24T02:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 2.1,
+    "pollutant": "pm25",
+    "value": 7.8,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10521,11 +10530,20 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T02:00:00.000Z",
+    "observed_at": "2026-11-24T03:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 157.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T03:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
-    "value": 7.8,
+    "value": 7.9,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10566,16 +10584,16 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T03:00:00.000Z",
+    "observed_at": "2026-11-24T04:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 157.0,
+    "pollutant": "pm10",
+    "value": 9.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T03:00:00.000Z",
+    "observed_at": "2026-11-24T04:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
@@ -10620,20 +10638,20 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T04:00:00.000Z",
+    "observed_at": "2026-11-24T05:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
     "pollutant": "pm10",
-    "value": 9.2,
+    "value": 8.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T04:00:00.000Z",
+    "observed_at": "2026-11-24T05:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
-    "value": 7.9,
+    "value": 6.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10674,20 +10692,20 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T05:00:00.000Z",
+    "observed_at": "2026-11-24T06:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
     "pollutant": "pm10",
-    "value": 8.2,
+    "value": 7.9,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T05:00:00.000Z",
+    "observed_at": "2026-11-24T06:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
-    "value": 6.7,
+    "value": 6.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10728,20 +10746,20 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T06:00:00.000Z",
+    "observed_at": "2026-11-24T07:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 7.9,
+    "pollutant": "so2",
+    "value": 2.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T06:00:00.000Z",
+    "observed_at": "2026-11-24T07:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 6.2,
+    "pollutant": "co",
+    "value": 146.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10778,24 +10796,6 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "o3",
     "value": 59.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T07:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 2.2,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T07:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 146.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10911,8 +10911,8 @@
     "observed_at": "2026-11-24T10:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 5.2,
+    "pollutant": "pm10",
+    "value": 6.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10920,8 +10920,8 @@
     "observed_at": "2026-11-24T10:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 6.0,
+    "pollutant": "pm25",
+    "value": 5.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -10965,6 +10965,24 @@
     "observed_at": "2026-11-24T11:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 3.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T11:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 436.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T11:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
     "value": 5.4,
     "unit": "µg/m³",
@@ -10998,20 +11016,20 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T11:00:00.000Z",
+    "observed_at": "2026-11-24T12:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 3.7,
+    "pollutant": "o3",
+    "value": 34.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T11:00:00.000Z",
+    "observed_at": "2026-11-24T12:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 436.0,
+    "pollutant": "no2",
+    "value": 7.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11037,17 +11055,8 @@
     "observed_at": "2026-11-24T12:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 7.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T12:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 34.0,
+    "pollutant": "co",
+    "value": 509.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11061,11 +11070,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T12:00:00.000Z",
+    "observed_at": "2026-11-24T13:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 509.0,
+    "pollutant": "so2",
+    "value": 3.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11109,17 +11118,17 @@
     "observed_at": "2026-11-24T13:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 3.1,
+    "pollutant": "co",
+    "value": 456.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T13:00:00.000Z",
+    "observed_at": "2026-11-24T14:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
-    "value": 456.0,
+    "value": 339.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11169,11 +11178,20 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T14:00:00.000Z",
+    "observed_at": "2026-11-24T15:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 3.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T15:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
-    "value": 339.0,
+    "value": 254.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11214,20 +11232,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T15:00:00.000Z",
+    "observed_at": "2026-11-24T16:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
     "pollutant": "so2",
-    "value": 3.1,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T15:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 254.0,
+    "value": 2.8,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11271,17 +11280,26 @@
     "observed_at": "2026-11-24T16:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 2.8,
+    "pollutant": "co",
+    "value": 247.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T16:00:00.000Z",
+    "observed_at": "2026-11-24T17:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T17:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
-    "value": 247.0,
+    "value": 271.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11322,20 +11340,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-24T17:00:00.000Z",
+    "observed_at": "2026-11-24T18:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 2.4,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T17:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 271.0,
+    "pollutant": "pm25",
+    "value": 4.9,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11343,8 +11352,8 @@
     "observed_at": "2026-11-24T18:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 4.9,
+    "pollutant": "no2",
+    "value": 5.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11361,8 +11370,8 @@
     "observed_at": "2026-11-24T18:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 5.0,
+    "pollutant": "so2",
+    "value": 2.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11379,53 +11388,8 @@
     "observed_at": "2026-11-24T18:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 2.1,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T18:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 282.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T19:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 5.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T19:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 5.4,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T19:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 4.9,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T19:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 23.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11444,6 +11408,42 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 257.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T19:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 23.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T19:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 5.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T19:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 4.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T19:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 5.4,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11559,8 +11559,8 @@
     "observed_at": "2026-11-24T22:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 4.6,
+    "pollutant": "pm10",
+    "value": 4.9,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11568,8 +11568,8 @@
     "observed_at": "2026-11-24T22:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 4.9,
+    "pollutant": "pm25",
+    "value": 4.6,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11613,26 +11613,8 @@
     "observed_at": "2026-11-24T23:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 4.4,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T23:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "pm10",
     "value": 4.7,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-24T23:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 5.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11660,6 +11642,24 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 218.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T23:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 4.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-24T23:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 5.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11829,15 +11829,6 @@
     "observed_at": "2026-11-25T03:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 7.5,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-25T03:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "pm10",
     "value": 7.9,
     "unit": "µg/m³",
@@ -11876,6 +11867,15 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 186.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-25T03:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 7.5,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11919,8 +11919,8 @@
     "observed_at": "2026-11-25T04:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 3.0,
+    "pollutant": "co",
+    "value": 172.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -11928,8 +11928,8 @@
     "observed_at": "2026-11-25T04:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 172.0,
+    "pollutant": "so2",
+    "value": 3.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -12045,15 +12045,6 @@
     "observed_at": "2026-11-25T07:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 5.1,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-25T07:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "pm10",
     "value": 6.0,
     "unit": "µg/m³",
@@ -12092,6 +12083,15 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 169.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-25T07:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 5.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -12153,6 +12153,15 @@
     "observed_at": "2026-11-25T09:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 54.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-25T09:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
     "value": 5.0,
     "unit": "µg/m³",
@@ -12173,15 +12182,6 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "no2",
     "value": 4.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-25T09:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 54.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -12216,24 +12216,6 @@
     "observed_at": "2026-11-25T10:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 6.3,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-25T10:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 6.3,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-25T10:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "o3",
     "value": 47.0,
     "unit": "µg/m³",
@@ -12258,6 +12240,24 @@
     "source": "open_meteo_air_quality"
   },
   {
+    "observed_at": "2026-11-25T10:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 6.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-25T10:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 6.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
     "observed_at": "2026-11-25T11:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
@@ -12270,26 +12270,8 @@
     "observed_at": "2026-11-25T11:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 6.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-25T11:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 7.9,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-25T11:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 40.0,
+    "pollutant": "co",
+    "value": 424.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -12306,17 +12288,26 @@
     "observed_at": "2026-11-25T11:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 424.0,
+    "pollutant": "o3",
+    "value": 40.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-25T12:00:00.000Z",
+    "observed_at": "2026-11-25T11:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 5.4,
+    "pollutant": "no2",
+    "value": 7.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-25T11:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 6.8,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -12333,8 +12324,17 @@
     "observed_at": "2026-11-25T12:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 10.4,
+    "pollutant": "pm25",
+    "value": 5.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-25T12:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 4.9,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -12351,8 +12351,8 @@
     "observed_at": "2026-11-25T12:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 4.9,
+    "pollutant": "co",
+    "value": 481.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -12360,17 +12360,8 @@
     "observed_at": "2026-11-25T12:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 481.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-25T13:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 6.1,
+    "pollutant": "no2",
+    "value": 10.4,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -12387,8 +12378,8 @@
     "observed_at": "2026-11-25T13:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 10.7,
+    "pollutant": "pm25",
+    "value": 6.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -12396,8 +12387,8 @@
     "observed_at": "2026-11-25T13:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 31.0,
+    "pollutant": "co",
+    "value": 448.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -12414,8 +12405,17 @@
     "observed_at": "2026-11-25T13:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 448.0,
+    "pollutant": "o3",
+    "value": 31.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-25T13:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 10.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -12585,24 +12585,6 @@
     "observed_at": "2026-11-25T17:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 5.1,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-25T17:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 5.1,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-25T17:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "no2",
     "value": 9.1,
     "unit": "µg/m³",
@@ -12612,8 +12594,8 @@
     "observed_at": "2026-11-25T17:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 25.0,
+    "pollutant": "pm10",
+    "value": 5.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -12632,6 +12614,24 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 217.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-25T17:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 5.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-25T17:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 25.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -12801,24 +12801,6 @@
     "observed_at": "2026-11-25T21:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 2.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-25T21:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 2.9,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-25T21:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "no2",
     "value": 7.1,
     "unit": "µg/m³",
@@ -12848,6 +12830,24 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 173.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-25T21:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 2.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-25T21:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 2.9,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13017,8 +13017,8 @@
     "observed_at": "2026-11-26T01:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 1.1,
+    "pollutant": "co",
+    "value": 197.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13028,15 +13028,6 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "pm10",
     "value": 1.1,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-26T01:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 3.5,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13062,8 +13053,17 @@
     "observed_at": "2026-11-26T01:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 197.0,
+    "pollutant": "pm25",
+    "value": 1.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-26T01:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 3.5,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13179,26 +13179,8 @@
     "observed_at": "2026-11-26T04:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 3.2,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-26T04:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
     "pollutant": "pm10",
     "value": 3.3,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-26T04:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 1.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13230,29 +13212,20 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-26T05:00:00.000Z",
+    "observed_at": "2026-11-26T04:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
-    "value": 3.5,
+    "value": 3.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-26T05:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 3.6,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-26T05:00:00.000Z",
+    "observed_at": "2026-11-26T04:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
     "pollutant": "no2",
-    "value": 1.4,
+    "value": 1.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13262,6 +13235,15 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "o3",
     "value": 95.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-26T05:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 1.4,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13280,6 +13262,33 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 161.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-26T05:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 3.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-26T05:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 3.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-26T06:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.9,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13316,15 +13325,6 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "o3",
     "value": 94.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-26T06:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 2.9,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13395,6 +13395,15 @@
     "observed_at": "2026-11-26T08:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 4.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-26T08:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
     "value": 4.6,
     "unit": "µg/m³",
@@ -13406,15 +13415,6 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "pm10",
     "value": 5.2,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-26T08:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 4.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13442,6 +13442,15 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 187.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-26T09:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 210.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13491,20 +13500,11 @@
     "source": "open_meteo_air_quality"
   },
   {
-    "observed_at": "2026-11-26T09:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 210.0,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
     "observed_at": "2026-11-26T10:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 5.7,
+    "pollutant": "no2",
+    "value": 7.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13521,8 +13521,8 @@
     "observed_at": "2026-11-26T10:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 7.1,
+    "pollutant": "pm25",
+    "value": 5.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13550,6 +13550,15 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 252.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-26T11:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 302.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13595,15 +13604,6 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "so2",
     "value": 4.5,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-26T11:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 302.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13719,8 +13719,8 @@
     "observed_at": "2026-11-26T14:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 12.2,
+    "pollutant": "no2",
+    "value": 13.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13737,8 +13737,8 @@
     "observed_at": "2026-11-26T14:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 13.1,
+    "pollutant": "pm25",
+    "value": 12.2,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13766,6 +13766,15 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 324.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-26T15:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 303.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13811,15 +13820,6 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "so2",
     "value": 6.9,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-26T15:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 303.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13935,6 +13935,15 @@
     "observed_at": "2026-11-26T18:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 13.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-26T18:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
     "value": 14.1,
     "unit": "µg/m³",
@@ -13946,15 +13955,6 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "pm10",
     "value": 14.2,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-26T18:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 13.4,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -13982,6 +13982,15 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 216.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-26T19:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 199.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -14027,15 +14036,6 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "so2",
     "value": 3.4,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-26T19:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 199.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -14097,26 +14097,8 @@
     "observed_at": "2026-11-26T21:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm25",
-    "value": 13.1,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-26T21:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 13.2,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-26T21:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 10.7,
+    "pollutant": "so2",
+    "value": 3.3,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -14133,8 +14115,26 @@
     "observed_at": "2026-11-26T21:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 3.3,
+    "pollutant": "no2",
+    "value": 10.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-26T21:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 13.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-26T21:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 13.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -14151,6 +14151,15 @@
     "observed_at": "2026-11-26T22:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 9.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-26T22:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
     "pollutant": "pm25",
     "value": 12.6,
     "unit": "µg/m³",
@@ -14160,17 +14169,8 @@
     "observed_at": "2026-11-26T22:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "pm10",
-    "value": 12.7,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-26T22:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 9.2,
+    "pollutant": "so2",
+    "value": 4.1,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -14187,8 +14187,8 @@
     "observed_at": "2026-11-26T22:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "so2",
-    "value": 4.1,
+    "pollutant": "pm10",
+    "value": 12.7,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -14214,26 +14214,17 @@
     "observed_at": "2026-11-26T23:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 223.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-26T23:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
     "pollutant": "pm10",
     "value": 13.8,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-26T23:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "no2",
-    "value": 7.5,
-    "unit": "µg/m³",
-    "source": "open_meteo_air_quality"
-  },
-  {
-    "observed_at": "2026-11-26T23:00:00.000Z",
-    "location_id": "kota_kinabalu",
-    "location_name": "Kota Kinabalu",
-    "pollutant": "o3",
-    "value": 40.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -14250,8 +14241,17 @@
     "observed_at": "2026-11-26T23:00:00.000Z",
     "location_id": "kota_kinabalu",
     "location_name": "Kota Kinabalu",
-    "pollutant": "co",
-    "value": 223.0,
+    "pollutant": "o3",
+    "value": 40.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-11-26T23:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 7.5,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   },
@@ -51836,6 +51836,1302 @@
     "location_name": "Kota Kinabalu",
     "pollutant": "co",
     "value": 189.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T00:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 4.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T00:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 6.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T00:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 3.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T00:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 49.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T00:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 3.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T00:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 200.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T01:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 5.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T01:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 6.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T01:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 2.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T01:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 57.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T01:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T01:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 187.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T02:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 5.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T02:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 7.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T02:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 1.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T02:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 67.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T02:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T02:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 161.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T03:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 4.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T03:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 6.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T03:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 1.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T03:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 74.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T03:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T03:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 141.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T04:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 4.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T04:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 6.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T04:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 0.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T04:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 74.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T04:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 1.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T04:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 134.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T05:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 4.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T05:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 6.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T05:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 0.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T05:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 71.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T05:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 1.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T05:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 132.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T06:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 4.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T06:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 6.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T06:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 0.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T06:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 68.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T06:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 1.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T06:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 132.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T07:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 4.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T07:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 6.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T07:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 1.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T07:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 67.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T07:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 1.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T07:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 133.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T08:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 5.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T08:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 7.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T08:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 1.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T08:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 66.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T08:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 1.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T08:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 137.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T09:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 5.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T09:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 7.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T09:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 1.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T09:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 64.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T09:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 1.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T09:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 140.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T10:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 5.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T10:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 7.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T10:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 2.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T10:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 59.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T10:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T10:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 143.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T11:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 5.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T11:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 7.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T11:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 3.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T11:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 52.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T11:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T11:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 147.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T12:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 8.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T12:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 11.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T12:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 4.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T12:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 44.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T12:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T12:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 149.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T13:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 7.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T13:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 10.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T13:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 4.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T13:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 42.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T13:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T13:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 149.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T14:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 6.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T14:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 9.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T14:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 4.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T14:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 40.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T14:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T14:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 148.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T15:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 6.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T15:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 8.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T15:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 3.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T15:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 38.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T15:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T15:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 149.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T16:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 6.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T16:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 8.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T16:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 3.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T16:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 36.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T16:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T16:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 153.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T17:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 5.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T17:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 7.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T17:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 4.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T17:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 33.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T17:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 1.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T17:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 159.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T18:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 6.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T18:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 7.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T18:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 4.3,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T18:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 31.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T18:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 1.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T18:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 163.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T19:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 6.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T19:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 7.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T19:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 4.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T19:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 28.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T19:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 1.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T19:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 164.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T20:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 6.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T20:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 7.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T20:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 4.9,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T20:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 25.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T20:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 1.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T20:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 164.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T21:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 6.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T21:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 7.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T21:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 5.1,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T21:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 25.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T21:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T21:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 166.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T22:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 6.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T22:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 7.6,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T22:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 5.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T22:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 29.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T22:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.4,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T22:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 173.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T23:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm25",
+    "value": 7.2,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T23:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "pm10",
+    "value": 8.5,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T23:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "no2",
+    "value": 4.7,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T23:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "o3",
+    "value": 36.0,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T23:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "so2",
+    "value": 2.8,
+    "unit": "µg/m³",
+    "source": "open_meteo_air_quality"
+  },
+  {
+    "observed_at": "2026-12-26T23:00:00.000Z",
+    "location_id": "kota_kinabalu",
+    "location_name": "Kota Kinabalu",
+    "pollutant": "co",
+    "value": 181.0,
     "unit": "µg/m³",
     "source": "open_meteo_air_quality"
   }
