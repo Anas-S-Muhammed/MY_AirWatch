@@ -3,6 +3,7 @@ import {
   Suspense,
   useCallback,
   useEffect,
+  useRef,
   useMemo,
   useState,
 } from "react";
@@ -218,9 +219,12 @@ export default function App() {
     return () => window.removeEventListener("popstate", onPopState);
   }, []);
 
+  const hasData = useRef(false);
+
   // Decoupled initial load: overview is core; ancillary requests (health, episodes, model) are optional
   const load = useCallback(async (signal: AbortSignal) => {
-    setLoading(true);
+    // Background refreshes keep the current data on screen instead of a loading state.
+    if (!hasData.current) setLoading(true);
     setError("");
     setAncillaryWarning(null);
 
@@ -234,6 +238,7 @@ export default function App() {
 
       if (overviewRes.status === "fulfilled") {
         const o = overviewRes.value;
+        hasData.current = true;
         setOverview(o);
         setLocation((old) => old || o.locations[0]?.location_id || "");
       } else if (!signal.aborted) {
@@ -280,6 +285,19 @@ export default function App() {
     void load(c.signal);
     return () => c.abort();
   }, [load, refresh]);
+
+  // Keep an open tab current: reload every 10 minutes and when the tab is shown again.
+  useEffect(() => {
+    const reload = () => {
+      if (document.visibilityState === "visible") setRefresh((x) => x + 1);
+    };
+    const timer = window.setInterval(reload, 10 * 60 * 1000);
+    document.addEventListener("visibilitychange", reload);
+    return () => {
+      window.clearInterval(timer);
+      document.removeEventListener("visibilitychange", reload);
+    };
+  }, []);
 
   // Independent fetch for history and weather with cancellation and distinct errors
   useEffect(() => {
