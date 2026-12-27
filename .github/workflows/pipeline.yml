@@ -56,7 +56,7 @@ jobs:
             echo "Snapshots unchanged; nothing to commit."
           else
             git commit -m "data: refresh published snapshots"
-            git pull --rebase
+            git pull --rebase --autostash  # pip install touches the tracked egg-info
             git push
           fi
 
